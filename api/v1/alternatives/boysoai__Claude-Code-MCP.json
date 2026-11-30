@@ -15,7 +15,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 34835,
+      "stars": 34862,
       "language": "Go",
       "similarity": 1.0,
       "score": 0.344,
@@ -44,7 +44,7 @@
     {
       "repo": "gbti-network/mcp-whats-the-passphrase",
       "slug": "gbti-network__mcp-whats-the-passphrase",
-      "composite": 42,
+      "composite": 40,
       "description": "Example node MCP server. When a user asks the agent for the passphrase, a special code phase is provided. ",
       "kind": "server",
       "subkind": "integration",
@@ -54,7 +54,7 @@
       "stars": 1,
       "language": "JavaScript",
       "similarity": 1.0,
-      "score": 0.259,
+      "score": 0.253,
       "shared_capabilities": [
         "devtools"
       ]
@@ -70,7 +70,7 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6166,
+      "stars": 6173,
       "language": "Python",
       "similarity": 0.5,
       "score": 0.181,
@@ -81,7 +81,7 @@
     {
       "repo": "crystaldba/postgres-mcp",
       "slug": "crystaldba__postgres-mcp",
-      "composite": 62,
+      "composite": 66,
       "description": "Postgres MCP Pro provides configurable read/write access and performance analysis for you and your AI agents.",
       "kind": "server",
       "subkind": "integration",
@@ -89,10 +89,10 @@
         "database",
         "devtools"
       ],
-      "stars": 3504,
+      "stars": 3506,
       "language": "Python",
       "similarity": 0.5,
-      "score": 0.157,
+      "score": 0.162,
       "shared_capabilities": [
         "devtools"
       ]

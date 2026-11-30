@@ -38,7 +38,7 @@
         "ai",
         "database"
       ],
-      "stars": 3028,
+      "stars": 3030,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.283,
@@ -77,7 +77,7 @@
         "ai",
         "database"
       ],
-      "stars": 1580,
+      "stars": 1581,
       "language": "Python",
       "similarity": 0.25,
       "score": 0.218,
@@ -97,7 +97,7 @@
         "ai",
         "search"
       ],
-      "stars": 17008,
+      "stars": 17020,
       "language": "Go",
       "similarity": 0.25,
       "score": 0.215,
@@ -134,7 +134,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 34835,
+      "stars": 34862,
       "language": "Go",
       "similarity": 0.5,
       "score": 0.172,
@@ -163,7 +163,7 @@
     {
       "repo": "gbti-network/mcp-whats-the-passphrase",
       "slug": "gbti-network__mcp-whats-the-passphrase",
-      "composite": 42,
+      "composite": 40,
       "description": "Example node MCP server. When a user asks the agent for the passphrase, a special code phase is provided. ",
       "kind": "server",
       "subkind": "integration",
@@ -173,7 +173,7 @@
       "stars": 1,
       "language": "JavaScript",
       "similarity": 0.5,
-      "score": 0.13,
+      "score": 0.126,
       "shared_capabilities": [
         "devtools"
       ]
@@ -189,7 +189,7 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6166,
+      "stars": 6173,
       "language": "Python",
       "similarity": 0.333,
       "score": 0.121,

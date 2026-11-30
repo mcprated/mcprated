@@ -40,7 +40,7 @@
         },
         "recently_maintained": {
           "pass": true,
-          "note": "pushed 37d ago"
+          "note": "pushed 38d ago"
         },
         "has_releases": {
           "pass": true,
@@ -48,7 +48,7 @@
         },
         "tagged_release_recent": {
           "pass": true,
-          "note": "latest release 37d ago"
+          "note": "latest release 38d ago"
         },
         "version_follows_semver": {
           "pass": false,
@@ -64,7 +64,7 @@
         },
         "recent_publish": {
           "pass": false,
-          "note": "last published 625d ago"
+          "note": "last published 626d ago"
         },
         "not_deprecated": {
           "pass": true,
@@ -146,7 +146,7 @@
         },
         "weekly_downloads_meaningful": {
           "pass": true,
-          "note": "1342 weekly downloads"
+          "note": "1437 weekly downloads"
         }
       }
     },
@@ -161,11 +161,11 @@
         },
         "multiple_contributors": {
           "pass": true,
-          "note": "6 unique committers in 90d"
+          "note": "5 unique committers in 90d"
         },
         "responsive_issues": {
           "pass": true,
-          "note": "active: 25 commits, 14 merged PRs in 90d"
+          "note": "active: 24 commits, 14 merged PRs in 90d"
         },
         "merged_prs_recent": {
           "pass": true,
@@ -180,5 +180,5 @@
   },
   "hard_flags": [],
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-11-29T13:15:04+00:00"
+  "scored_at": "2026-11-30T15:16:27+00:00"
 }
