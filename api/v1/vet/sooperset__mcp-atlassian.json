@@ -2,7 +2,7 @@
   "repo": "sooperset/mcp-atlassian",
   "slug": "sooperset__mcp-atlassian",
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-11-30T15:16:28+00:00",
+  "scored_at": "2026-12-03T03:42:58+00:00",
   "composite": 82,
   "axes": {
     "reliability": 100,
@@ -17,7 +17,7 @@
     "devtools"
   ],
   "license": "MIT",
-  "stars": 6173,
+  "stars": 6182,
   "pushed_at": "2026-11-23T01:41:07Z",
   "language": "Python",
   "hard_flags": [],
@@ -64,7 +64,7 @@
     },
     "weekly_downloads_meaningful": {
       "passed": true,
-      "note": "398379 weekly downloads"
+      "note": "260021 weekly downloads"
     }
   },
   "quality_tier": "solid",

@@ -17,7 +17,7 @@
         "ai",
         "search"
       ],
-      "stars": 1603,
+      "stars": 1606,
       "language": "TypeScript",
       "similarity": 1.0,
       "score": 0.849,
@@ -38,7 +38,7 @@
         "ai",
         "database"
       ],
-      "stars": 1581,
+      "stars": 1582,
       "language": "Python",
       "similarity": 0.667,
       "score": 0.581,
@@ -59,7 +59,7 @@
         "ai",
         "search"
       ],
-      "stars": 17020,
+      "stars": 17037,
       "language": "Go",
       "similarity": 0.667,
       "score": 0.573,
@@ -88,6 +88,24 @@
       ]
     },
     {
+      "repo": "zcaceres/fetch-mcp",
+      "slug": "zcaceres__fetch-mcp",
+      "composite": 72,
+      "description": "A flexible HTTP fetching Model Context Protocol server.",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai"
+      ],
+      "stars": 835,
+      "language": "TypeScript",
+      "similarity": 0.5,
+      "score": 0.17,
+      "shared_capabilities": [
+        "ai"
+      ]
+    },
+    {
       "repo": "upstash/context7",
       "slug": "upstash__context7",
       "composite": 69,
@@ -97,7 +115,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 65683,
+      "stars": 65805,
       "language": "TypeScript",
       "similarity": 0.5,
       "score": 0.166,
@@ -116,7 +134,7 @@
         "web",
         "ai"
       ],
-      "stars": 40343,
+      "stars": 40450,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.122,
@@ -135,10 +153,28 @@
         "ai",
         "database"
       ],
-      "stars": 3030,
+      "stars": 3032,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.113,
+      "shared_capabilities": [
+        "ai"
+      ]
+    },
+    {
+      "repo": "nikolaypavlov/mcp-myip",
+      "slug": "nikolaypavlov__mcp-myip",
+      "composite": 30,
+      "description": "A Model Context Protocol (MCP) server for providing your public IP to LLMs",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai"
+      ],
+      "stars": 0,
+      "language": "Python",
+      "similarity": 0.5,
+      "score": 0.11,
       "shared_capabilities": [
         "ai"
       ]
@@ -157,43 +193,6 @@
       "language": "Python",
       "similarity": 0.5,
       "score": 0.11,
-      "shared_capabilities": [
-        "ai"
-      ]
-    },
-    {
-      "repo": "nikolaypavlov/mcp-myip",
-      "slug": "nikolaypavlov__mcp-myip",
-      "composite": 28,
-      "description": "A Model Context Protocol (MCP) server for providing your public IP to LLMs",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai"
-      ],
-      "stars": 0,
-      "language": "Python",
-      "similarity": 0.5,
-      "score": 0.106,
-      "shared_capabilities": [
-        "ai"
-      ]
-    },
-    {
-      "repo": "runekaagaard/mcp-alchemy",
-      "slug": "runekaagaard__mcp-alchemy",
-      "composite": 57,
-      "description": "A MCP (model context protocol) server that gives the LLM access to and knowledge about relational databases like SQLite, Postgresql, MySQL & MariaDB, Oracle, and MS-SQL.",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "database",
-        "ai"
-      ],
-      "stars": 420,
-      "language": "Python",
-      "similarity": 0.333,
-      "score": 0.101,
       "shared_capabilities": [
         "ai"
       ]

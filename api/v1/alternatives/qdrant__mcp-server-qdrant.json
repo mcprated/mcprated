@@ -19,7 +19,7 @@
         "ai",
         "search"
       ],
-      "stars": 17020,
+      "stars": 17037,
       "language": "Go",
       "similarity": 1.0,
       "score": 0.86,
@@ -40,7 +40,7 @@
         "ai",
         "search"
       ],
-      "stars": 31851,
+      "stars": 31922,
       "language": "Python",
       "similarity": 0.667,
       "score": 0.629,
@@ -60,7 +60,7 @@
         "ai",
         "search"
       ],
-      "stars": 1603,
+      "stars": 1606,
       "language": "TypeScript",
       "similarity": 0.667,
       "score": 0.566,
@@ -80,7 +80,7 @@
         "ai",
         "database"
       ],
-      "stars": 3030,
+      "stars": 3032,
       "language": "TypeScript",
       "similarity": 0.667,
       "score": 0.566,
@@ -140,12 +140,30 @@
         "database",
         "devtools"
       ],
-      "stars": 3506,
+      "stars": 3516,
       "language": "Python",
       "similarity": 0.25,
       "score": 0.203,
       "shared_capabilities": [
         "database"
+      ]
+    },
+    {
+      "repo": "zcaceres/fetch-mcp",
+      "slug": "zcaceres__fetch-mcp",
+      "composite": 72,
+      "description": "A flexible HTTP fetching Model Context Protocol server.",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai"
+      ],
+      "stars": 835,
+      "language": "TypeScript",
+      "similarity": 0.333,
+      "score": 0.113,
+      "shared_capabilities": [
+        "ai"
       ]
     },
     {
@@ -158,7 +176,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 65683,
+      "stars": 65805,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.111,
@@ -184,25 +202,6 @@
       "score": 0.11,
       "shared_capabilities": [
         "database"
-      ]
-    },
-    {
-      "repo": "microsoft/playwright-mcp",
-      "slug": "microsoft__playwright-mcp",
-      "composite": 84,
-      "description": "Playwright MCP server",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "web",
-        "ai"
-      ],
-      "stars": 40343,
-      "language": "TypeScript",
-      "similarity": 0.25,
-      "score": 0.092,
-      "shared_capabilities": [
-        "ai"
       ]
     }
   ]

@@ -1,7 +1,7 @@
 {
   "kind": "server",
   "rule_set_version": "1.3.2",
-  "generated_at": "2026-11-30T15:16:28+00:00",
+  "generated_at": "2026-12-03T03:42:58+00:00",
   "count": 31,
   "servers": [
     {
@@ -15,7 +15,7 @@
         "ai",
         "search"
       ],
-      "stars": 31851,
+      "stars": 31922,
       "language": "Python"
     },
     {
@@ -28,7 +28,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 9976,
+      "stars": 9987,
       "language": "Python"
     },
     {
@@ -42,7 +42,7 @@
         "web",
         "ai"
       ],
-      "stars": 40343,
+      "stars": 40450,
       "language": "TypeScript"
     },
     {
@@ -56,7 +56,7 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6173,
+      "stars": 6182,
       "language": "Python"
     },
     {
@@ -71,7 +71,7 @@
         "ai",
         "database"
       ],
-      "stars": 1581,
+      "stars": 1582,
       "language": "Python"
     },
     {
@@ -84,7 +84,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 34862,
+      "stars": 34930,
       "language": "Go"
     },
     {
@@ -99,7 +99,7 @@
         "ai",
         "search"
       ],
-      "stars": 17020,
+      "stars": 17037,
       "language": "Go"
     },
     {
@@ -113,7 +113,7 @@
         "ai",
         "search"
       ],
-      "stars": 1603,
+      "stars": 1606,
       "language": "TypeScript"
     },
     {
@@ -124,7 +124,7 @@
       "kind": "server",
       "subkind": "agent-product",
       "capabilities": [],
-      "stars": 92372,
+      "stars": 92467,
       "language": "TypeScript"
     },
     {
@@ -135,7 +135,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 92372,
+      "stars": 92467,
       "language": "TypeScript"
     },
     {
@@ -146,7 +146,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 92372,
+      "stars": 92467,
       "language": "TypeScript"
     },
     {
@@ -160,7 +160,20 @@
         "ai",
         "database"
       ],
-      "stars": 3030,
+      "stars": 3032,
+      "language": "TypeScript"
+    },
+    {
+      "repo": "zcaceres/fetch-mcp",
+      "slug": "zcaceres__fetch-mcp",
+      "composite": 72,
+      "description": "A flexible HTTP fetching Model Context Protocol server.",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai"
+      ],
+      "stars": 835,
       "language": "TypeScript"
     },
     {
@@ -171,7 +184,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 5284,
+      "stars": 5292,
       "language": "TypeScript"
     },
     {
@@ -184,7 +197,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 65683,
+      "stars": 65805,
       "language": "TypeScript"
     },
     {
@@ -195,7 +208,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16347,
+      "stars": 16369,
       "language": "TypeScript"
     },
     {
@@ -209,7 +222,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3506,
+      "stars": 3516,
       "language": "Python"
     },
     {
@@ -222,7 +235,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 4505,
+      "stars": 4508,
       "language": "TypeScript"
     },
     {
@@ -239,25 +252,14 @@
       "language": "Python"
     },
     {
-      "repo": "zcaceres/fetch-mcp",
-      "slug": "zcaceres__fetch-mcp",
-      "composite": 60,
-      "description": "A flexible HTTP fetching Model Context Protocol server.",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [],
-      "stars": 835,
-      "language": "TypeScript"
-    },
-    {
       "repo": "eyaltoledano/claude-task-master",
       "slug": "eyaltoledano__claude-task-master",
-      "composite": 57,
+      "composite": 60,
       "description": "An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.",
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28582,
+      "stars": 28597,
       "language": "JavaScript"
     },
     {
@@ -284,7 +286,7 @@
       "capabilities": [
         "web"
       ],
-      "stars": 5681,
+      "stars": 5684,
       "language": "TypeScript"
     },
     {
@@ -337,7 +339,7 @@
         "comms",
         "web"
       ],
-      "stars": 1905,
+      "stars": 1911,
       "language": "Go"
     },
     {
@@ -356,6 +358,19 @@
       "language": "JavaScript"
     },
     {
+      "repo": "nikolaypavlov/mcp-myip",
+      "slug": "nikolaypavlov__mcp-myip",
+      "composite": 30,
+      "description": "A Model Context Protocol (MCP) server for providing your public IP to LLMs",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai"
+      ],
+      "stars": 0,
+      "language": "Python"
+    },
+    {
       "repo": "rusiaaman/wcgw",
       "slug": "rusiaaman__wcgw",
       "composite": 30,
@@ -366,19 +381,6 @@
         "ai"
       ],
       "stars": 678,
-      "language": "Python"
-    },
-    {
-      "repo": "nikolaypavlov/mcp-myip",
-      "slug": "nikolaypavlov__mcp-myip",
-      "composite": 28,
-      "description": "A Model Context Protocol (MCP) server for providing your public IP to LLMs",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai"
-      ],
-      "stars": 0,
       "language": "Python"
     },
     {
@@ -397,7 +399,7 @@
     {
       "repo": "ogulcanarbc/mock-assistant-mcp-server",
       "slug": "ogulcanarbc__mock-assistant-mcp-server",
-      "composite": 22,
+      "composite": 20,
       "description": "mcp server assistant for mock data",
       "kind": "server",
       "subkind": "integration",

@@ -38,7 +38,7 @@
         "ai",
         "database"
       ],
-      "stars": 1581,
+      "stars": 1582,
       "language": "Python",
       "similarity": 0.667,
       "score": 0.581,
@@ -59,7 +59,7 @@
         "ai",
         "search"
       ],
-      "stars": 17020,
+      "stars": 17037,
       "language": "Go",
       "similarity": 0.667,
       "score": 0.573,
@@ -79,7 +79,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3506,
+      "stars": 3516,
       "language": "Python",
       "similarity": 0.333,
       "score": 0.271,
@@ -107,6 +107,24 @@
       ]
     },
     {
+      "repo": "zcaceres/fetch-mcp",
+      "slug": "zcaceres__fetch-mcp",
+      "composite": 72,
+      "description": "A flexible HTTP fetching Model Context Protocol server.",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai"
+      ],
+      "stars": 835,
+      "language": "TypeScript",
+      "similarity": 0.5,
+      "score": 0.17,
+      "shared_capabilities": [
+        "ai"
+      ]
+    },
+    {
       "repo": "upstash/context7",
       "slug": "upstash__context7",
       "composite": 69,
@@ -116,7 +134,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 65683,
+      "stars": 65805,
       "language": "TypeScript",
       "similarity": 0.5,
       "score": 0.166,
@@ -155,7 +173,7 @@
         "ai",
         "search"
       ],
-      "stars": 31851,
+      "stars": 31922,
       "language": "Python",
       "similarity": 0.333,
       "score": 0.126,
@@ -174,29 +192,10 @@
         "web",
         "ai"
       ],
-      "stars": 40343,
+      "stars": 40450,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.122,
-      "shared_capabilities": [
-        "ai"
-      ]
-    },
-    {
-      "repo": "brave/brave-search-mcp-server",
-      "slug": "brave__brave-search-mcp-server",
-      "composite": 72,
-      "description": null,
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai",
-        "search"
-      ],
-      "stars": 1603,
-      "language": "TypeScript",
-      "similarity": 0.333,
-      "score": 0.113,
       "shared_capabilities": [
         "ai"
       ]

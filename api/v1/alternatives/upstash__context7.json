@@ -6,6 +6,42 @@
   ],
   "alternatives": [
     {
+      "repo": "zcaceres/fetch-mcp",
+      "slug": "zcaceres__fetch-mcp",
+      "composite": 72,
+      "description": "A flexible HTTP fetching Model Context Protocol server.",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai"
+      ],
+      "stars": 835,
+      "language": "TypeScript",
+      "similarity": 1.0,
+      "score": 0.339,
+      "shared_capabilities": [
+        "ai"
+      ]
+    },
+    {
+      "repo": "nikolaypavlov/mcp-myip",
+      "slug": "nikolaypavlov__mcp-myip",
+      "composite": 30,
+      "description": "A Model Context Protocol (MCP) server for providing your public IP to LLMs",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai"
+      ],
+      "stars": 0,
+      "language": "Python",
+      "similarity": 1.0,
+      "score": 0.219,
+      "shared_capabilities": [
+        "ai"
+      ]
+    },
+    {
       "repo": "rusiaaman/wcgw",
       "slug": "rusiaaman__wcgw",
       "composite": 30,
@@ -24,24 +60,6 @@
       ]
     },
     {
-      "repo": "nikolaypavlov/mcp-myip",
-      "slug": "nikolaypavlov__mcp-myip",
-      "composite": 28,
-      "description": "A Model Context Protocol (MCP) server for providing your public IP to LLMs",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai"
-      ],
-      "stars": 0,
-      "language": "Python",
-      "similarity": 1.0,
-      "score": 0.212,
-      "shared_capabilities": [
-        "ai"
-      ]
-    },
-    {
       "repo": "oraios/serena",
       "slug": "oraios__serena",
       "composite": 89,
@@ -52,7 +70,7 @@
         "ai",
         "search"
       ],
-      "stars": 31851,
+      "stars": 31922,
       "language": "Python",
       "similarity": 0.5,
       "score": 0.189,
@@ -71,7 +89,7 @@
         "web",
         "ai"
       ],
-      "stars": 40343,
+      "stars": 40450,
       "language": "TypeScript",
       "similarity": 0.5,
       "score": 0.183,
@@ -90,7 +108,7 @@
         "ai",
         "search"
       ],
-      "stars": 1603,
+      "stars": 1606,
       "language": "TypeScript",
       "similarity": 0.5,
       "score": 0.17,
@@ -109,7 +127,7 @@
         "ai",
         "database"
       ],
-      "stars": 3030,
+      "stars": 3032,
       "language": "TypeScript",
       "similarity": 0.5,
       "score": 0.17,
@@ -148,7 +166,7 @@
         "ai",
         "database"
       ],
-      "stars": 1581,
+      "stars": 1582,
       "language": "Python",
       "similarity": 0.333,
       "score": 0.116,
@@ -168,30 +186,10 @@
         "ai",
         "search"
       ],
-      "stars": 17020,
+      "stars": 17037,
       "language": "Go",
       "similarity": 0.333,
       "score": 0.115,
-      "shared_capabilities": [
-        "ai"
-      ]
-    },
-    {
-      "repo": "korotovsky/slack-mcp-server",
-      "slug": "korotovsky__slack-mcp-server",
-      "composite": 37,
-      "description": "The most powerful MCP Slack Server with no permission requirements, Apps support, GovSlack, DMs, Group DMs and smart history fetch logic.",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai",
-        "comms",
-        "web"
-      ],
-      "stars": 1905,
-      "language": "Go",
-      "similarity": 0.333,
-      "score": 0.081,
       "shared_capabilities": [
         "ai"
       ]
