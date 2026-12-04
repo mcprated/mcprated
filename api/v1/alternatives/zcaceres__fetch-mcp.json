@@ -15,7 +15,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 65805,
+      "stars": 65852,
       "language": "TypeScript",
       "similarity": 1.0,
       "score": 0.332,
@@ -62,7 +62,7 @@
     {
       "repo": "oraios/serena",
       "slug": "oraios__serena",
-      "composite": 89,
+      "composite": 86,
       "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
       "kind": "server",
       "subkind": "integration",
@@ -70,10 +70,10 @@
         "ai",
         "search"
       ],
-      "stars": 31922,
+      "stars": 31947,
       "language": "Python",
       "similarity": 0.5,
-      "score": 0.189,
+      "score": 0.185,
       "shared_capabilities": [
         "ai"
       ]
@@ -89,7 +89,7 @@
         "web",
         "ai"
       ],
-      "stars": 40450,
+      "stars": 40492,
       "language": "TypeScript",
       "similarity": 0.5,
       "score": 0.183,
@@ -108,7 +108,7 @@
         "ai",
         "search"
       ],
-      "stars": 1606,
+      "stars": 1611,
       "language": "TypeScript",
       "similarity": 0.5,
       "score": 0.17,
@@ -127,7 +127,7 @@
         "ai",
         "database"
       ],
-      "stars": 3032,
+      "stars": 3033,
       "language": "TypeScript",
       "similarity": 0.5,
       "score": 0.17,
@@ -138,7 +138,7 @@
     {
       "repo": "runekaagaard/mcp-alchemy",
       "slug": "runekaagaard__mcp-alchemy",
-      "composite": 57,
+      "composite": 55,
       "description": "A MCP (model context protocol) server that gives the LLM access to and knowledge about relational databases like SQLite, Postgresql, MySQL & MariaDB, Oracle, and MS-SQL.",
       "kind": "server",
       "subkind": "integration",
@@ -149,27 +149,7 @@
       "stars": 420,
       "language": "Python",
       "similarity": 0.5,
-      "score": 0.151,
-      "shared_capabilities": [
-        "ai"
-      ]
-    },
-    {
-      "repo": "qdrant/mcp-server-qdrant",
-      "slug": "qdrant__mcp-server-qdrant",
-      "composite": 76,
-      "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "search",
-        "ai",
-        "database"
-      ],
-      "stars": 1582,
-      "language": "Python",
-      "similarity": 0.333,
-      "score": 0.116,
+      "score": 0.148,
       "shared_capabilities": [
         "ai"
       ]
@@ -186,8 +166,28 @@
         "ai",
         "search"
       ],
-      "stars": 17037,
+      "stars": 17059,
       "language": "Go",
+      "similarity": 0.333,
+      "score": 0.115,
+      "shared_capabilities": [
+        "ai"
+      ]
+    },
+    {
+      "repo": "qdrant/mcp-server-qdrant",
+      "slug": "qdrant__mcp-server-qdrant",
+      "composite": 74,
+      "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "search",
+        "ai",
+        "database"
+      ],
+      "stars": 1582,
+      "language": "Python",
       "similarity": 0.333,
       "score": 0.115,
       "shared_capabilities": [

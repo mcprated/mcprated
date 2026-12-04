@@ -25,7 +25,7 @@
   },
   "sub_servers": [],
   "composite": 30,
-  "composite_raw": 67,
+  "composite_raw": 65,
   "axes": {
     "reliability": {
       "score": 90,
@@ -42,7 +42,7 @@
         },
         "recently_maintained": {
           "pass": true,
-          "note": "pushed 81d ago"
+          "note": "pushed 82d ago"
         },
         "has_releases": {
           "pass": true,
@@ -50,7 +50,7 @@
         },
         "tagged_release_recent": {
           "pass": true,
-          "note": "latest release 81d ago"
+          "note": "latest release 82d ago"
         },
         "version_follows_semver": {
           "pass": true,
@@ -66,7 +66,7 @@
         },
         "recent_publish": {
           "pass": true,
-          "note": "last published 81d ago"
+          "note": "last published 82d ago"
         },
         "not_deprecated": {
           "pass": true,
@@ -102,8 +102,8 @@
       }
     },
     "trust": {
-      "score": 18,
-      "passing": 2,
+      "score": 9,
+      "passing": 1,
       "total": 11,
       "signals": {
         "license_commercial": {
@@ -147,8 +147,8 @@
           "note": "no Scorecard data"
         },
         "weekly_downloads_meaningful": {
-          "pass": true,
-          "note": "110 weekly downloads"
+          "pass": false,
+          "note": "registry returned no download stats"
         }
       }
     },
@@ -187,5 +187,5 @@
     }
   ],
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-03T03:42:58+00:00"
+  "scored_at": "2026-12-04T05:15:40+00:00"
 }

@@ -2,24 +2,9 @@
   "capability": "database",
   "rule_set_version": "1.3.2",
   "taxonomy_version": "1.0",
-  "generated_at": "2026-12-03T03:42:58+00:00",
+  "generated_at": "2026-12-04T05:15:40+00:00",
   "count": 7,
   "servers": [
-    {
-      "repo": "qdrant/mcp-server-qdrant",
-      "slug": "qdrant__mcp-server-qdrant",
-      "composite": 76,
-      "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "search",
-        "ai",
-        "database"
-      ],
-      "stars": 1582,
-      "language": "Python"
-    },
     {
       "repo": "googleapis/mcp-toolbox",
       "slug": "googleapis__mcp-toolbox",
@@ -32,8 +17,23 @@
         "ai",
         "search"
       ],
-      "stars": 17037,
+      "stars": 17059,
       "language": "Go"
+    },
+    {
+      "repo": "qdrant/mcp-server-qdrant",
+      "slug": "qdrant__mcp-server-qdrant",
+      "composite": 74,
+      "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "search",
+        "ai",
+        "database"
+      ],
+      "stars": 1582,
+      "language": "Python"
     },
     {
       "repo": "supabase/mcp",
@@ -46,7 +46,7 @@
         "ai",
         "database"
       ],
-      "stars": 3032,
+      "stars": 3033,
       "language": "TypeScript"
     },
     {
@@ -60,13 +60,13 @@
         "database",
         "devtools"
       ],
-      "stars": 3516,
+      "stars": 3517,
       "language": "Python"
     },
     {
       "repo": "runekaagaard/mcp-alchemy",
       "slug": "runekaagaard__mcp-alchemy",
-      "composite": 57,
+      "composite": 55,
       "description": "A MCP (model context protocol) server that gives the LLM access to and knowledge about relational databases like SQLite, Postgresql, MySQL & MariaDB, Oracle, and MS-SQL.",
       "kind": "server",
       "subkind": "integration",
@@ -103,7 +103,7 @@
         "devtools",
         "cloud"
       ],
-      "stars": 307,
+      "stars": 306,
       "language": "JavaScript"
     }
   ]

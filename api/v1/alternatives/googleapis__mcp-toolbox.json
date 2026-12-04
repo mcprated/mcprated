@@ -10,7 +10,7 @@
     {
       "repo": "qdrant/mcp-server-qdrant",
       "slug": "qdrant__mcp-server-qdrant",
-      "composite": 76,
+      "composite": 74,
       "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
       "kind": "server",
       "subkind": "integration",
@@ -22,7 +22,7 @@
       "stars": 1582,
       "language": "Python",
       "similarity": 1.0,
-      "score": 0.872,
+      "score": 0.86,
       "shared_capabilities": [
         "ai",
         "database",
@@ -32,7 +32,7 @@
     {
       "repo": "oraios/serena",
       "slug": "oraios__serena",
-      "composite": 89,
+      "composite": 86,
       "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
       "kind": "server",
       "subkind": "integration",
@@ -40,10 +40,10 @@
         "ai",
         "search"
       ],
-      "stars": 31922,
+      "stars": 31947,
       "language": "Python",
       "similarity": 0.667,
-      "score": 0.629,
+      "score": 0.618,
       "shared_capabilities": [
         "ai",
         "search"
@@ -60,7 +60,7 @@
         "ai",
         "search"
       ],
-      "stars": 1606,
+      "stars": 1611,
       "language": "TypeScript",
       "similarity": 0.667,
       "score": 0.566,
@@ -80,7 +80,7 @@
         "ai",
         "database"
       ],
-      "stars": 3032,
+      "stars": 3033,
       "language": "TypeScript",
       "similarity": 0.667,
       "score": 0.566,
@@ -92,7 +92,7 @@
     {
       "repo": "runekaagaard/mcp-alchemy",
       "slug": "runekaagaard__mcp-alchemy",
-      "composite": 57,
+      "composite": 55,
       "description": "A MCP (model context protocol) server that gives the LLM access to and knowledge about relational databases like SQLite, Postgresql, MySQL & MariaDB, Oracle, and MS-SQL.",
       "kind": "server",
       "subkind": "integration",
@@ -103,7 +103,7 @@
       "stars": 420,
       "language": "Python",
       "similarity": 0.667,
-      "score": 0.503,
+      "score": 0.494,
       "shared_capabilities": [
         "ai",
         "database"
@@ -140,7 +140,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3516,
+      "stars": 3517,
       "language": "Python",
       "similarity": 0.25,
       "score": 0.203,
@@ -176,7 +176,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 65805,
+      "stars": 65852,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.111,
@@ -196,7 +196,7 @@
         "devtools",
         "cloud"
       ],
-      "stars": 307,
+      "stars": 306,
       "language": "JavaScript",
       "similarity": 0.2,
       "score": 0.11,
