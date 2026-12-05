@@ -1,7 +1,21 @@
 {
   "rule_set_version": "1.3.2",
-  "generated_at": "2026-12-04T05:15:40+00:00",
+  "generated_at": "2026-12-05T13:16:51+00:00",
   "by_composite": [
+    {
+      "repo": "oraios/serena",
+      "slug": "oraios__serena",
+      "composite": 89,
+      "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai",
+        "search"
+      ],
+      "stars": 31982,
+      "language": "Python"
+    },
     {
       "repo": "awslabs/mcp",
       "slug": "awslabs__mcp",
@@ -12,21 +26,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 9992,
-      "language": "Python"
-    },
-    {
-      "repo": "oraios/serena",
-      "slug": "oraios__serena",
-      "composite": 86,
-      "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai",
-        "search"
-      ],
-      "stars": 31947,
+      "stars": 9993,
       "language": "Python"
     },
     {
@@ -40,7 +40,7 @@
         "web",
         "ai"
       ],
-      "stars": 40492,
+      "stars": 40551,
       "language": "TypeScript"
     },
     {
@@ -54,7 +54,22 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6185,
+      "stars": 6186,
+      "language": "Python"
+    },
+    {
+      "repo": "qdrant/mcp-server-qdrant",
+      "slug": "qdrant__mcp-server-qdrant",
+      "composite": 76,
+      "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "search",
+        "ai",
+        "database"
+      ],
+      "stars": 1582,
       "language": "Python"
     },
     {
@@ -67,7 +82,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 34948,
+      "stars": 34991,
       "language": "Go"
     },
     {
@@ -82,23 +97,8 @@
         "ai",
         "search"
       ],
-      "stars": 17059,
+      "stars": 17072,
       "language": "Go"
-    },
-    {
-      "repo": "qdrant/mcp-server-qdrant",
-      "slug": "qdrant__mcp-server-qdrant",
-      "composite": 74,
-      "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "search",
-        "ai",
-        "database"
-      ],
-      "stars": 1582,
-      "language": "Python"
     },
     {
       "repo": "brave/brave-search-mcp-server",
@@ -111,7 +111,7 @@
         "ai",
         "search"
       ],
-      "stars": 1611,
+      "stars": 1615,
       "language": "TypeScript"
     },
     {
@@ -122,7 +122,7 @@
       "kind": "server",
       "subkind": "agent-product",
       "capabilities": [],
-      "stars": 92508,
+      "stars": 92550,
       "language": "TypeScript"
     },
     {
@@ -133,7 +133,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 92508,
+      "stars": 92550,
       "language": "TypeScript"
     },
     {
@@ -144,7 +144,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 92508,
+      "stars": 92550,
       "language": "TypeScript"
     },
     {
@@ -158,7 +158,7 @@
         "ai",
         "database"
       ],
-      "stars": 3033,
+      "stars": 3035,
       "language": "TypeScript"
     },
     {
@@ -182,7 +182,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 5296,
+      "stars": 5299,
       "language": "TypeScript"
     },
     {
@@ -195,7 +195,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 65852,
+      "stars": 65919,
       "language": "TypeScript"
     },
     {
@@ -206,7 +206,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16379,
+      "stars": 16385,
       "language": "TypeScript"
     },
     {
@@ -220,7 +220,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3517,
+      "stars": 3521,
       "language": "Python"
     },
     {
@@ -233,7 +233,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 4509,
+      "stars": 4513,
       "language": "TypeScript"
     },
     {
@@ -257,13 +257,13 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28601,
+      "stars": 28593,
       "language": "JavaScript"
     },
     {
       "repo": "runekaagaard/mcp-alchemy",
       "slug": "runekaagaard__mcp-alchemy",
-      "composite": 55,
+      "composite": 57,
       "description": "A MCP (model context protocol) server that gives the LLM access to and knowledge about relational databases like SQLite, Postgresql, MySQL & MariaDB, Oracle, and MS-SQL.",
       "kind": "server",
       "subkind": "integration",
@@ -271,7 +271,7 @@
         "database",
         "ai"
       ],
-      "stars": 420,
+      "stars": 421,
       "language": "Python"
     },
     {
@@ -284,7 +284,7 @@
       "capabilities": [
         "web"
       ],
-      "stars": 5684,
+      "stars": 5685,
       "language": "TypeScript"
     },
     {
@@ -335,7 +335,7 @@
       "kind": "server",
       "subkind": "agent-product",
       "capabilities": [],
-      "stars": 92508,
+      "stars": 92550,
       "language": "TypeScript"
     },
     {
@@ -346,7 +346,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 92508,
+      "stars": 92550,
       "language": "TypeScript"
     },
     {
@@ -357,7 +357,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 92508,
+      "stars": 92550,
       "language": "TypeScript"
     },
     {
@@ -370,7 +370,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 65852,
+      "stars": 65919,
       "language": "TypeScript"
     },
     {
@@ -384,7 +384,7 @@
         "web",
         "ai"
       ],
-      "stars": 40492,
+      "stars": 40551,
       "language": "TypeScript"
     },
     {
@@ -397,13 +397,13 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 34948,
+      "stars": 34991,
       "language": "Go"
     },
     {
       "repo": "oraios/serena",
       "slug": "oraios__serena",
-      "composite": 86,
+      "composite": 89,
       "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
       "kind": "server",
       "subkind": "integration",
@@ -411,7 +411,7 @@
         "ai",
         "search"
       ],
-      "stars": 31947,
+      "stars": 31982,
       "language": "Python"
     },
     {
@@ -422,7 +422,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28601,
+      "stars": 28593,
       "language": "JavaScript"
     },
     {
@@ -437,7 +437,7 @@
         "ai",
         "search"
       ],
-      "stars": 17059,
+      "stars": 17072,
       "language": "Go"
     },
     {
@@ -448,7 +448,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16379,
+      "stars": 16385,
       "language": "TypeScript"
     },
     {
@@ -461,7 +461,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 9992,
+      "stars": 9993,
       "language": "Python"
     },
     {
@@ -475,7 +475,7 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6185,
+      "stars": 6186,
       "language": "Python"
     },
     {
@@ -488,7 +488,7 @@
       "capabilities": [
         "web"
       ],
-      "stars": 5684,
+      "stars": 5685,
       "language": "TypeScript"
     },
     {
@@ -499,7 +499,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 5296,
+      "stars": 5299,
       "language": "TypeScript"
     },
     {
@@ -512,7 +512,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 4509,
+      "stars": 4513,
       "language": "TypeScript"
     },
     {
@@ -526,7 +526,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3517,
+      "stars": 3521,
       "language": "Python"
     },
     {
@@ -540,7 +540,7 @@
         "ai",
         "database"
       ],
-      "stars": 3033,
+      "stars": 3035,
       "language": "TypeScript"
     },
     {
@@ -569,13 +569,13 @@
         "ai",
         "search"
       ],
-      "stars": 1611,
+      "stars": 1615,
       "language": "TypeScript"
     },
     {
       "repo": "qdrant/mcp-server-qdrant",
       "slug": "qdrant__mcp-server-qdrant",
-      "composite": 74,
+      "composite": 76,
       "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
       "kind": "server",
       "subkind": "integration",
@@ -616,7 +616,7 @@
     {
       "repo": "runekaagaard/mcp-alchemy",
       "slug": "runekaagaard__mcp-alchemy",
-      "composite": 55,
+      "composite": 57,
       "description": "A MCP (model context protocol) server that gives the LLM access to and knowledge about relational databases like SQLite, Postgresql, MySQL & MariaDB, Oracle, and MS-SQL.",
       "kind": "server",
       "subkind": "integration",
@@ -624,7 +624,7 @@
         "database",
         "ai"
       ],
-      "stars": 420,
+      "stars": 421,
       "language": "Python"
     },
     {
@@ -639,7 +639,7 @@
         "devtools",
         "cloud"
       ],
-      "stars": 306,
+      "stars": 304,
       "language": "JavaScript"
     },
     {
@@ -656,17 +656,14 @@
   ],
   "by_recency": [
     {
-      "repo": "supabase/mcp",
-      "slug": "supabase__mcp",
+      "repo": "modelcontextprotocol/servers",
+      "slug": "modelcontextprotocol__servers",
       "composite": 72,
-      "description": "Connect Supabase to your AI assistants",
+      "description": "Model Context Protocol Reference Servers",
       "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai",
-        "database"
-      ],
-      "stars": 3033,
+      "subkind": "agent-product",
+      "capabilities": [],
+      "stars": 92550,
       "language": "TypeScript"
     },
     {
@@ -681,7 +678,7 @@
         "ai",
         "search"
       ],
-      "stars": 17059,
+      "stars": 17072,
       "language": "Go"
     },
     {
@@ -694,23 +691,22 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 9992,
+      "stars": 9993,
       "language": "Python"
     },
     {
-      "repo": "qdrant/mcp-server-qdrant",
-      "slug": "qdrant__mcp-server-qdrant",
-      "composite": 74,
-      "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
+      "repo": "supabase/mcp",
+      "slug": "supabase__mcp",
+      "composite": 72,
+      "description": "Connect Supabase to your AI assistants",
       "kind": "server",
       "subkind": "integration",
       "capabilities": [
-        "search",
         "ai",
         "database"
       ],
-      "stars": 1582,
-      "language": "Python"
+      "stars": 3035,
+      "language": "TypeScript"
     },
     {
       "repo": "upstash/context7",
@@ -722,7 +718,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 65852,
+      "stars": 65919,
       "language": "TypeScript"
     },
     {
@@ -735,22 +731,22 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 34948,
+      "stars": 34991,
       "language": "Go"
     },
     {
-      "repo": "brave/brave-search-mcp-server",
-      "slug": "brave__brave-search-mcp-server",
-      "composite": 72,
-      "description": null,
+      "repo": "oraios/serena",
+      "slug": "oraios__serena",
+      "composite": 89,
+      "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
       "kind": "server",
       "subkind": "integration",
       "capabilities": [
         "ai",
         "search"
       ],
-      "stars": 1611,
-      "language": "TypeScript"
+      "stars": 31982,
+      "language": "Python"
     },
     {
       "repo": "mcprated/mcprated",
@@ -766,6 +762,35 @@
       "language": "Python"
     },
     {
+      "repo": "qdrant/mcp-server-qdrant",
+      "slug": "qdrant__mcp-server-qdrant",
+      "composite": 76,
+      "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "search",
+        "ai",
+        "database"
+      ],
+      "stars": 1582,
+      "language": "Python"
+    },
+    {
+      "repo": "brave/brave-search-mcp-server",
+      "slug": "brave__brave-search-mcp-server",
+      "composite": 72,
+      "description": null,
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai",
+        "search"
+      ],
+      "stars": 1615,
+      "language": "TypeScript"
+    },
+    {
       "repo": "exa-labs/exa-mcp-server",
       "slug": "exa-labs__exa-mcp-server",
       "composite": 69,
@@ -773,7 +798,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 5296,
+      "stars": 5299,
       "language": "TypeScript"
     },
     {
@@ -784,7 +809,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28601,
+      "stars": 28593,
       "language": "JavaScript"
     },
     {
@@ -798,7 +823,7 @@
         "web",
         "ai"
       ],
-      "stars": 40492,
+      "stars": 40551,
       "language": "TypeScript"
     },
     {
@@ -815,17 +840,6 @@
       "language": "TypeScript"
     },
     {
-      "repo": "modelcontextprotocol/servers",
-      "slug": "modelcontextprotocol__servers",
-      "composite": 72,
-      "description": "Model Context Protocol Reference Servers",
-      "kind": "server",
-      "subkind": "agent-product",
-      "capabilities": [],
-      "stars": 92508,
-      "language": "TypeScript"
-    },
-    {
       "repo": "crystaldba/postgres-mcp",
       "slug": "crystaldba__postgres-mcp",
       "composite": 66,
@@ -836,21 +850,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3517,
-      "language": "Python"
-    },
-    {
-      "repo": "oraios/serena",
-      "slug": "oraios__serena",
-      "composite": 86,
-      "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai",
-        "search"
-      ],
-      "stars": 31947,
+      "stars": 3521,
       "language": "Python"
     },
     {
@@ -864,7 +864,7 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6185,
+      "stars": 6186,
       "language": "Python"
     },
     {
@@ -875,7 +875,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16379,
+      "stars": 16385,
       "language": "TypeScript"
     },
     {
@@ -901,13 +901,13 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 4509,
+      "stars": 4513,
       "language": "TypeScript"
     },
     {
       "repo": "runekaagaard/mcp-alchemy",
       "slug": "runekaagaard__mcp-alchemy",
-      "composite": 55,
+      "composite": 57,
       "description": "A MCP (model context protocol) server that gives the LLM access to and knowledge about relational databases like SQLite, Postgresql, MySQL & MariaDB, Oracle, and MS-SQL.",
       "kind": "server",
       "subkind": "integration",
@@ -915,7 +915,7 @@
         "database",
         "ai"
       ],
-      "stars": 420,
+      "stars": 421,
       "language": "Python"
     },
     {
@@ -956,7 +956,7 @@
       "capabilities": [
         "web"
       ],
-      "stars": 5684,
+      "stars": 5685,
       "language": "TypeScript"
     },
     {
@@ -971,7 +971,7 @@
         "devtools",
         "cloud"
       ],
-      "stars": 306,
+      "stars": 304,
       "language": "JavaScript"
     },
     {

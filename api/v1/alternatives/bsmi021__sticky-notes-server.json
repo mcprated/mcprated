@@ -7,30 +7,9 @@
   ],
   "alternatives": [
     {
-      "repo": "googleapis/mcp-toolbox",
-      "slug": "googleapis__mcp-toolbox",
-      "composite": 74,
-      "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
-      "kind": "server",
-      "subkind": "agent-product",
-      "capabilities": [
-        "database",
-        "ai",
-        "search"
-      ],
-      "stars": 17059,
-      "language": "Go",
-      "similarity": 0.667,
-      "score": 0.573,
-      "shared_capabilities": [
-        "database",
-        "search"
-      ]
-    },
-    {
       "repo": "qdrant/mcp-server-qdrant",
       "slug": "qdrant__mcp-server-qdrant",
-      "composite": 74,
+      "composite": 76,
       "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
       "kind": "server",
       "subkind": "integration",
@@ -42,6 +21,27 @@
       "stars": 1582,
       "language": "Python",
       "similarity": 0.667,
+      "score": 0.581,
+      "shared_capabilities": [
+        "database",
+        "search"
+      ]
+    },
+    {
+      "repo": "googleapis/mcp-toolbox",
+      "slug": "googleapis__mcp-toolbox",
+      "composite": 74,
+      "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
+      "kind": "server",
+      "subkind": "agent-product",
+      "capabilities": [
+        "database",
+        "ai",
+        "search"
+      ],
+      "stars": 17072,
+      "language": "Go",
+      "similarity": 0.667,
       "score": 0.573,
       "shared_capabilities": [
         "database",
@@ -51,7 +51,7 @@
     {
       "repo": "oraios/serena",
       "slug": "oraios__serena",
-      "composite": 86,
+      "composite": 89,
       "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
       "kind": "server",
       "subkind": "integration",
@@ -59,10 +59,10 @@
         "ai",
         "search"
       ],
-      "stars": 31947,
+      "stars": 31982,
       "language": "Python",
       "similarity": 0.333,
-      "score": 0.309,
+      "score": 0.314,
       "shared_capabilities": [
         "search"
       ]
@@ -78,7 +78,7 @@
         "ai",
         "search"
       ],
-      "stars": 1611,
+      "stars": 1615,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.283,
@@ -97,7 +97,7 @@
         "ai",
         "database"
       ],
-      "stars": 3033,
+      "stars": 3035,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.283,
@@ -116,7 +116,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3517,
+      "stars": 3521,
       "language": "Python",
       "similarity": 0.333,
       "score": 0.271,
@@ -127,7 +127,7 @@
     {
       "repo": "runekaagaard/mcp-alchemy",
       "slug": "runekaagaard__mcp-alchemy",
-      "composite": 55,
+      "composite": 57,
       "description": "A MCP (model context protocol) server that gives the LLM access to and knowledge about relational databases like SQLite, Postgresql, MySQL & MariaDB, Oracle, and MS-SQL.",
       "kind": "server",
       "subkind": "integration",
@@ -135,10 +135,10 @@
         "database",
         "ai"
       ],
-      "stars": 420,
+      "stars": 421,
       "language": "Python",
       "similarity": 0.333,
-      "score": 0.247,
+      "score": 0.252,
       "shared_capabilities": [
         "database"
       ]
@@ -155,7 +155,7 @@
         "devtools",
         "cloud"
       ],
-      "stars": 306,
+      "stars": 304,
       "language": "JavaScript",
       "similarity": 0.25,
       "score": 0.137,

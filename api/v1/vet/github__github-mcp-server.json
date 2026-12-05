@@ -2,7 +2,7 @@
   "repo": "github/github-mcp-server",
   "slug": "github__github-mcp-server",
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-04T05:15:40+00:00",
+  "scored_at": "2026-12-05T13:16:51+00:00",
   "composite": 74,
   "axes": {
     "reliability": 70,
@@ -16,8 +16,8 @@
     "devtools"
   ],
   "license": "MIT",
-  "stars": 34948,
-  "pushed_at": "2026-12-03T16:25:27Z",
+  "stars": 34991,
+  "pushed_at": "2026-12-04T13:47:15Z",
   "language": "Go",
   "hard_flags": [],
   "trust_signals": {

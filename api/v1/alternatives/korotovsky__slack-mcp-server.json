@@ -18,7 +18,7 @@
         "web",
         "ai"
       ],
-      "stars": 40492,
+      "stars": 40551,
       "language": "TypeScript",
       "similarity": 0.667,
       "score": 0.611,
@@ -37,7 +37,7 @@
       "capabilities": [
         "web"
       ],
-      "stars": 5684,
+      "stars": 5685,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.236,
@@ -73,7 +73,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 65852,
+      "stars": 65919,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.111,
@@ -84,7 +84,7 @@
     {
       "repo": "oraios/serena",
       "slug": "oraios__serena",
-      "composite": 86,
+      "composite": 89,
       "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
       "kind": "server",
       "subkind": "integration",
@@ -92,10 +92,10 @@
         "ai",
         "search"
       ],
-      "stars": 31947,
+      "stars": 31982,
       "language": "Python",
       "similarity": 0.25,
-      "score": 0.093,
+      "score": 0.094,
       "shared_capabilities": [
         "ai"
       ]
@@ -111,7 +111,7 @@
         "ai",
         "search"
       ],
-      "stars": 1611,
+      "stars": 1615,
       "language": "TypeScript",
       "similarity": 0.25,
       "score": 0.085,
@@ -130,7 +130,7 @@
         "ai",
         "database"
       ],
-      "stars": 3033,
+      "stars": 3035,
       "language": "TypeScript",
       "similarity": 0.25,
       "score": 0.085,
@@ -141,7 +141,7 @@
     {
       "repo": "runekaagaard/mcp-alchemy",
       "slug": "runekaagaard__mcp-alchemy",
-      "composite": 55,
+      "composite": 57,
       "description": "A MCP (model context protocol) server that gives the LLM access to and knowledge about relational databases like SQLite, Postgresql, MySQL & MariaDB, Oracle, and MS-SQL.",
       "kind": "server",
       "subkind": "integration",
@@ -149,10 +149,10 @@
         "database",
         "ai"
       ],
-      "stars": 420,
+      "stars": 421,
       "language": "Python",
       "similarity": 0.25,
-      "score": 0.074,
+      "score": 0.075,
       "shared_capabilities": [
         "ai"
       ]

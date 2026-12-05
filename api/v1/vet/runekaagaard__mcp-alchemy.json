@@ -2,12 +2,12 @@
   "repo": "runekaagaard/mcp-alchemy",
   "slug": "runekaagaard__mcp-alchemy",
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-04T05:15:40+00:00",
-  "composite": 55,
+  "scored_at": "2026-12-05T13:16:51+00:00",
+  "composite": 57,
   "axes": {
     "reliability": 70,
     "documentation": 80,
-    "trust": 9,
+    "trust": 18,
     "community": 60
   },
   "kind": "server",
@@ -17,7 +17,7 @@
     "ai"
   ],
   "license": "MPL-2.0",
-  "stars": 420,
+  "stars": 421,
   "pushed_at": "2026-10-15T18:27:18Z",
   "language": "Python",
   "hard_flags": [],
@@ -63,8 +63,8 @@
       "note": "no Scorecard data"
     },
     "weekly_downloads_meaningful": {
-      "passed": false,
-      "note": "registry returned no download stats"
+      "passed": true,
+      "note": "2280 weekly downloads"
     }
   },
   "quality_tier": "acceptable",

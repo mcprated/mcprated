@@ -17,10 +17,31 @@
         "ai",
         "search"
       ],
-      "stars": 1611,
+      "stars": 1615,
       "language": "TypeScript",
       "similarity": 1.0,
       "score": 0.849,
+      "shared_capabilities": [
+        "ai",
+        "search"
+      ]
+    },
+    {
+      "repo": "qdrant/mcp-server-qdrant",
+      "slug": "qdrant__mcp-server-qdrant",
+      "composite": 76,
+      "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "search",
+        "ai",
+        "database"
+      ],
+      "stars": 1582,
+      "language": "Python",
+      "similarity": 0.667,
+      "score": 0.581,
       "shared_capabilities": [
         "ai",
         "search"
@@ -38,29 +59,8 @@
         "ai",
         "search"
       ],
-      "stars": 17059,
+      "stars": 17072,
       "language": "Go",
-      "similarity": 0.667,
-      "score": 0.573,
-      "shared_capabilities": [
-        "ai",
-        "search"
-      ]
-    },
-    {
-      "repo": "qdrant/mcp-server-qdrant",
-      "slug": "qdrant__mcp-server-qdrant",
-      "composite": 74,
-      "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "search",
-        "ai",
-        "database"
-      ],
-      "stars": 1582,
-      "language": "Python",
       "similarity": 0.667,
       "score": 0.573,
       "shared_capabilities": [
@@ -115,7 +115,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 65852,
+      "stars": 65919,
       "language": "TypeScript",
       "similarity": 0.5,
       "score": 0.166,
@@ -134,7 +134,7 @@
         "web",
         "ai"
       ],
-      "stars": 40492,
+      "stars": 40551,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.122,
@@ -153,7 +153,7 @@
         "ai",
         "database"
       ],
-      "stars": 3033,
+      "stars": 3035,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.113,
