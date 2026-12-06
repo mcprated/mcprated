@@ -1,6 +1,6 @@
 {
   "repo": "modelcontextprotocol/typescript-sdk",
-  "stars": 13869,
+  "stars": 13877,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "description": "The official TypeScript SDK for Model Context Protocol servers and clients",
@@ -38,7 +38,7 @@
         },
         "recently_maintained": {
           "pass": true,
-          "note": "pushed 4d ago"
+          "note": "pushed 5d ago"
         },
         "has_releases": {
           "pass": true,
@@ -46,7 +46,7 @@
         },
         "tagged_release_recent": {
           "pass": true,
-          "note": "latest release 42d ago"
+          "note": "latest release 43d ago"
         },
         "version_follows_semver": {
           "pass": true,
@@ -62,7 +62,7 @@
         },
         "recent_publish": {
           "pass": true,
-          "note": "last published 42d ago"
+          "note": "last published 43d ago"
         },
         "not_deprecated": {
           "pass": true,
@@ -144,7 +144,7 @@
         },
         "weekly_downloads_meaningful": {
           "pass": true,
-          "note": "96817360 weekly downloads"
+          "note": "98176054 weekly downloads"
         }
       }
     },
@@ -178,5 +178,5 @@
   },
   "hard_flags": [],
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-05T13:16:51+00:00"
+  "scored_at": "2026-12-06T13:15:25+00:00"
 }
