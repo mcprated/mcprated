@@ -2,7 +2,7 @@
   "capability": "database",
   "rule_set_version": "1.3.2",
   "taxonomy_version": "1.0",
-  "generated_at": "2026-12-06T13:15:25+00:00",
+  "generated_at": "2026-12-08T15:27:51+00:00",
   "count": 7,
   "servers": [
     {
@@ -17,7 +17,7 @@
         "ai",
         "database"
       ],
-      "stars": 1583,
+      "stars": 1585,
       "language": "Python"
     },
     {
@@ -32,7 +32,7 @@
         "ai",
         "search"
       ],
-      "stars": 17091,
+      "stars": 17166,
       "language": "Go"
     },
     {
@@ -46,7 +46,7 @@
         "ai",
         "database"
       ],
-      "stars": 3036,
+      "stars": 3041,
       "language": "TypeScript"
     },
     {
@@ -60,7 +60,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3522,
+      "stars": 3527,
       "language": "Python"
     },
     {
@@ -74,7 +74,7 @@
         "database",
         "ai"
       ],
-      "stars": 421,
+      "stars": 422,
       "language": "Python"
     },
     {

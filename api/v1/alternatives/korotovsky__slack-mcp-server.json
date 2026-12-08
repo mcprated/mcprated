@@ -18,7 +18,7 @@
         "web",
         "ai"
       ],
-      "stars": 40592,
+      "stars": 40766,
       "language": "TypeScript",
       "similarity": 0.667,
       "score": 0.611,
@@ -55,7 +55,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 835,
+      "stars": 836,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.113,
@@ -73,7 +73,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 65971,
+      "stars": 66105,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.111,
@@ -84,7 +84,7 @@
     {
       "repo": "oraios/serena",
       "slug": "oraios__serena",
-      "composite": 89,
+      "composite": 86,
       "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
       "kind": "server",
       "subkind": "integration",
@@ -92,10 +92,10 @@
         "ai",
         "search"
       ],
-      "stars": 31997,
+      "stars": 32056,
       "language": "Python",
       "similarity": 0.25,
-      "score": 0.094,
+      "score": 0.093,
       "shared_capabilities": [
         "ai"
       ]
@@ -111,7 +111,7 @@
         "ai",
         "search"
       ],
-      "stars": 1618,
+      "stars": 1623,
       "language": "TypeScript",
       "similarity": 0.25,
       "score": 0.085,
@@ -130,7 +130,7 @@
         "ai",
         "database"
       ],
-      "stars": 3036,
+      "stars": 3041,
       "language": "TypeScript",
       "similarity": 0.25,
       "score": 0.085,
@@ -149,7 +149,7 @@
         "database",
         "ai"
       ],
-      "stars": 421,
+      "stars": 422,
       "language": "Python",
       "similarity": 0.25,
       "score": 0.075,
