@@ -2,7 +2,7 @@
   "repo": "crystaldba/postgres-mcp",
   "slug": "crystaldba__postgres-mcp",
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-08T15:27:51+00:00",
+  "scored_at": "2026-12-09T17:55:36+00:00",
   "composite": 66,
   "axes": {
     "reliability": 70,
@@ -64,7 +64,7 @@
     },
     "weekly_downloads_meaningful": {
       "passed": true,
-      "note": "140562 weekly downloads"
+      "note": "141138 weekly downloads"
     }
   },
   "quality_tier": "acceptable",
