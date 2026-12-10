@@ -2,7 +2,7 @@
   "capability": "devtools",
   "rule_set_version": "1.3.2",
   "taxonomy_version": "1.0",
-  "generated_at": "2026-12-09T17:55:36+00:00",
+  "generated_at": "2026-12-10T19:32:56+00:00",
   "count": 7,
   "servers": [
     {
@@ -16,7 +16,7 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6198,
+      "stars": 6200,
       "language": "Python"
     },
     {
@@ -29,7 +29,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35097,
+      "stars": 35121,
       "language": "Go"
     },
     {
@@ -43,7 +43,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3527,
+      "stars": 3529,
       "language": "Python"
     },
     {

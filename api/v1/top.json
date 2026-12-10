@@ -1,7 +1,21 @@
 {
   "rule_set_version": "1.3.2",
-  "generated_at": "2026-12-09T17:55:36+00:00",
+  "generated_at": "2026-12-10T19:32:56+00:00",
   "by_composite": [
+    {
+      "repo": "oraios/serena",
+      "slug": "oraios__serena",
+      "composite": 89,
+      "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai",
+        "search"
+      ],
+      "stars": 32107,
+      "language": "Python"
+    },
     {
       "repo": "awslabs/mcp",
       "slug": "awslabs__mcp",
@@ -12,21 +26,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 10013,
-      "language": "Python"
-    },
-    {
-      "repo": "oraios/serena",
-      "slug": "oraios__serena",
-      "composite": 86,
-      "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai",
-        "search"
-      ],
-      "stars": 32086,
+      "stars": 10016,
       "language": "Python"
     },
     {
@@ -40,7 +40,7 @@
         "web",
         "ai"
       ],
-      "stars": 40824,
+      "stars": 40881,
       "language": "TypeScript"
     },
     {
@@ -54,7 +54,7 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6198,
+      "stars": 6200,
       "language": "Python"
     },
     {
@@ -82,7 +82,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35097,
+      "stars": 35121,
       "language": "Go"
     },
     {
@@ -97,7 +97,7 @@
         "ai",
         "search"
       ],
-      "stars": 17181,
+      "stars": 17195,
       "language": "Go"
     },
     {
@@ -111,7 +111,7 @@
         "ai",
         "search"
       ],
-      "stars": 1624,
+      "stars": 1628,
       "language": "TypeScript"
     },
     {
@@ -122,7 +122,7 @@
       "kind": "server",
       "subkind": "agent-product",
       "capabilities": [],
-      "stars": 92688,
+      "stars": 92718,
       "language": "TypeScript"
     },
     {
@@ -133,7 +133,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 92688,
+      "stars": 92718,
       "language": "TypeScript"
     },
     {
@@ -144,7 +144,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 92688,
+      "stars": 92718,
       "language": "TypeScript"
     },
     {
@@ -158,7 +158,7 @@
         "ai",
         "database"
       ],
-      "stars": 3044,
+      "stars": 3046,
       "language": "TypeScript"
     },
     {
@@ -182,7 +182,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 5315,
+      "stars": 5318,
       "language": "TypeScript"
     },
     {
@@ -195,7 +195,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66166,
+      "stars": 66213,
       "language": "TypeScript"
     },
     {
@@ -206,7 +206,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16418,
+      "stars": 16426,
       "language": "TypeScript"
     },
     {
@@ -220,7 +220,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3527,
+      "stars": 3529,
       "language": "Python"
     },
     {
@@ -257,7 +257,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28615,
+      "stars": 28614,
       "language": "JavaScript"
     },
     {
@@ -284,7 +284,7 @@
       "capabilities": [
         "web"
       ],
-      "stars": 5686,
+      "stars": 5687,
       "language": "TypeScript"
     },
     {
@@ -335,7 +335,7 @@
       "kind": "server",
       "subkind": "agent-product",
       "capabilities": [],
-      "stars": 92688,
+      "stars": 92718,
       "language": "TypeScript"
     },
     {
@@ -346,7 +346,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 92688,
+      "stars": 92718,
       "language": "TypeScript"
     },
     {
@@ -357,7 +357,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 92688,
+      "stars": 92718,
       "language": "TypeScript"
     },
     {
@@ -370,7 +370,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66166,
+      "stars": 66213,
       "language": "TypeScript"
     },
     {
@@ -384,7 +384,7 @@
         "web",
         "ai"
       ],
-      "stars": 40824,
+      "stars": 40881,
       "language": "TypeScript"
     },
     {
@@ -397,13 +397,13 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35097,
+      "stars": 35121,
       "language": "Go"
     },
     {
       "repo": "oraios/serena",
       "slug": "oraios__serena",
-      "composite": 86,
+      "composite": 89,
       "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
       "kind": "server",
       "subkind": "integration",
@@ -411,7 +411,7 @@
         "ai",
         "search"
       ],
-      "stars": 32086,
+      "stars": 32107,
       "language": "Python"
     },
     {
@@ -422,7 +422,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28615,
+      "stars": 28614,
       "language": "JavaScript"
     },
     {
@@ -437,7 +437,7 @@
         "ai",
         "search"
       ],
-      "stars": 17181,
+      "stars": 17195,
       "language": "Go"
     },
     {
@@ -448,7 +448,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16418,
+      "stars": 16426,
       "language": "TypeScript"
     },
     {
@@ -461,7 +461,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 10013,
+      "stars": 10016,
       "language": "Python"
     },
     {
@@ -475,7 +475,7 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6198,
+      "stars": 6200,
       "language": "Python"
     },
     {
@@ -488,7 +488,7 @@
       "capabilities": [
         "web"
       ],
-      "stars": 5686,
+      "stars": 5687,
       "language": "TypeScript"
     },
     {
@@ -499,7 +499,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 5315,
+      "stars": 5318,
       "language": "TypeScript"
     },
     {
@@ -526,7 +526,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3527,
+      "stars": 3529,
       "language": "Python"
     },
     {
@@ -540,7 +540,7 @@
         "ai",
         "database"
       ],
-      "stars": 3044,
+      "stars": 3046,
       "language": "TypeScript"
     },
     {
@@ -555,7 +555,7 @@
         "comms",
         "web"
       ],
-      "stars": 1924,
+      "stars": 1926,
       "language": "Go"
     },
     {
@@ -569,7 +569,7 @@
         "ai",
         "search"
       ],
-      "stars": 1624,
+      "stars": 1628,
       "language": "TypeScript"
     },
     {
@@ -656,17 +656,31 @@
   ],
   "by_recency": [
     {
-      "repo": "sooperset/mcp-atlassian",
-      "slug": "sooperset__mcp-atlassian",
-      "composite": 82,
-      "description": "MCP server for Atlassian tools (Confluence, Jira)",
+      "repo": "googleapis/mcp-toolbox",
+      "slug": "googleapis__mcp-toolbox",
+      "composite": 74,
+      "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
       "kind": "server",
-      "subkind": "integration",
+      "subkind": "agent-product",
       "capabilities": [
-        "productivity",
-        "devtools"
+        "database",
+        "ai",
+        "search"
       ],
-      "stars": 6198,
+      "stars": 17195,
+      "language": "Go"
+    },
+    {
+      "repo": "awslabs/mcp",
+      "slug": "awslabs__mcp",
+      "composite": 86,
+      "description": "Open source MCP Servers for AWS",
+      "kind": "server",
+      "subkind": "agent-product",
+      "capabilities": [
+        "cloud"
+      ],
+      "stars": 10016,
       "language": "Python"
     },
     {
@@ -680,49 +694,31 @@
         "web",
         "ai"
       ],
-      "stars": 40824,
+      "stars": 40881,
       "language": "TypeScript"
     },
     {
-      "repo": "brave/brave-search-mcp-server",
-      "slug": "brave__brave-search-mcp-server",
-      "composite": 72,
-      "description": null,
+      "repo": "github/github-mcp-server",
+      "slug": "github__github-mcp-server",
+      "composite": 74,
+      "description": "GitHub's official MCP Server",
       "kind": "server",
       "subkind": "integration",
       "capabilities": [
-        "ai",
-        "search"
+        "devtools"
       ],
-      "stars": 1624,
-      "language": "TypeScript"
-    },
-    {
-      "repo": "googleapis/mcp-toolbox",
-      "slug": "googleapis__mcp-toolbox",
-      "composite": 74,
-      "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
-      "kind": "server",
-      "subkind": "agent-product",
-      "capabilities": [
-        "database",
-        "ai",
-        "search"
-      ],
-      "stars": 17181,
+      "stars": 35121,
       "language": "Go"
     },
     {
-      "repo": "upstash/context7",
-      "slug": "upstash__context7",
-      "composite": 69,
-      "description": "Context7 Platform -- Up-to-date docs for AI agents",
+      "repo": "modelcontextprotocol/servers",
+      "slug": "modelcontextprotocol__servers",
+      "composite": 72,
+      "description": "Model Context Protocol Reference Servers",
       "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai"
-      ],
-      "stars": 66166,
+      "subkind": "agent-product",
+      "capabilities": [],
+      "stars": 92718,
       "language": "TypeScript"
     },
     {
@@ -736,21 +732,63 @@
         "ai",
         "database"
       ],
-      "stars": 3044,
+      "stars": 3046,
       "language": "TypeScript"
     },
     {
-      "repo": "awslabs/mcp",
-      "slug": "awslabs__mcp",
-      "composite": 86,
-      "description": "Open source MCP Servers for AWS",
+      "repo": "upstash/context7",
+      "slug": "upstash__context7",
+      "composite": 69,
+      "description": "Context7 Platform -- Up-to-date docs for AI agents",
       "kind": "server",
-      "subkind": "agent-product",
+      "subkind": "integration",
       "capabilities": [
-        "cloud"
+        "ai"
       ],
-      "stars": 10013,
+      "stars": 66213,
+      "language": "TypeScript"
+    },
+    {
+      "repo": "oraios/serena",
+      "slug": "oraios__serena",
+      "composite": 89,
+      "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai",
+        "search"
+      ],
+      "stars": 32107,
       "language": "Python"
+    },
+    {
+      "repo": "sooperset/mcp-atlassian",
+      "slug": "sooperset__mcp-atlassian",
+      "composite": 82,
+      "description": "MCP server for Atlassian tools (Confluence, Jira)",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "productivity",
+        "devtools"
+      ],
+      "stars": 6200,
+      "language": "Python"
+    },
+    {
+      "repo": "brave/brave-search-mcp-server",
+      "slug": "brave__brave-search-mcp-server",
+      "composite": 72,
+      "description": null,
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai",
+        "search"
+      ],
+      "stars": 1628,
+      "language": "TypeScript"
     },
     {
       "repo": "mcprated/mcprated",
@@ -766,17 +804,6 @@
       "language": "Python"
     },
     {
-      "repo": "modelcontextprotocol/servers",
-      "slug": "modelcontextprotocol__servers",
-      "composite": 72,
-      "description": "Model Context Protocol Reference Servers",
-      "kind": "server",
-      "subkind": "agent-product",
-      "capabilities": [],
-      "stars": 92688,
-      "language": "TypeScript"
-    },
-    {
       "repo": "GLips/Figma-Context-MCP",
       "slug": "GLips__Figma-Context-MCP",
       "composite": 67,
@@ -784,35 +811,8 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16418,
+      "stars": 16426,
       "language": "TypeScript"
-    },
-    {
-      "repo": "github/github-mcp-server",
-      "slug": "github__github-mcp-server",
-      "composite": 74,
-      "description": "GitHub's official MCP Server",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "devtools"
-      ],
-      "stars": 35097,
-      "language": "Go"
-    },
-    {
-      "repo": "oraios/serena",
-      "slug": "oraios__serena",
-      "composite": 86,
-      "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai",
-        "search"
-      ],
-      "stars": 32086,
-      "language": "Python"
     },
     {
       "repo": "qdrant/mcp-server-qdrant",
@@ -837,7 +837,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 5315,
+      "stars": 5318,
       "language": "TypeScript"
     },
     {
@@ -848,7 +848,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28615,
+      "stars": 28614,
       "language": "JavaScript"
     },
     {
@@ -875,7 +875,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3527,
+      "stars": 3529,
       "language": "Python"
     },
     {
@@ -943,7 +943,7 @@
         "comms",
         "web"
       ],
-      "stars": 1924,
+      "stars": 1926,
       "language": "Go"
     },
     {
@@ -956,7 +956,7 @@
       "capabilities": [
         "web"
       ],
-      "stars": 5686,
+      "stars": 5687,
       "language": "TypeScript"
     },
     {

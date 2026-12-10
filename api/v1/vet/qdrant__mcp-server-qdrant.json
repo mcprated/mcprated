@@ -2,7 +2,7 @@
   "repo": "qdrant/mcp-server-qdrant",
   "slug": "qdrant__mcp-server-qdrant",
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-09T17:55:36+00:00",
+  "scored_at": "2026-12-10T19:32:56+00:00",
   "composite": 76,
   "axes": {
     "reliability": 90,
@@ -65,7 +65,7 @@
     },
     "weekly_downloads_meaningful": {
       "passed": true,
-      "note": "5377 weekly downloads"
+      "note": "5360 weekly downloads"
     }
   },
   "quality_tier": "solid",
