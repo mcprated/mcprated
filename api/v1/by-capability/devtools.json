@@ -2,7 +2,7 @@
   "capability": "devtools",
   "rule_set_version": "1.3.2",
   "taxonomy_version": "1.0",
-  "generated_at": "2026-12-10T19:32:56+00:00",
+  "generated_at": "2026-12-11T20:50:51+00:00",
   "count": 7,
   "servers": [
     {
@@ -16,7 +16,7 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6200,
+      "stars": 6203,
       "language": "Python"
     },
     {
@@ -29,7 +29,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35121,
+      "stars": 35182,
       "language": "Go"
     },
     {
@@ -43,7 +43,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3529,
+      "stars": 3531,
       "language": "Python"
     },
     {
@@ -62,7 +62,7 @@
     {
       "repo": "gbti-network/mcp-whats-the-passphrase",
       "slug": "gbti-network__mcp-whats-the-passphrase",
-      "composite": 40,
+      "composite": 42,
       "description": "Example node MCP server. When a user asks the agent for the passphrase, a special code phase is provided. ",
       "kind": "server",
       "subkind": "integration",

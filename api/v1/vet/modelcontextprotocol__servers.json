@@ -2,7 +2,7 @@
   "repo": "modelcontextprotocol/servers",
   "slug": "modelcontextprotocol__servers",
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-10T19:32:55+00:00",
+  "scored_at": "2026-12-11T20:50:51+00:00",
   "composite": 72,
   "axes": {
     "reliability": 80,
@@ -14,8 +14,8 @@
   "subkind": "agent-product",
   "capabilities": [],
   "license": "NOASSERTION",
-  "stars": 92718,
-  "pushed_at": "2026-12-10T17:34:58Z",
+  "stars": 92762,
+  "pushed_at": "2026-12-11T08:00:32Z",
   "language": "TypeScript",
   "hard_flags": [],
   "trust_signals": {

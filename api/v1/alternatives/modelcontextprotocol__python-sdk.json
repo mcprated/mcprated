@@ -33,7 +33,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66213,
+      "stars": 66259,
       "language": "TypeScript",
       "similarity": 1.0,
       "score": 0.332,
@@ -88,7 +88,7 @@
         "ai",
         "search"
       ],
-      "stars": 32107,
+      "stars": 32130,
       "language": "Python",
       "similarity": 0.5,
       "score": 0.189,
@@ -107,7 +107,7 @@
         "web",
         "ai"
       ],
-      "stars": 40881,
+      "stars": 40911,
       "language": "TypeScript",
       "similarity": 0.5,
       "score": 0.183,
@@ -126,7 +126,7 @@
         "ai",
         "search"
       ],
-      "stars": 1628,
+      "stars": 1631,
       "language": "TypeScript",
       "similarity": 0.5,
       "score": 0.17,
@@ -145,7 +145,7 @@
         "ai",
         "database"
       ],
-      "stars": 3046,
+      "stars": 3052,
       "language": "TypeScript",
       "similarity": 0.5,
       "score": 0.17,
@@ -173,21 +173,21 @@
       ]
     },
     {
-      "repo": "qdrant/mcp-server-qdrant",
-      "slug": "qdrant__mcp-server-qdrant",
-      "composite": 76,
-      "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
+      "repo": "googleapis/mcp-toolbox",
+      "slug": "googleapis__mcp-toolbox",
+      "composite": 74,
+      "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
       "kind": "server",
-      "subkind": "integration",
+      "subkind": "agent-product",
       "capabilities": [
-        "search",
+        "database",
         "ai",
-        "database"
+        "search"
       ],
-      "stars": 1586,
-      "language": "Python",
+      "stars": 17200,
+      "language": "Go",
       "similarity": 0.333,
-      "score": 0.116,
+      "score": 0.115,
       "shared_capabilities": [
         "ai"
       ]

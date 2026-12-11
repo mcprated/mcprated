@@ -2,7 +2,7 @@
   "repo": "oraios/serena",
   "slug": "oraios__serena",
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-10T19:32:56+00:00",
+  "scored_at": "2026-12-11T20:50:51+00:00",
   "composite": 89,
   "axes": {
     "reliability": 100,
@@ -17,8 +17,8 @@
     "search"
   ],
   "license": "NOASSERTION",
-  "stars": 32107,
-  "pushed_at": "2026-12-10T11:29:41Z",
+  "stars": 32130,
+  "pushed_at": "2026-12-11T16:22:47Z",
   "language": "Python",
   "hard_flags": [],
   "trust_signals": {
@@ -64,7 +64,7 @@
     },
     "weekly_downloads_meaningful": {
       "passed": true,
-      "note": "29955 weekly downloads"
+      "note": "30046 weekly downloads"
     }
   },
   "quality_tier": "solid",

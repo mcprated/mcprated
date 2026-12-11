@@ -2,7 +2,7 @@
   "repo": "exa-labs/exa-mcp-server",
   "slug": "exa-labs__exa-mcp-server",
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-10T19:32:55+00:00",
+  "scored_at": "2026-12-11T20:50:51+00:00",
   "composite": 69,
   "axes": {
     "reliability": 60,
@@ -14,7 +14,7 @@
   "subkind": "integration",
   "capabilities": [],
   "license": "MIT",
-  "stars": 5318,
+  "stars": 5322,
   "pushed_at": "2026-12-02T01:44:22Z",
   "language": "TypeScript",
   "hard_flags": [],
@@ -61,7 +61,7 @@
     },
     "weekly_downloads_meaningful": {
       "passed": true,
-      "note": "22572 weekly downloads"
+      "note": "25236 weekly downloads"
     }
   },
   "quality_tier": "acceptable",

@@ -2,7 +2,7 @@
   "capability": "ai",
   "rule_set_version": "1.3.2",
   "taxonomy_version": "1.0",
-  "generated_at": "2026-12-10T19:32:56+00:00",
+  "generated_at": "2026-12-11T20:50:51+00:00",
   "count": 12,
   "servers": [
     {
@@ -16,7 +16,7 @@
         "ai",
         "search"
       ],
-      "stars": 32107,
+      "stars": 32130,
       "language": "Python"
     },
     {
@@ -30,23 +30,8 @@
         "web",
         "ai"
       ],
-      "stars": 40881,
+      "stars": 40911,
       "language": "TypeScript"
-    },
-    {
-      "repo": "qdrant/mcp-server-qdrant",
-      "slug": "qdrant__mcp-server-qdrant",
-      "composite": 76,
-      "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "search",
-        "ai",
-        "database"
-      ],
-      "stars": 1586,
-      "language": "Python"
     },
     {
       "repo": "googleapis/mcp-toolbox",
@@ -60,8 +45,23 @@
         "ai",
         "search"
       ],
-      "stars": 17195,
+      "stars": 17200,
       "language": "Go"
+    },
+    {
+      "repo": "qdrant/mcp-server-qdrant",
+      "slug": "qdrant__mcp-server-qdrant",
+      "composite": 74,
+      "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "search",
+        "ai",
+        "database"
+      ],
+      "stars": 1586,
+      "language": "Python"
     },
     {
       "repo": "brave/brave-search-mcp-server",
@@ -74,7 +74,7 @@
         "ai",
         "search"
       ],
-      "stars": 1628,
+      "stars": 1631,
       "language": "TypeScript"
     },
     {
@@ -88,7 +88,7 @@
         "ai",
         "database"
       ],
-      "stars": 3046,
+      "stars": 3052,
       "language": "TypeScript"
     },
     {
@@ -114,7 +114,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66213,
+      "stars": 66259,
       "language": "TypeScript"
     },
     {
@@ -143,7 +143,7 @@
         "comms",
         "web"
       ],
-      "stars": 1926,
+      "stars": 1927,
       "language": "Go"
     },
     {
