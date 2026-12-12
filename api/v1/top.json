@@ -1,6 +1,6 @@
 {
   "rule_set_version": "1.3.2",
-  "generated_at": "2026-12-11T20:50:51+00:00",
+  "generated_at": "2026-12-12T19:32:40+00:00",
   "by_composite": [
     {
       "repo": "oraios/serena",
@@ -13,7 +13,7 @@
         "ai",
         "search"
       ],
-      "stars": 32130,
+      "stars": 32157,
       "language": "Python"
     },
     {
@@ -26,7 +26,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 10019,
+      "stars": 10022,
       "language": "Python"
     },
     {
@@ -40,7 +40,7 @@
         "web",
         "ai"
       ],
-      "stars": 40911,
+      "stars": 40950,
       "language": "TypeScript"
     },
     {
@@ -54,7 +54,7 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6203,
+      "stars": 6204,
       "language": "Python"
     },
     {
@@ -67,7 +67,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35182,
+      "stars": 35220,
       "language": "Go"
     },
     {
@@ -82,7 +82,7 @@
         "ai",
         "search"
       ],
-      "stars": 17200,
+      "stars": 17209,
       "language": "Go"
     },
     {
@@ -97,7 +97,7 @@
         "ai",
         "database"
       ],
-      "stars": 1586,
+      "stars": 1587,
       "language": "Python"
     },
     {
@@ -111,7 +111,7 @@
         "ai",
         "search"
       ],
-      "stars": 1631,
+      "stars": 1632,
       "language": "TypeScript"
     },
     {
@@ -122,7 +122,7 @@
       "kind": "server",
       "subkind": "agent-product",
       "capabilities": [],
-      "stars": 92762,
+      "stars": 92792,
       "language": "TypeScript"
     },
     {
@@ -133,7 +133,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 92762,
+      "stars": 92792,
       "language": "TypeScript"
     },
     {
@@ -144,7 +144,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 92762,
+      "stars": 92792,
       "language": "TypeScript"
     },
     {
@@ -158,7 +158,7 @@
         "ai",
         "database"
       ],
-      "stars": 3052,
+      "stars": 3055,
       "language": "TypeScript"
     },
     {
@@ -171,7 +171,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 835,
+      "stars": 837,
       "language": "TypeScript"
     },
     {
@@ -182,7 +182,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 5322,
+      "stars": 5329,
       "language": "TypeScript"
     },
     {
@@ -195,7 +195,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66259,
+      "stars": 66303,
       "language": "TypeScript"
     },
     {
@@ -206,7 +206,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16431,
+      "stars": 16436,
       "language": "TypeScript"
     },
     {
@@ -220,7 +220,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3531,
+      "stars": 3533,
       "language": "Python"
     },
     {
@@ -233,7 +233,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 4527,
+      "stars": 4531,
       "language": "TypeScript"
     },
     {
@@ -257,7 +257,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28617,
+      "stars": 28616,
       "language": "JavaScript"
     },
     {
@@ -335,7 +335,7 @@
       "kind": "server",
       "subkind": "agent-product",
       "capabilities": [],
-      "stars": 92762,
+      "stars": 92792,
       "language": "TypeScript"
     },
     {
@@ -346,7 +346,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 92762,
+      "stars": 92792,
       "language": "TypeScript"
     },
     {
@@ -357,7 +357,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 92762,
+      "stars": 92792,
       "language": "TypeScript"
     },
     {
@@ -370,7 +370,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66259,
+      "stars": 66303,
       "language": "TypeScript"
     },
     {
@@ -384,7 +384,7 @@
         "web",
         "ai"
       ],
-      "stars": 40911,
+      "stars": 40950,
       "language": "TypeScript"
     },
     {
@@ -397,7 +397,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35182,
+      "stars": 35220,
       "language": "Go"
     },
     {
@@ -411,7 +411,7 @@
         "ai",
         "search"
       ],
-      "stars": 32130,
+      "stars": 32157,
       "language": "Python"
     },
     {
@@ -422,7 +422,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28617,
+      "stars": 28616,
       "language": "JavaScript"
     },
     {
@@ -437,7 +437,7 @@
         "ai",
         "search"
       ],
-      "stars": 17200,
+      "stars": 17209,
       "language": "Go"
     },
     {
@@ -448,7 +448,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16431,
+      "stars": 16436,
       "language": "TypeScript"
     },
     {
@@ -461,7 +461,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 10019,
+      "stars": 10022,
       "language": "Python"
     },
     {
@@ -475,7 +475,7 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6203,
+      "stars": 6204,
       "language": "Python"
     },
     {
@@ -499,7 +499,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 5322,
+      "stars": 5329,
       "language": "TypeScript"
     },
     {
@@ -512,7 +512,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 4527,
+      "stars": 4531,
       "language": "TypeScript"
     },
     {
@@ -526,7 +526,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3531,
+      "stars": 3533,
       "language": "Python"
     },
     {
@@ -540,7 +540,7 @@
         "ai",
         "database"
       ],
-      "stars": 3052,
+      "stars": 3055,
       "language": "TypeScript"
     },
     {
@@ -569,7 +569,7 @@
         "ai",
         "search"
       ],
-      "stars": 1631,
+      "stars": 1632,
       "language": "TypeScript"
     },
     {
@@ -584,7 +584,7 @@
         "ai",
         "database"
       ],
-      "stars": 1586,
+      "stars": 1587,
       "language": "Python"
     },
     {
@@ -597,7 +597,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 835,
+      "stars": 837,
       "language": "TypeScript"
     },
     {
@@ -656,6 +656,20 @@
   ],
   "by_recency": [
     {
+      "repo": "brave/brave-search-mcp-server",
+      "slug": "brave__brave-search-mcp-server",
+      "composite": 72,
+      "description": null,
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai",
+        "search"
+      ],
+      "stars": 1632,
+      "language": "TypeScript"
+    },
+    {
       "repo": "googleapis/mcp-toolbox",
       "slug": "googleapis__mcp-toolbox",
       "composite": 74,
@@ -667,36 +681,8 @@
         "ai",
         "search"
       ],
-      "stars": 17200,
+      "stars": 17209,
       "language": "Go"
-    },
-    {
-      "repo": "supabase/mcp",
-      "slug": "supabase__mcp",
-      "composite": 72,
-      "description": "Connect Supabase to your AI assistants",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai",
-        "database"
-      ],
-      "stars": 3052,
-      "language": "TypeScript"
-    },
-    {
-      "repo": "brave/brave-search-mcp-server",
-      "slug": "brave__brave-search-mcp-server",
-      "composite": 72,
-      "description": null,
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai",
-        "search"
-      ],
-      "stars": 1631,
-      "language": "TypeScript"
     },
     {
       "repo": "awslabs/mcp",
@@ -708,21 +694,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 10019,
-      "language": "Python"
-    },
-    {
-      "repo": "oraios/serena",
-      "slug": "oraios__serena",
-      "composite": 89,
-      "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai",
-        "search"
-      ],
-      "stars": 32130,
+      "stars": 10022,
       "language": "Python"
     },
     {
@@ -735,31 +707,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66259,
-      "language": "TypeScript"
-    },
-    {
-      "repo": "github/github-mcp-server",
-      "slug": "github__github-mcp-server",
-      "composite": 74,
-      "description": "GitHub's official MCP Server",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "devtools"
-      ],
-      "stars": 35182,
-      "language": "Go"
-    },
-    {
-      "repo": "modelcontextprotocol/servers",
-      "slug": "modelcontextprotocol__servers",
-      "composite": 72,
-      "description": "Model Context Protocol Reference Servers",
-      "kind": "server",
-      "subkind": "agent-product",
-      "capabilities": [],
-      "stars": 92762,
+      "stars": 66303,
       "language": "TypeScript"
     },
     {
@@ -773,7 +721,21 @@
         "web",
         "ai"
       ],
-      "stars": 40911,
+      "stars": 40950,
+      "language": "TypeScript"
+    },
+    {
+      "repo": "supabase/mcp",
+      "slug": "supabase__mcp",
+      "composite": 72,
+      "description": "Connect Supabase to your AI assistants",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai",
+        "database"
+      ],
+      "stars": 3055,
       "language": "TypeScript"
     },
     {
@@ -790,6 +752,44 @@
       "language": "Python"
     },
     {
+      "repo": "oraios/serena",
+      "slug": "oraios__serena",
+      "composite": 89,
+      "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai",
+        "search"
+      ],
+      "stars": 32157,
+      "language": "Python"
+    },
+    {
+      "repo": "github/github-mcp-server",
+      "slug": "github__github-mcp-server",
+      "composite": 74,
+      "description": "GitHub's official MCP Server",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "devtools"
+      ],
+      "stars": 35220,
+      "language": "Go"
+    },
+    {
+      "repo": "modelcontextprotocol/servers",
+      "slug": "modelcontextprotocol__servers",
+      "composite": 72,
+      "description": "Model Context Protocol Reference Servers",
+      "kind": "server",
+      "subkind": "agent-product",
+      "capabilities": [],
+      "stars": 92792,
+      "language": "TypeScript"
+    },
+    {
       "repo": "sooperset/mcp-atlassian",
       "slug": "sooperset__mcp-atlassian",
       "composite": 82,
@@ -800,7 +800,7 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6203,
+      "stars": 6204,
       "language": "Python"
     },
     {
@@ -811,7 +811,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16431,
+      "stars": 16436,
       "language": "TypeScript"
     },
     {
@@ -826,7 +826,7 @@
         "ai",
         "database"
       ],
-      "stars": 1586,
+      "stars": 1587,
       "language": "Python"
     },
     {
@@ -837,7 +837,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 5322,
+      "stars": 5329,
       "language": "TypeScript"
     },
     {
@@ -848,7 +848,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28617,
+      "stars": 28616,
       "language": "JavaScript"
     },
     {
@@ -861,7 +861,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 835,
+      "stars": 837,
       "language": "TypeScript"
     },
     {
@@ -875,7 +875,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3531,
+      "stars": 3533,
       "language": "Python"
     },
     {
@@ -901,7 +901,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 4527,
+      "stars": 4531,
       "language": "TypeScript"
     },
     {

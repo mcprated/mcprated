@@ -2,7 +2,7 @@
   "capability": "ai",
   "rule_set_version": "1.3.2",
   "taxonomy_version": "1.0",
-  "generated_at": "2026-12-11T20:50:51+00:00",
+  "generated_at": "2026-12-12T19:32:40+00:00",
   "count": 12,
   "servers": [
     {
@@ -16,7 +16,7 @@
         "ai",
         "search"
       ],
-      "stars": 32130,
+      "stars": 32157,
       "language": "Python"
     },
     {
@@ -30,7 +30,7 @@
         "web",
         "ai"
       ],
-      "stars": 40911,
+      "stars": 40950,
       "language": "TypeScript"
     },
     {
@@ -45,7 +45,7 @@
         "ai",
         "search"
       ],
-      "stars": 17200,
+      "stars": 17209,
       "language": "Go"
     },
     {
@@ -60,7 +60,7 @@
         "ai",
         "database"
       ],
-      "stars": 1586,
+      "stars": 1587,
       "language": "Python"
     },
     {
@@ -74,7 +74,7 @@
         "ai",
         "search"
       ],
-      "stars": 1631,
+      "stars": 1632,
       "language": "TypeScript"
     },
     {
@@ -88,7 +88,7 @@
         "ai",
         "database"
       ],
-      "stars": 3052,
+      "stars": 3055,
       "language": "TypeScript"
     },
     {
@@ -101,7 +101,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 835,
+      "stars": 837,
       "language": "TypeScript"
     },
     {
@@ -114,7 +114,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66259,
+      "stars": 66303,
       "language": "TypeScript"
     },
     {
