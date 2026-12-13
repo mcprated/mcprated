@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:32:40+00:00",
+  "generated_at": "2026-12-13T19:03:58+00:00",
   "rule_set_version": "1.3.2",
   "taxonomy_version": "1.0",
   "count": 32,
@@ -14,7 +14,7 @@
         "trust": 55,
         "community": 100
       },
-      "stars": 32157,
+      "stars": 32191,
       "language": "Python",
       "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
       "kind": "server",
@@ -38,7 +38,7 @@
         "trust": 73,
         "community": 100
       },
-      "stars": 10022,
+      "stars": 10023,
       "language": "Python",
       "description": "Open source MCP Servers for AWS",
       "kind": "server",
@@ -61,7 +61,7 @@
         "trust": 36,
         "community": 100
       },
-      "stars": 40950,
+      "stars": 40989,
       "language": "TypeScript",
       "description": "Playwright MCP server",
       "kind": "server",
@@ -85,7 +85,7 @@
         "trust": 36,
         "community": 100
       },
-      "stars": 13903,
+      "stars": 13908,
       "language": "TypeScript",
       "description": "The official TypeScript SDK for Model Context Protocol servers and clients",
       "kind": "framework",
@@ -106,7 +106,7 @@
         "trust": 27,
         "community": 100
       },
-      "stars": 6204,
+      "stars": 6205,
       "language": "Python",
       "description": "MCP server for Atlassian tools (Confluence, Jira)",
       "kind": "server",
@@ -130,7 +130,7 @@
         "trust": 36,
         "community": 80
       },
-      "stars": 25135,
+      "stars": 25143,
       "language": "Python",
       "description": "The official Python SDK for Model Context Protocol servers and clients",
       "kind": "framework",
@@ -153,7 +153,7 @@
         "trust": 27,
         "community": 100
       },
-      "stars": 35220,
+      "stars": 35252,
       "language": "Go",
       "description": "GitHub's official MCP Server",
       "kind": "server",
@@ -176,7 +176,7 @@
         "trust": 27,
         "community": 100
       },
-      "stars": 17209,
+      "stars": 17224,
       "language": "Go",
       "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
       "kind": "server",
@@ -226,7 +226,7 @@
         "trust": 27,
         "community": 80
       },
-      "stars": 1632,
+      "stars": 1633,
       "language": "TypeScript",
       "description": null,
       "kind": "server",
@@ -255,7 +255,7 @@
         "trust": 27,
         "community": 100
       },
-      "stars": 92792,
+      "stars": 92831,
       "language": "TypeScript",
       "description": "Model Context Protocol Reference Servers",
       "kind": "server",
@@ -287,7 +287,7 @@
         "trust": 27,
         "community": 100
       },
-      "stars": 3055,
+      "stars": 3056,
       "language": "TypeScript",
       "description": "Connect Supabase to your AI assistants",
       "kind": "server",
@@ -344,7 +344,7 @@
         "trust": 36,
         "community": 80
       },
-      "stars": 5329,
+      "stars": 5331,
       "language": "TypeScript",
       "description": "Exa MCP for web search and web crawling!",
       "kind": "server",
@@ -374,7 +374,7 @@
         "trust": 27,
         "community": 80
       },
-      "stars": 66303,
+      "stars": 66350,
       "language": "TypeScript",
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
       "kind": "server",
@@ -397,7 +397,7 @@
         "trust": 27,
         "community": 40
       },
-      "stars": 16436,
+      "stars": 16439,
       "language": "TypeScript",
       "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
       "kind": "server",
@@ -420,7 +420,7 @@
         "trust": 36,
         "community": 80
       },
-      "stars": 3533,
+      "stars": 3538,
       "language": "Python",
       "description": "Postgres MCP Pro provides configurable read/write access and performance analysis for you and your AI agents.",
       "kind": "server",
@@ -453,7 +453,7 @@
         "trust": 27,
         "community": 100
       },
-      "stars": 4531,
+      "stars": 4532,
       "language": "TypeScript",
       "description": "Product specific Cloudflare MCP servers",
       "kind": "server",
@@ -509,7 +509,7 @@
         "trust": 18,
         "community": 40
       },
-      "stars": 28616,
+      "stars": 28619,
       "language": "JavaScript",
       "description": "An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.",
       "kind": "server",
@@ -552,14 +552,14 @@
     {
       "repo": "executeautomation/mcp-playwright",
       "slug": "executeautomation__mcp-playwright",
-      "composite": 50,
+      "composite": 47,
       "axes": {
-        "reliability": 60,
+        "reliability": 50,
         "documentation": 100,
         "trust": 18,
         "community": 20
       },
-      "stars": 5686,
+      "stars": 5685,
       "language": "TypeScript",
       "description": "Playwright Model Context Protocol Server - Tool to automate Browsers and APIs in Claude Desktop, Cline, Cursor IDE and More 🔌",
       "kind": "server",
@@ -672,7 +672,7 @@
         "trust": 18,
         "community": 20
       },
-      "stars": 1927,
+      "stars": 1928,
       "language": "Go",
       "description": "The most powerful MCP Slack Server with no permission requirements, Apps support, GovSlack, DMs, Group DMs and smart history fetch logic.",
       "kind": "server",

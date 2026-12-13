@@ -18,7 +18,7 @@
         "comms",
         "web"
       ],
-      "stars": 1927,
+      "stars": 1928,
       "language": "Go",
       "similarity": 0.667,
       "score": 0.406,
@@ -30,17 +30,17 @@
     {
       "repo": "executeautomation/mcp-playwright",
       "slug": "executeautomation__mcp-playwright",
-      "composite": 50,
+      "composite": 47,
       "description": "Playwright Model Context Protocol Server - Tool to automate Browsers and APIs in Claude Desktop, Cline, Cursor IDE and More 🔌",
       "kind": "server",
       "subkind": "integration",
       "capabilities": [
         "web"
       ],
-      "stars": 5686,
+      "stars": 5685,
       "language": "TypeScript",
       "similarity": 0.5,
-      "score": 0.354,
+      "score": 0.343,
       "shared_capabilities": [
         "web"
       ]
@@ -73,7 +73,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66303,
+      "stars": 66350,
       "language": "TypeScript",
       "similarity": 0.5,
       "score": 0.166,
@@ -92,7 +92,7 @@
         "ai",
         "search"
       ],
-      "stars": 32157,
+      "stars": 32191,
       "language": "Python",
       "similarity": 0.333,
       "score": 0.126,
@@ -111,7 +111,7 @@
         "ai",
         "search"
       ],
-      "stars": 1632,
+      "stars": 1633,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.113,
@@ -130,7 +130,7 @@
         "ai",
         "database"
       ],
-      "stars": 3055,
+      "stars": 3056,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.113,
