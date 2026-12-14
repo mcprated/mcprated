@@ -40,7 +40,7 @@
         },
         "recently_maintained": {
           "pass": false,
-          "note": "pushed 650d ago"
+          "note": "pushed 651d ago"
         },
         "has_releases": {
           "pass": false,
@@ -64,7 +64,7 @@
         },
         "recent_publish": {
           "pass": false,
-          "note": "last published 650d ago"
+          "note": "last published 651d ago"
         },
         "not_deprecated": {
           "pass": true,
@@ -146,7 +146,7 @@
         },
         "weekly_downloads_meaningful": {
           "pass": true,
-          "note": "30 weekly downloads"
+          "note": "49 weekly downloads"
         }
       }
     },
@@ -185,5 +185,5 @@
     }
   ],
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-13T19:03:58+00:00"
+  "scored_at": "2026-12-14T20:44:22+00:00"
 }

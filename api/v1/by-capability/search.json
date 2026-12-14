@@ -2,7 +2,7 @@
   "capability": "search",
   "rule_set_version": "1.3.2",
   "taxonomy_version": "1.0",
-  "generated_at": "2026-12-13T19:03:58+00:00",
+  "generated_at": "2026-12-14T20:44:23+00:00",
   "count": 5,
   "servers": [
     {
@@ -16,7 +16,7 @@
         "ai",
         "search"
       ],
-      "stars": 32191,
+      "stars": 32232,
       "language": "Python"
     },
     {
@@ -31,7 +31,7 @@
         "ai",
         "search"
       ],
-      "stars": 17224,
+      "stars": 17244,
       "language": "Go"
     },
     {
@@ -60,13 +60,13 @@
         "ai",
         "search"
       ],
-      "stars": 1633,
+      "stars": 1635,
       "language": "TypeScript"
     },
     {
       "repo": "bsmi021/sticky-notes-server",
       "slug": "bsmi021__sticky-notes-server",
-      "composite": 40,
+      "composite": 42,
       "description": null,
       "kind": "server",
       "subkind": "integration",

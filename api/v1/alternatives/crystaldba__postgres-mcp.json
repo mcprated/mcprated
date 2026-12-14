@@ -18,7 +18,7 @@
         "devtools",
         "cloud"
       ],
-      "stars": 304,
+      "stars": 305,
       "language": "JavaScript",
       "similarity": 0.667,
       "score": 0.365,
@@ -38,7 +38,7 @@
         "ai",
         "database"
       ],
-      "stars": 3056,
+      "stars": 3057,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.283,
@@ -66,6 +66,25 @@
       ]
     },
     {
+      "repo": "bsmi021/sticky-notes-server",
+      "slug": "bsmi021__sticky-notes-server",
+      "composite": 42,
+      "description": null,
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "database",
+        "search"
+      ],
+      "stars": 1,
+      "language": "JavaScript",
+      "similarity": 0.333,
+      "score": 0.216,
+      "shared_capabilities": [
+        "database"
+      ]
+    },
+    {
       "repo": "googleapis/mcp-toolbox",
       "slug": "googleapis__mcp-toolbox",
       "composite": 74,
@@ -77,7 +96,7 @@
         "ai",
         "search"
       ],
-      "stars": 17224,
+      "stars": 17244,
       "language": "Go",
       "similarity": 0.25,
       "score": 0.215,
@@ -106,25 +125,6 @@
       ]
     },
     {
-      "repo": "bsmi021/sticky-notes-server",
-      "slug": "bsmi021__sticky-notes-server",
-      "composite": 40,
-      "description": null,
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "database",
-        "search"
-      ],
-      "stars": 1,
-      "language": "JavaScript",
-      "similarity": 0.333,
-      "score": 0.211,
-      "shared_capabilities": [
-        "database"
-      ]
-    },
-    {
       "repo": "github/github-mcp-server",
       "slug": "github__github-mcp-server",
       "composite": 74,
@@ -134,7 +134,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35252,
+      "stars": 35272,
       "language": "Go",
       "similarity": 0.5,
       "score": 0.172,
@@ -189,7 +189,7 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6205,
+      "stars": 6206,
       "language": "Python",
       "similarity": 0.333,
       "score": 0.121,

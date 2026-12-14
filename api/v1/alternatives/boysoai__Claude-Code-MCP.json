@@ -15,7 +15,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35252,
+      "stars": 35272,
       "language": "Go",
       "similarity": 1.0,
       "score": 0.344,
@@ -70,7 +70,7 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6205,
+      "stars": 6206,
       "language": "Python",
       "similarity": 0.5,
       "score": 0.181,
@@ -89,7 +89,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3538,
+      "stars": 3542,
       "language": "Python",
       "similarity": 0.5,
       "score": 0.162,
@@ -109,7 +109,7 @@
         "devtools",
         "cloud"
       ],
-      "stars": 304,
+      "stars": 305,
       "language": "JavaScript",
       "similarity": 0.333,
       "score": 0.073,
