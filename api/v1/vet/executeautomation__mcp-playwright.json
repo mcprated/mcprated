@@ -2,7 +2,7 @@
   "repo": "executeautomation/mcp-playwright",
   "slug": "executeautomation__mcp-playwright",
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-14T20:44:22+00:00",
+  "scored_at": "2026-12-16T00:18:23+00:00",
   "composite": 47,
   "axes": {
     "reliability": 50,
@@ -16,7 +16,7 @@
     "web"
   ],
   "license": "MIT",
-  "stars": 5685,
+  "stars": 5686,
   "pushed_at": "2025-12-13T04:28:38Z",
   "language": "TypeScript",
   "hard_flags": [],
@@ -63,7 +63,7 @@
     },
     "weekly_downloads_meaningful": {
       "passed": true,
-      "note": "11264 weekly downloads"
+      "note": "11557 weekly downloads"
     }
   },
   "quality_tier": "poor",
