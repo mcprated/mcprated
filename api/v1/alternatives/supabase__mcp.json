@@ -38,7 +38,7 @@
         "ai",
         "search"
       ],
-      "stars": 17261,
+      "stars": 17269,
       "language": "Go",
       "similarity": 0.667,
       "score": 0.573,
@@ -59,7 +59,7 @@
         "ai",
         "database"
       ],
-      "stars": 1588,
+      "stars": 1590,
       "language": "Python",
       "similarity": 0.667,
       "score": 0.573,
@@ -79,7 +79,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3545,
+      "stars": 3546,
       "language": "Python",
       "similarity": 0.333,
       "score": 0.271,
@@ -90,7 +90,7 @@
     {
       "repo": "bsmi021/sticky-notes-server",
       "slug": "bsmi021__sticky-notes-server",
-      "composite": 42,
+      "composite": 40,
       "description": null,
       "kind": "server",
       "subkind": "integration",
@@ -101,7 +101,7 @@
       "stars": 1,
       "language": "JavaScript",
       "similarity": 0.333,
-      "score": 0.216,
+      "score": 0.211,
       "shared_capabilities": [
         "database"
       ]
@@ -134,7 +134,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66465,
+      "stars": 66502,
       "language": "TypeScript",
       "similarity": 0.5,
       "score": 0.166,
@@ -173,7 +173,7 @@
         "ai",
         "search"
       ],
-      "stars": 32275,
+      "stars": 32295,
       "language": "Python",
       "similarity": 0.333,
       "score": 0.126,
@@ -192,7 +192,7 @@
         "web",
         "ai"
       ],
-      "stars": 41088,
+      "stars": 41123,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.122,

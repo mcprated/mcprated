@@ -1,6 +1,6 @@
 {
   "repo": "microsoft/playwright-mcp",
-  "stars": 41088,
+  "stars": 41123,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "description": "Playwright MCP server",
@@ -150,7 +150,7 @@
         },
         "weekly_downloads_meaningful": {
           "pass": true,
-          "note": "13119046 weekly downloads"
+          "note": "13299997 weekly downloads"
         }
       }
     },
@@ -184,5 +184,5 @@
   },
   "hard_flags": [],
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-16T00:18:23+00:00"
+  "scored_at": "2026-12-16T15:20:57+00:00"
 }

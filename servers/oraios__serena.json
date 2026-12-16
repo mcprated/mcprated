@@ -1,6 +1,6 @@
 {
   "repo": "oraios/serena",
-  "stars": 32275,
+  "stars": 32295,
   "language": "Python",
   "license": "NOASSERTION",
   "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
@@ -149,7 +149,7 @@
         },
         "weekly_downloads_meaningful": {
           "pass": true,
-          "note": "31235 weekly downloads"
+          "note": "30528 weekly downloads"
         }
       }
     },
@@ -183,5 +183,5 @@
   },
   "hard_flags": [],
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-16T00:18:23+00:00"
+  "scored_at": "2026-12-16T15:20:57+00:00"
 }
