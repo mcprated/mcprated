@@ -1,6 +1,6 @@
 {
   "rule_set_version": "1.3.2",
-  "generated_at": "2026-12-16T15:20:58+00:00",
+  "generated_at": "2026-12-17T10:57:34+00:00",
   "total_tools": 167,
   "tools": [
     {
@@ -581,18 +581,6 @@
       "extraction_method": "regex_typescript"
     },
     {
-      "name": "figma-developer-mcp",
-      "description": null,
-      "input_keys": [],
-      "repo": "GLips/Figma-Context-MCP",
-      "slug": "GLips__Figma-Context-MCP",
-      "composite": 67,
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [],
-      "extraction_method": "regex_typescript"
-    },
-    {
       "name": "analyze_db_health",
       "description": "Analyze database health for specified components.",
       "input_keys": [
@@ -734,6 +722,18 @@
         "devtools"
       ],
       "extraction_method": "ast_python"
+    },
+    {
+      "name": "figma-developer-mcp",
+      "description": null,
+      "input_keys": [],
+      "repo": "GLips/Figma-Context-MCP",
+      "slug": "GLips__Figma-Context-MCP",
+      "composite": 64,
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [],
+      "extraction_method": "regex_typescript"
     },
     {
       "name": "alternatives",

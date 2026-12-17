@@ -16,7 +16,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35317,
+      "stars": 35339,
       "language": "Go",
       "similarity": 0.5,
       "score": 0.172,
@@ -71,7 +71,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3546,
+      "stars": 3551,
       "language": "Python",
       "similarity": 0.333,
       "score": 0.108,
