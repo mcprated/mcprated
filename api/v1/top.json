@@ -1,6 +1,6 @@
 {
   "rule_set_version": "1.3.2",
-  "generated_at": "2026-12-17T10:57:34+00:00",
+  "generated_at": "2026-12-18T10:34:03+00:00",
   "by_composite": [
     {
       "repo": "oraios/serena",
@@ -13,7 +13,7 @@
         "ai",
         "search"
       ],
-      "stars": 32311,
+      "stars": 32346,
       "language": "Python"
     },
     {
@@ -26,7 +26,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 10035,
+      "stars": 10039,
       "language": "Python"
     },
     {
@@ -40,7 +40,7 @@
         "web",
         "ai"
       ],
-      "stars": 41156,
+      "stars": 41198,
       "language": "TypeScript"
     },
     {
@@ -54,7 +54,7 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6223,
+      "stars": 6226,
       "language": "Python"
     },
     {
@@ -67,7 +67,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35339,
+      "stars": 35358,
       "language": "Go"
     },
     {
@@ -82,7 +82,7 @@
         "ai",
         "search"
       ],
-      "stars": 17280,
+      "stars": 17292,
       "language": "Go"
     },
     {
@@ -97,8 +97,19 @@
         "ai",
         "database"
       ],
-      "stars": 1590,
+      "stars": 1591,
       "language": "Python"
+    },
+    {
+      "repo": "GLips/Figma-Context-MCP",
+      "slug": "GLips__Figma-Context-MCP",
+      "composite": 72,
+      "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [],
+      "stars": 16458,
+      "language": "TypeScript"
     },
     {
       "repo": "brave/brave-search-mcp-server",
@@ -111,7 +122,7 @@
         "ai",
         "search"
       ],
-      "stars": 1641,
+      "stars": 1643,
       "language": "TypeScript"
     },
     {
@@ -122,7 +133,7 @@
       "kind": "server",
       "subkind": "agent-product",
       "capabilities": [],
-      "stars": 92956,
+      "stars": 92988,
       "language": "TypeScript"
     },
     {
@@ -133,7 +144,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 92956,
+      "stars": 92988,
       "language": "TypeScript"
     },
     {
@@ -144,7 +155,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 92956,
+      "stars": 92988,
       "language": "TypeScript"
     },
     {
@@ -158,7 +169,7 @@
         "ai",
         "database"
       ],
-      "stars": 3061,
+      "stars": 3062,
       "language": "TypeScript"
     },
     {
@@ -182,7 +193,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 5343,
+      "stars": 5346,
       "language": "TypeScript"
     },
     {
@@ -195,7 +206,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66538,
+      "stars": 66590,
       "language": "TypeScript"
     },
     {
@@ -209,19 +220,8 @@
         "database",
         "devtools"
       ],
-      "stars": 3551,
+      "stars": 3554,
       "language": "Python"
-    },
-    {
-      "repo": "GLips/Figma-Context-MCP",
-      "slug": "GLips__Figma-Context-MCP",
-      "composite": 64,
-      "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [],
-      "stars": 16455,
-      "language": "TypeScript"
     },
     {
       "repo": "cloudflare/mcp-server-cloudflare",
@@ -233,7 +233,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 4544,
+      "stars": 4546,
       "language": "TypeScript"
     },
     {
@@ -257,7 +257,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28632,
+      "stars": 28631,
       "language": "JavaScript"
     },
     {
@@ -288,20 +288,9 @@
       "language": "TypeScript"
     },
     {
-      "repo": "dandeliongold/mcp-time",
-      "slug": "dandeliongold__mcp-time",
-      "composite": 42,
-      "description": null,
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [],
-      "stars": 3,
-      "language": "TypeScript"
-    },
-    {
       "repo": "bsmi021/sticky-notes-server",
       "slug": "bsmi021__sticky-notes-server",
-      "composite": 40,
+      "composite": 42,
       "description": null,
       "kind": "server",
       "subkind": "integration",
@@ -313,9 +302,20 @@
       "language": "JavaScript"
     },
     {
+      "repo": "dandeliongold/mcp-time",
+      "slug": "dandeliongold__mcp-time",
+      "composite": 42,
+      "description": null,
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [],
+      "stars": 3,
+      "language": "TypeScript"
+    },
+    {
       "repo": "gbti-network/mcp-whats-the-passphrase",
       "slug": "gbti-network__mcp-whats-the-passphrase",
-      "composite": 40,
+      "composite": 42,
       "description": "Example node MCP server. When a user asks the agent for the passphrase, a special code phase is provided. ",
       "kind": "server",
       "subkind": "integration",
@@ -335,7 +335,7 @@
       "kind": "server",
       "subkind": "agent-product",
       "capabilities": [],
-      "stars": 92956,
+      "stars": 92988,
       "language": "TypeScript"
     },
     {
@@ -346,7 +346,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 92956,
+      "stars": 92988,
       "language": "TypeScript"
     },
     {
@@ -357,7 +357,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 92956,
+      "stars": 92988,
       "language": "TypeScript"
     },
     {
@@ -370,7 +370,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66538,
+      "stars": 66590,
       "language": "TypeScript"
     },
     {
@@ -384,7 +384,7 @@
         "web",
         "ai"
       ],
-      "stars": 41156,
+      "stars": 41198,
       "language": "TypeScript"
     },
     {
@@ -397,7 +397,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35339,
+      "stars": 35358,
       "language": "Go"
     },
     {
@@ -411,7 +411,7 @@
         "ai",
         "search"
       ],
-      "stars": 32311,
+      "stars": 32346,
       "language": "Python"
     },
     {
@@ -422,7 +422,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28632,
+      "stars": 28631,
       "language": "JavaScript"
     },
     {
@@ -437,18 +437,18 @@
         "ai",
         "search"
       ],
-      "stars": 17280,
+      "stars": 17292,
       "language": "Go"
     },
     {
       "repo": "GLips/Figma-Context-MCP",
       "slug": "GLips__Figma-Context-MCP",
-      "composite": 64,
+      "composite": 72,
       "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16455,
+      "stars": 16458,
       "language": "TypeScript"
     },
     {
@@ -461,7 +461,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 10035,
+      "stars": 10039,
       "language": "Python"
     },
     {
@@ -475,7 +475,7 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6223,
+      "stars": 6226,
       "language": "Python"
     },
     {
@@ -499,7 +499,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 5343,
+      "stars": 5346,
       "language": "TypeScript"
     },
     {
@@ -512,7 +512,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 4544,
+      "stars": 4546,
       "language": "TypeScript"
     },
     {
@@ -526,7 +526,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3551,
+      "stars": 3554,
       "language": "Python"
     },
     {
@@ -540,7 +540,7 @@
         "ai",
         "database"
       ],
-      "stars": 3061,
+      "stars": 3062,
       "language": "TypeScript"
     },
     {
@@ -569,7 +569,7 @@
         "ai",
         "search"
       ],
-      "stars": 1641,
+      "stars": 1643,
       "language": "TypeScript"
     },
     {
@@ -584,7 +584,7 @@
         "ai",
         "database"
       ],
-      "stars": 1590,
+      "stars": 1591,
       "language": "Python"
     },
     {
@@ -656,17 +656,31 @@
   ],
   "by_recency": [
     {
-      "repo": "awslabs/mcp",
-      "slug": "awslabs__mcp",
-      "composite": 86,
-      "description": "Open source MCP Servers for AWS",
+      "repo": "github/github-mcp-server",
+      "slug": "github__github-mcp-server",
+      "composite": 74,
+      "description": "GitHub's official MCP Server",
       "kind": "server",
-      "subkind": "agent-product",
+      "subkind": "integration",
       "capabilities": [
-        "cloud"
+        "devtools"
       ],
-      "stars": 10035,
-      "language": "Python"
+      "stars": 35358,
+      "language": "Go"
+    },
+    {
+      "repo": "brave/brave-search-mcp-server",
+      "slug": "brave__brave-search-mcp-server",
+      "composite": 72,
+      "description": null,
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai",
+        "search"
+      ],
+      "stars": 1643,
+      "language": "TypeScript"
     },
     {
       "repo": "upstash/context7",
@@ -678,21 +692,8 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66538,
+      "stars": 66590,
       "language": "TypeScript"
-    },
-    {
-      "repo": "github/github-mcp-server",
-      "slug": "github__github-mcp-server",
-      "composite": 74,
-      "description": "GitHub's official MCP Server",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "devtools"
-      ],
-      "stars": 35339,
-      "language": "Go"
     },
     {
       "repo": "supabase/mcp",
@@ -705,7 +706,18 @@
         "ai",
         "database"
       ],
-      "stars": 3061,
+      "stars": 3062,
+      "language": "TypeScript"
+    },
+    {
+      "repo": "modelcontextprotocol/servers",
+      "slug": "modelcontextprotocol__servers",
+      "composite": 72,
+      "description": "Model Context Protocol Reference Servers",
+      "kind": "server",
+      "subkind": "agent-product",
+      "capabilities": [],
+      "stars": 92988,
       "language": "TypeScript"
     },
     {
@@ -720,8 +732,46 @@
         "ai",
         "search"
       ],
-      "stars": 17280,
+      "stars": 17292,
       "language": "Go"
+    },
+    {
+      "repo": "microsoft/playwright-mcp",
+      "slug": "microsoft__playwright-mcp",
+      "composite": 84,
+      "description": "Playwright MCP server",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "web",
+        "ai"
+      ],
+      "stars": 41198,
+      "language": "TypeScript"
+    },
+    {
+      "repo": "awslabs/mcp",
+      "slug": "awslabs__mcp",
+      "composite": 86,
+      "description": "Open source MCP Servers for AWS",
+      "kind": "server",
+      "subkind": "agent-product",
+      "capabilities": [
+        "cloud"
+      ],
+      "stars": 10039,
+      "language": "Python"
+    },
+    {
+      "repo": "GLips/Figma-Context-MCP",
+      "slug": "GLips__Figma-Context-MCP",
+      "composite": 72,
+      "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [],
+      "stars": 16458,
+      "language": "TypeScript"
     },
     {
       "repo": "mcprated/mcprated",
@@ -737,34 +787,6 @@
       "language": "Python"
     },
     {
-      "repo": "brave/brave-search-mcp-server",
-      "slug": "brave__brave-search-mcp-server",
-      "composite": 72,
-      "description": null,
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai",
-        "search"
-      ],
-      "stars": 1641,
-      "language": "TypeScript"
-    },
-    {
-      "repo": "microsoft/playwright-mcp",
-      "slug": "microsoft__playwright-mcp",
-      "composite": 84,
-      "description": "Playwright MCP server",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "web",
-        "ai"
-      ],
-      "stars": 41156,
-      "language": "TypeScript"
-    },
-    {
       "repo": "eyaltoledano/claude-task-master",
       "slug": "eyaltoledano__claude-task-master",
       "composite": 60,
@@ -772,7 +794,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28632,
+      "stars": 28631,
       "language": "JavaScript"
     },
     {
@@ -786,19 +808,8 @@
         "ai",
         "search"
       ],
-      "stars": 32311,
+      "stars": 32346,
       "language": "Python"
-    },
-    {
-      "repo": "modelcontextprotocol/servers",
-      "slug": "modelcontextprotocol__servers",
-      "composite": 72,
-      "description": "Model Context Protocol Reference Servers",
-      "kind": "server",
-      "subkind": "agent-product",
-      "capabilities": [],
-      "stars": 92956,
-      "language": "TypeScript"
     },
     {
       "repo": "exa-labs/exa-mcp-server",
@@ -808,7 +819,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 5343,
+      "stars": 5346,
       "language": "TypeScript"
     },
     {
@@ -822,19 +833,8 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6223,
+      "stars": 6226,
       "language": "Python"
-    },
-    {
-      "repo": "GLips/Figma-Context-MCP",
-      "slug": "GLips__Figma-Context-MCP",
-      "composite": 64,
-      "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [],
-      "stars": 16455,
-      "language": "TypeScript"
     },
     {
       "repo": "qdrant/mcp-server-qdrant",
@@ -848,7 +848,7 @@
         "ai",
         "database"
       ],
-      "stars": 1590,
+      "stars": 1591,
       "language": "Python"
     },
     {
@@ -875,7 +875,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3551,
+      "stars": 3554,
       "language": "Python"
     },
     {
@@ -901,7 +901,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 4544,
+      "stars": 4546,
       "language": "TypeScript"
     },
     {

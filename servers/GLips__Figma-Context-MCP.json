@@ -1,10 +1,10 @@
 {
   "repo": "GLips/Figma-Context-MCP",
-  "stars": 16455,
+  "stars": 16458,
   "language": "TypeScript",
   "license": "MIT",
   "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
-  "pushed_at": "2026-12-08T06:30:42Z",
+  "pushed_at": "2026-12-17T20:58:48Z",
   "kind": "server",
   "subkind": "integration",
   "kind_confidence": 0.7,
@@ -22,12 +22,12 @@
     "extraction_confidence": 0.7
   },
   "sub_servers": [],
-  "composite": 64,
-  "composite_raw": 64,
+  "composite": 72,
+  "composite_raw": 72,
   "axes": {
     "reliability": {
-      "score": 90,
-      "passing": 9,
+      "score": 100,
+      "passing": 10,
       "total": 10,
       "signals": {
         "has_ci": {
@@ -40,19 +40,19 @@
         },
         "recently_maintained": {
           "pass": true,
-          "note": "pushed 9d ago"
+          "note": "pushed 0d ago"
         },
         "has_releases": {
           "pass": true,
           "note": "5 GH release(s)"
         },
         "tagged_release_recent": {
-          "pass": false,
-          "note": "latest release 181d ago"
+          "pass": true,
+          "note": "latest release 0d ago"
         },
         "version_follows_semver": {
           "pass": true,
-          "note": "latest tag: v0.13.2"
+          "note": "latest tag: v0.13.3"
         },
         "release_communication": {
           "pass": true,
@@ -64,7 +64,7 @@
         },
         "recent_publish": {
           "pass": true,
-          "note": "last published 181d ago"
+          "note": "last published 0d ago"
         },
         "not_deprecated": {
           "pass": true,
@@ -79,7 +79,7 @@
       "signals": {
         "readme_substantive": {
           "pass": true,
-          "note": "README 4182 chars (need ≥500)"
+          "note": "README 4358 chars (need ≥500)"
         },
         "install_instructions": {
           "pass": true,
@@ -146,13 +146,13 @@
         },
         "weekly_downloads_meaningful": {
           "pass": true,
-          "note": "144102 weekly downloads"
+          "note": "143090 weekly downloads"
         }
       }
     },
     "community": {
-      "score": 40,
-      "passing": 2,
+      "score": 60,
+      "passing": 3,
       "total": 5,
       "signals": {
         "has_contributing": {
@@ -161,11 +161,11 @@
         },
         "multiple_contributors": {
           "pass": false,
-          "note": "0 unique committers in 90d"
+          "note": "1 unique committers in 90d"
         },
         "responsive_issues": {
-          "pass": false,
-          "note": "no recent commits, 35 open issues"
+          "pass": true,
+          "note": "2 open / 4 commits (ratio 0.50)"
         },
         "merged_prs_recent": {
           "pass": false,
@@ -180,5 +180,5 @@
   },
   "hard_flags": [],
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-17T10:57:33+00:00"
+  "scored_at": "2026-12-18T10:34:03+00:00"
 }
