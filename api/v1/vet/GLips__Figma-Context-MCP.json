@@ -2,7 +2,7 @@
   "repo": "GLips/Figma-Context-MCP",
   "slug": "GLips__Figma-Context-MCP",
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-18T10:34:03+00:00",
+  "scored_at": "2026-12-19T10:04:39+00:00",
   "composite": 72,
   "axes": {
     "reliability": 100,
@@ -14,7 +14,7 @@
   "subkind": "integration",
   "capabilities": [],
   "license": "MIT",
-  "stars": 16458,
+  "stars": 16459,
   "pushed_at": "2026-12-17T20:58:48Z",
   "language": "TypeScript",
   "hard_flags": [],
@@ -61,7 +61,7 @@
     },
     "weekly_downloads_meaningful": {
       "passed": true,
-      "note": "143090 weekly downloads"
+      "note": "150114 weekly downloads"
     }
   },
   "quality_tier": "acceptable",
