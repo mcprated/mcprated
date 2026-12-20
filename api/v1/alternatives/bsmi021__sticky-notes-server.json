@@ -18,7 +18,7 @@
         "ai",
         "search"
       ],
-      "stars": 17301,
+      "stars": 17311,
       "language": "Go",
       "similarity": 0.667,
       "score": 0.573,
@@ -39,7 +39,7 @@
         "ai",
         "database"
       ],
-      "stars": 1592,
+      "stars": 1591,
       "language": "Python",
       "similarity": 0.667,
       "score": 0.573,
@@ -59,7 +59,7 @@
         "ai",
         "search"
       ],
-      "stars": 32365,
+      "stars": 32390,
       "language": "Python",
       "similarity": 0.333,
       "score": 0.314,
@@ -78,7 +78,7 @@
         "ai",
         "search"
       ],
-      "stars": 1644,
+      "stars": 1648,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.283,
@@ -97,7 +97,7 @@
         "ai",
         "database"
       ],
-      "stars": 3063,
+      "stars": 3065,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.283,
@@ -116,7 +116,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3554,
+      "stars": 3555,
       "language": "Python",
       "similarity": 0.333,
       "score": 0.271,

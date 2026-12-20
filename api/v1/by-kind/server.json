@@ -1,7 +1,7 @@
 {
   "kind": "server",
   "rule_set_version": "1.3.2",
-  "generated_at": "2026-12-19T10:04:39+00:00",
+  "generated_at": "2026-12-20T10:05:29+00:00",
   "count": 31,
   "servers": [
     {
@@ -15,7 +15,7 @@
         "ai",
         "search"
       ],
-      "stars": 32365,
+      "stars": 32390,
       "language": "Python"
     },
     {
@@ -28,7 +28,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 10040,
+      "stars": 10042,
       "language": "Python"
     },
     {
@@ -42,7 +42,7 @@
         "web",
         "ai"
       ],
-      "stars": 41226,
+      "stars": 41254,
       "language": "TypeScript"
     },
     {
@@ -69,7 +69,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35389,
+      "stars": 35419,
       "language": "Go"
     },
     {
@@ -84,7 +84,7 @@
         "ai",
         "search"
       ],
-      "stars": 17301,
+      "stars": 17311,
       "language": "Go"
     },
     {
@@ -99,7 +99,7 @@
         "ai",
         "database"
       ],
-      "stars": 1592,
+      "stars": 1591,
       "language": "Python"
     },
     {
@@ -110,7 +110,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16459,
+      "stars": 16465,
       "language": "TypeScript"
     },
     {
@@ -124,7 +124,7 @@
         "ai",
         "search"
       ],
-      "stars": 1644,
+      "stars": 1648,
       "language": "TypeScript"
     },
     {
@@ -135,7 +135,7 @@
       "kind": "server",
       "subkind": "agent-product",
       "capabilities": [],
-      "stars": 93009,
+      "stars": 93021,
       "language": "TypeScript"
     },
     {
@@ -146,7 +146,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 93009,
+      "stars": 93021,
       "language": "TypeScript"
     },
     {
@@ -157,7 +157,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 93009,
+      "stars": 93021,
       "language": "TypeScript"
     },
     {
@@ -171,7 +171,7 @@
         "ai",
         "database"
       ],
-      "stars": 3063,
+      "stars": 3065,
       "language": "TypeScript"
     },
     {
@@ -195,7 +195,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 5352,
+      "stars": 5356,
       "language": "TypeScript"
     },
     {
@@ -208,7 +208,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66657,
+      "stars": 66709,
       "language": "TypeScript"
     },
     {
@@ -222,7 +222,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3554,
+      "stars": 3555,
       "language": "Python"
     },
     {
@@ -235,7 +235,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 4548,
+      "stars": 4549,
       "language": "TypeScript"
     },
     {
@@ -259,7 +259,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28637,
+      "stars": 28641,
       "language": "JavaScript"
     },
     {
@@ -286,7 +286,7 @@
       "capabilities": [
         "web"
       ],
-      "stars": 5687,
+      "stars": 5686,
       "language": "TypeScript"
     },
     {

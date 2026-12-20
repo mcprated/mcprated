@@ -38,7 +38,7 @@
         "ai",
         "database"
       ],
-      "stars": 3063,
+      "stars": 3065,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.283,
@@ -96,7 +96,7 @@
         "ai",
         "search"
       ],
-      "stars": 17301,
+      "stars": 17311,
       "language": "Go",
       "similarity": 0.25,
       "score": 0.215,
@@ -116,7 +116,7 @@
         "ai",
         "database"
       ],
-      "stars": 1592,
+      "stars": 1591,
       "language": "Python",
       "similarity": 0.25,
       "score": 0.215,
@@ -134,7 +134,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35389,
+      "stars": 35419,
       "language": "Go",
       "similarity": 0.5,
       "score": 0.172,
