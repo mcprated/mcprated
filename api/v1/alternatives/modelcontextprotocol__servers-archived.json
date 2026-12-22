@@ -18,7 +18,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3561,
+      "stars": 3562,
       "language": "Python",
       "similarity": 0.667,
       "score": 0.542,
@@ -37,7 +37,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 10049,
+      "stars": 10057,
       "language": "Python",
       "similarity": 0.333,
       "score": 0.309,
@@ -74,7 +74,7 @@
         "ai",
         "database"
       ],
-      "stars": 3069,
+      "stars": 3071,
       "language": "TypeScript",
       "similarity": 0.25,
       "score": 0.212,
@@ -113,7 +113,7 @@
         "ai",
         "search"
       ],
-      "stars": 17317,
+      "stars": 17324,
       "language": "Go",
       "similarity": 0.2,
       "score": 0.172,
@@ -133,7 +133,7 @@
         "ai",
         "database"
       ],
-      "stars": 1592,
+      "stars": 1590,
       "language": "Python",
       "similarity": 0.2,
       "score": 0.172,
@@ -170,7 +170,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35446,
+      "stars": 35467,
       "language": "Go",
       "similarity": 0.333,
       "score": 0.115,

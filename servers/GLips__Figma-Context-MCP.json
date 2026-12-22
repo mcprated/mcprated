@@ -1,6 +1,6 @@
 {
   "repo": "GLips/Figma-Context-MCP",
-  "stars": 16469,
+  "stars": 16470,
   "language": "TypeScript",
   "license": "MIT",
   "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
@@ -40,7 +40,7 @@
         },
         "recently_maintained": {
           "pass": true,
-          "note": "pushed 1d ago"
+          "note": "pushed 2d ago"
         },
         "has_releases": {
           "pass": true,
@@ -48,7 +48,7 @@
         },
         "tagged_release_recent": {
           "pass": true,
-          "note": "latest release 3d ago"
+          "note": "latest release 4d ago"
         },
         "version_follows_semver": {
           "pass": true,
@@ -64,7 +64,7 @@
         },
         "recent_publish": {
           "pass": true,
-          "note": "last published 3d ago"
+          "note": "last published 4d ago"
         },
         "not_deprecated": {
           "pass": true,
@@ -146,7 +146,7 @@
         },
         "weekly_downloads_meaningful": {
           "pass": true,
-          "note": "205332 weekly downloads"
+          "note": "211676 weekly downloads"
         }
       }
     },
@@ -165,7 +165,7 @@
         },
         "responsive_issues": {
           "pass": true,
-          "note": "3 open / 4 commits (ratio 0.75)"
+          "note": "4 open / 4 commits (ratio 1.00)"
         },
         "merged_prs_recent": {
           "pass": false,
@@ -180,5 +180,5 @@
   },
   "hard_flags": [],
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-21T11:46:59+00:00"
+  "scored_at": "2026-12-22T11:22:04+00:00"
 }
