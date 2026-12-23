@@ -2,7 +2,7 @@
   "capability": "ai",
   "rule_set_version": "1.3.2",
   "taxonomy_version": "1.0",
-  "generated_at": "2026-12-22T11:22:05+00:00",
+  "generated_at": "2026-12-23T11:26:49+00:00",
   "count": 12,
   "servers": [
     {
@@ -16,7 +16,7 @@
         "ai",
         "search"
       ],
-      "stars": 32447,
+      "stars": 32466,
       "language": "Python"
     },
     {
@@ -30,8 +30,23 @@
         "web",
         "ai"
       ],
-      "stars": 41330,
+      "stars": 41366,
       "language": "TypeScript"
+    },
+    {
+      "repo": "qdrant/mcp-server-qdrant",
+      "slug": "qdrant__mcp-server-qdrant",
+      "composite": 76,
+      "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "search",
+        "ai",
+        "database"
+      ],
+      "stars": 1590,
+      "language": "Python"
     },
     {
       "repo": "googleapis/mcp-toolbox",
@@ -45,23 +60,8 @@
         "ai",
         "search"
       ],
-      "stars": 17324,
+      "stars": 17338,
       "language": "Go"
-    },
-    {
-      "repo": "qdrant/mcp-server-qdrant",
-      "slug": "qdrant__mcp-server-qdrant",
-      "composite": 74,
-      "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "search",
-        "ai",
-        "database"
-      ],
-      "stars": 1590,
-      "language": "Python"
     },
     {
       "repo": "brave/brave-search-mcp-server",
@@ -74,7 +74,7 @@
         "ai",
         "search"
       ],
-      "stars": 1655,
+      "stars": 1656,
       "language": "TypeScript"
     },
     {
@@ -114,7 +114,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66799,
+      "stars": 66852,
       "language": "TypeScript"
     },
     {
@@ -143,7 +143,7 @@
         "comms",
         "web"
       ],
-      "stars": 1934,
+      "stars": 1933,
       "language": "Go"
     },
     {

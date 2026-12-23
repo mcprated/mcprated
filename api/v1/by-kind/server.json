@@ -1,7 +1,7 @@
 {
   "kind": "server",
   "rule_set_version": "1.3.2",
-  "generated_at": "2026-12-22T11:22:05+00:00",
+  "generated_at": "2026-12-23T11:26:49+00:00",
   "count": 31,
   "servers": [
     {
@@ -15,7 +15,7 @@
         "ai",
         "search"
       ],
-      "stars": 32447,
+      "stars": 32466,
       "language": "Python"
     },
     {
@@ -28,7 +28,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 10057,
+      "stars": 10062,
       "language": "Python"
     },
     {
@@ -42,7 +42,7 @@
         "web",
         "ai"
       ],
-      "stars": 41330,
+      "stars": 41366,
       "language": "TypeScript"
     },
     {
@@ -56,7 +56,22 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6239,
+      "stars": 6242,
+      "language": "Python"
+    },
+    {
+      "repo": "qdrant/mcp-server-qdrant",
+      "slug": "qdrant__mcp-server-qdrant",
+      "composite": 76,
+      "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "search",
+        "ai",
+        "database"
+      ],
+      "stars": 1590,
       "language": "Python"
     },
     {
@@ -69,7 +84,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35467,
+      "stars": 35498,
       "language": "Go"
     },
     {
@@ -84,23 +99,8 @@
         "ai",
         "search"
       ],
-      "stars": 17324,
+      "stars": 17338,
       "language": "Go"
-    },
-    {
-      "repo": "qdrant/mcp-server-qdrant",
-      "slug": "qdrant__mcp-server-qdrant",
-      "composite": 74,
-      "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "search",
-        "ai",
-        "database"
-      ],
-      "stars": 1590,
-      "language": "Python"
     },
     {
       "repo": "GLips/Figma-Context-MCP",
@@ -110,7 +110,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16470,
+      "stars": 16476,
       "language": "TypeScript"
     },
     {
@@ -124,7 +124,7 @@
         "ai",
         "search"
       ],
-      "stars": 1655,
+      "stars": 1656,
       "language": "TypeScript"
     },
     {
@@ -135,7 +135,7 @@
       "kind": "server",
       "subkind": "agent-product",
       "capabilities": [],
-      "stars": 93076,
+      "stars": 93115,
       "language": "TypeScript"
     },
     {
@@ -146,7 +146,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 93076,
+      "stars": 93115,
       "language": "TypeScript"
     },
     {
@@ -157,7 +157,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 93076,
+      "stars": 93115,
       "language": "TypeScript"
     },
     {
@@ -195,7 +195,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 5359,
+      "stars": 5364,
       "language": "TypeScript"
     },
     {
@@ -208,7 +208,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66799,
+      "stars": 66852,
       "language": "TypeScript"
     },
     {
@@ -235,7 +235,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 4552,
+      "stars": 4553,
       "language": "TypeScript"
     },
     {
@@ -259,7 +259,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28641,
+      "stars": 28649,
       "language": "JavaScript"
     },
     {
@@ -286,7 +286,7 @@
       "capabilities": [
         "web"
       ],
-      "stars": 5686,
+      "stars": 5685,
       "language": "TypeScript"
     },
     {
@@ -339,7 +339,7 @@
         "comms",
         "web"
       ],
-      "stars": 1934,
+      "stars": 1933,
       "language": "Go"
     },
     {

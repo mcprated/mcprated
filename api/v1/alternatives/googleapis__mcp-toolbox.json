@@ -10,7 +10,7 @@
     {
       "repo": "qdrant/mcp-server-qdrant",
       "slug": "qdrant__mcp-server-qdrant",
-      "composite": 74,
+      "composite": 76,
       "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
       "kind": "server",
       "subkind": "integration",
@@ -22,7 +22,7 @@
       "stars": 1590,
       "language": "Python",
       "similarity": 1.0,
-      "score": 0.86,
+      "score": 0.872,
       "shared_capabilities": [
         "ai",
         "database",
@@ -40,7 +40,7 @@
         "ai",
         "search"
       ],
-      "stars": 32447,
+      "stars": 32466,
       "language": "Python",
       "similarity": 0.667,
       "score": 0.629,
@@ -60,7 +60,7 @@
         "ai",
         "search"
       ],
-      "stars": 1655,
+      "stars": 1656,
       "language": "TypeScript",
       "similarity": 0.667,
       "score": 0.566,
@@ -176,7 +176,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66799,
+      "stars": 66852,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.111,
