@@ -18,7 +18,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3562,
+      "stars": 3560,
       "language": "Python",
       "similarity": 0.667,
       "score": 0.542,
@@ -133,7 +133,7 @@
         "ai",
         "search"
       ],
-      "stars": 17338,
+      "stars": 17352,
       "language": "Go",
       "similarity": 0.2,
       "score": 0.172,
@@ -144,7 +144,7 @@
     {
       "repo": "bsmi021/sticky-notes-server",
       "slug": "bsmi021__sticky-notes-server",
-      "composite": 42,
+      "composite": 40,
       "description": null,
       "kind": "server",
       "subkind": "integration",
@@ -155,7 +155,7 @@
       "stars": 1,
       "language": "JavaScript",
       "similarity": 0.25,
-      "score": 0.162,
+      "score": 0.158,
       "shared_capabilities": [
         "database"
       ]
@@ -170,7 +170,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35498,
+      "stars": 35511,
       "language": "Go",
       "similarity": 0.333,
       "score": 0.115,

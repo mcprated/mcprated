@@ -2,7 +2,7 @@
   "repo": "googleapis/mcp-toolbox",
   "slug": "googleapis__mcp-toolbox",
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-23T11:26:49+00:00",
+  "scored_at": "2026-12-24T11:23:53+00:00",
   "composite": 74,
   "axes": {
     "reliability": 70,
@@ -18,8 +18,8 @@
     "search"
   ],
   "license": "Apache-2.0",
-  "stars": 17338,
-  "pushed_at": "2026-12-23T00:30:28Z",
+  "stars": 17352,
+  "pushed_at": "2026-12-24T09:36:34Z",
   "language": "Go",
   "hard_flags": [],
   "trust_signals": {

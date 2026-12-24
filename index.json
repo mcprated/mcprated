@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:26:49+00:00",
+  "generated_at": "2026-12-24T11:23:54+00:00",
   "rule_set_version": "1.3.2",
   "taxonomy_version": "1.0",
   "count": 32,
@@ -14,7 +14,7 @@
         "trust": 55,
         "community": 100
       },
-      "stars": 32466,
+      "stars": 32492,
       "language": "Python",
       "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
       "kind": "server",
@@ -61,36 +61,13 @@
         "trust": 36,
         "community": 100
       },
-      "stars": 41366,
+      "stars": 41410,
       "language": "TypeScript",
       "description": "Playwright MCP server",
       "kind": "server",
       "subkind": "integration",
       "capabilities": [
         "web",
-        "ai"
-      ],
-      "distribution": "repo",
-      "tool_count": 0,
-      "tool_names_preview": [],
-      "hard_flags": []
-    },
-    {
-      "repo": "modelcontextprotocol/python-sdk",
-      "slug": "modelcontextprotocol__python-sdk",
-      "composite": 84,
-      "axes": {
-        "reliability": 100,
-        "documentation": 100,
-        "trust": 36,
-        "community": 100
-      },
-      "stars": 25231,
-      "language": "Python",
-      "description": "The official Python SDK for Model Context Protocol servers and clients",
-      "kind": "framework",
-      "subkind": "",
-      "capabilities": [
         "ai"
       ],
       "distribution": "repo",
@@ -108,7 +85,7 @@
         "trust": 36,
         "community": 100
       },
-      "stars": 13967,
+      "stars": 13983,
       "language": "TypeScript",
       "description": "The official TypeScript SDK for Model Context Protocol servers and clients",
       "kind": "framework",
@@ -129,7 +106,7 @@
         "trust": 27,
         "community": 100
       },
-      "stars": 6242,
+      "stars": 6245,
       "language": "Python",
       "description": "MCP server for Atlassian tools (Confluence, Jira)",
       "kind": "server",
@@ -137,6 +114,29 @@
       "capabilities": [
         "productivity",
         "devtools"
+      ],
+      "distribution": "repo",
+      "tool_count": 0,
+      "tool_names_preview": [],
+      "hard_flags": []
+    },
+    {
+      "repo": "modelcontextprotocol/python-sdk",
+      "slug": "modelcontextprotocol__python-sdk",
+      "composite": 79,
+      "axes": {
+        "reliability": 100,
+        "documentation": 100,
+        "trust": 36,
+        "community": 80
+      },
+      "stars": 25239,
+      "language": "Python",
+      "description": "The official Python SDK for Model Context Protocol servers and clients",
+      "kind": "framework",
+      "subkind": "",
+      "capabilities": [
+        "ai"
       ],
       "distribution": "repo",
       "tool_count": 0,
@@ -178,7 +178,7 @@
         "trust": 27,
         "community": 100
       },
-      "stars": 35498,
+      "stars": 35511,
       "language": "Go",
       "description": "GitHub's official MCP Server",
       "kind": "server",
@@ -201,7 +201,7 @@
         "trust": 27,
         "community": 100
       },
-      "stars": 17338,
+      "stars": 17352,
       "language": "Go",
       "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
       "kind": "server",
@@ -226,7 +226,7 @@
         "trust": 27,
         "community": 60
       },
-      "stars": 16476,
+      "stars": 16479,
       "language": "TypeScript",
       "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
       "kind": "server",
@@ -249,7 +249,7 @@
         "trust": 27,
         "community": 80
       },
-      "stars": 1656,
+      "stars": 1658,
       "language": "TypeScript",
       "description": null,
       "kind": "server",
@@ -278,7 +278,7 @@
         "trust": 27,
         "community": 100
       },
-      "stars": 93115,
+      "stars": 93141,
       "language": "TypeScript",
       "description": "Model Context Protocol Reference Servers",
       "kind": "server",
@@ -367,7 +367,7 @@
         "trust": 36,
         "community": 80
       },
-      "stars": 5364,
+      "stars": 5371,
       "language": "TypeScript",
       "description": "Exa MCP for web search and web crawling!",
       "kind": "server",
@@ -397,7 +397,7 @@
         "trust": 27,
         "community": 80
       },
-      "stars": 66852,
+      "stars": 66898,
       "language": "TypeScript",
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
       "kind": "server",
@@ -420,7 +420,7 @@
         "trust": 36,
         "community": 80
       },
-      "stars": 3562,
+      "stars": 3560,
       "language": "Python",
       "description": "Postgres MCP Pro provides configurable read/write access and performance analysis for you and your AI agents.",
       "kind": "server",
@@ -509,7 +509,7 @@
         "trust": 18,
         "community": 40
       },
-      "stars": 28649,
+      "stars": 28660,
       "language": "JavaScript",
       "description": "An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.",
       "kind": "server",
@@ -584,34 +584,6 @@
       "hard_flags": []
     },
     {
-      "repo": "bsmi021/sticky-notes-server",
-      "slug": "bsmi021__sticky-notes-server",
-      "composite": 42,
-      "axes": {
-        "reliability": 40,
-        "documentation": 80,
-        "trust": 9,
-        "community": 40
-      },
-      "stars": 1,
-      "language": "JavaScript",
-      "description": null,
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "database",
-        "search"
-      ],
-      "distribution": "repo",
-      "tool_count": 1,
-      "tool_names_preview": [
-        "sticky-notes-server"
-      ],
-      "hard_flags": [
-        "empty_description"
-      ]
-    },
-    {
       "repo": "dandeliongold/mcp-time",
       "slug": "dandeliongold__mcp-time",
       "composite": 42,
@@ -663,6 +635,34 @@
       "hard_flags": []
     },
     {
+      "repo": "bsmi021/sticky-notes-server",
+      "slug": "bsmi021__sticky-notes-server",
+      "composite": 40,
+      "axes": {
+        "reliability": 40,
+        "documentation": 80,
+        "trust": 0,
+        "community": 40
+      },
+      "stars": 1,
+      "language": "JavaScript",
+      "description": null,
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "database",
+        "search"
+      ],
+      "distribution": "repo",
+      "tool_count": 1,
+      "tool_names_preview": [
+        "sticky-notes-server"
+      ],
+      "hard_flags": [
+        "empty_description"
+      ]
+    },
+    {
       "repo": "korotovsky/slack-mcp-server",
       "slug": "korotovsky__slack-mcp-server",
       "composite": 37,
@@ -672,7 +672,7 @@
         "trust": 18,
         "community": 20
       },
-      "stars": 1933,
+      "stars": 1935,
       "language": "Go",
       "description": "The most powerful MCP Slack Server with no permission requirements, Apps support, GovSlack, DMs, Group DMs and smart history fetch logic.",
       "kind": "server",

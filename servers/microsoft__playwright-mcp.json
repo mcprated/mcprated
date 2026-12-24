@@ -1,10 +1,10 @@
 {
   "repo": "microsoft/playwright-mcp",
-  "stars": 41366,
+  "stars": 41410,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "description": "Playwright MCP server",
-  "pushed_at": "2026-12-23T03:55:23Z",
+  "pushed_at": "2026-12-23T16:55:22Z",
   "kind": "server",
   "subkind": "integration",
   "kind_confidence": 0.7,
@@ -52,7 +52,7 @@
         },
         "tagged_release_recent": {
           "pass": true,
-          "note": "latest release 5d ago"
+          "note": "latest release 6d ago"
         },
         "version_follows_semver": {
           "pass": true,
@@ -68,7 +68,7 @@
         },
         "recent_publish": {
           "pass": true,
-          "note": "last published 5d ago"
+          "note": "last published 6d ago"
         },
         "not_deprecated": {
           "pass": true,
@@ -150,7 +150,7 @@
         },
         "weekly_downloads_meaningful": {
           "pass": true,
-          "note": "13624236 weekly downloads"
+          "note": "13019245 weekly downloads"
         }
       }
     },
@@ -184,5 +184,5 @@
   },
   "hard_flags": [],
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-23T11:26:49+00:00"
+  "scored_at": "2026-12-24T11:23:53+00:00"
 }

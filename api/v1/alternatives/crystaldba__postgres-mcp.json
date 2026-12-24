@@ -86,25 +86,6 @@
       ]
     },
     {
-      "repo": "bsmi021/sticky-notes-server",
-      "slug": "bsmi021__sticky-notes-server",
-      "composite": 42,
-      "description": null,
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "database",
-        "search"
-      ],
-      "stars": 1,
-      "language": "JavaScript",
-      "similarity": 0.333,
-      "score": 0.216,
-      "shared_capabilities": [
-        "database"
-      ]
-    },
-    {
       "repo": "googleapis/mcp-toolbox",
       "slug": "googleapis__mcp-toolbox",
       "composite": 74,
@@ -116,10 +97,29 @@
         "ai",
         "search"
       ],
-      "stars": 17338,
+      "stars": 17352,
       "language": "Go",
       "similarity": 0.25,
       "score": 0.215,
+      "shared_capabilities": [
+        "database"
+      ]
+    },
+    {
+      "repo": "bsmi021/sticky-notes-server",
+      "slug": "bsmi021__sticky-notes-server",
+      "composite": 40,
+      "description": null,
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "database",
+        "search"
+      ],
+      "stars": 1,
+      "language": "JavaScript",
+      "similarity": 0.333,
+      "score": 0.211,
       "shared_capabilities": [
         "database"
       ]
@@ -134,7 +134,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35498,
+      "stars": 35511,
       "language": "Go",
       "similarity": 0.5,
       "score": 0.172,
@@ -189,7 +189,7 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6242,
+      "stars": 6245,
       "language": "Python",
       "similarity": 0.333,
       "score": 0.121,

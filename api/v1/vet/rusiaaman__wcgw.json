@@ -2,7 +2,7 @@
   "repo": "rusiaaman/wcgw",
   "slug": "rusiaaman__wcgw",
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-23T11:26:49+00:00",
+  "scored_at": "2026-12-24T11:23:54+00:00",
   "composite": 30,
   "axes": {
     "reliability": 80,
@@ -65,7 +65,7 @@
     },
     "weekly_downloads_meaningful": {
       "passed": true,
-      "note": "238 weekly downloads"
+      "note": "244 weekly downloads"
     }
   },
   "quality_tier": "poor",
