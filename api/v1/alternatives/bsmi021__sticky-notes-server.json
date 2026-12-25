@@ -39,7 +39,7 @@
         "ai",
         "search"
       ],
-      "stars": 17352,
+      "stars": 17361,
       "language": "Go",
       "similarity": 0.667,
       "score": 0.573,
@@ -59,7 +59,7 @@
         "ai",
         "search"
       ],
-      "stars": 32492,
+      "stars": 32517,
       "language": "Python",
       "similarity": 0.333,
       "score": 0.314,
@@ -78,12 +78,31 @@
         "ai",
         "search"
       ],
-      "stars": 1658,
+      "stars": 1662,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.283,
       "shared_capabilities": [
         "search"
+      ]
+    },
+    {
+      "repo": "crystaldba/postgres-mcp",
+      "slug": "crystaldba__postgres-mcp",
+      "composite": 72,
+      "description": "Postgres MCP Pro provides configurable read/write access and performance analysis for you and your AI agents.",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "database",
+        "devtools"
+      ],
+      "stars": 3562,
+      "language": "Python",
+      "similarity": 0.333,
+      "score": 0.283,
+      "shared_capabilities": [
+        "database"
       ]
     },
     {
@@ -97,29 +116,10 @@
         "ai",
         "database"
       ],
-      "stars": 3071,
+      "stars": 3072,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.283,
-      "shared_capabilities": [
-        "database"
-      ]
-    },
-    {
-      "repo": "crystaldba/postgres-mcp",
-      "slug": "crystaldba__postgres-mcp",
-      "composite": 66,
-      "description": "Postgres MCP Pro provides configurable read/write access and performance analysis for you and your AI agents.",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "database",
-        "devtools"
-      ],
-      "stars": 3560,
-      "language": "Python",
-      "similarity": 0.333,
-      "score": 0.271,
       "shared_capabilities": [
         "database"
       ]

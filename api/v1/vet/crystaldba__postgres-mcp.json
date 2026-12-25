@@ -2,10 +2,10 @@
   "repo": "crystaldba/postgres-mcp",
   "slug": "crystaldba__postgres-mcp",
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-24T11:23:53+00:00",
-  "composite": 66,
+  "scored_at": "2026-12-25T11:33:36+00:00",
+  "composite": 72,
   "axes": {
-    "reliability": 70,
+    "reliability": 90,
     "documentation": 80,
     "trust": 36,
     "community": 80
@@ -17,8 +17,8 @@
     "devtools"
   ],
   "license": "MIT",
-  "stars": 3560,
-  "pushed_at": "2026-12-23T18:30:51Z",
+  "stars": 3562,
+  "pushed_at": "2026-12-25T07:14:50Z",
   "language": "Python",
   "hard_flags": [],
   "trust_signals": {
@@ -64,7 +64,7 @@
     },
     "weekly_downloads_meaningful": {
       "passed": true,
-      "note": "159789 weekly downloads"
+      "note": "151060 weekly downloads"
     }
   },
   "quality_tier": "acceptable",
