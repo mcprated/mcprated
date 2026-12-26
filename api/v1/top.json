@@ -1,6 +1,6 @@
 {
   "rule_set_version": "1.3.2",
-  "generated_at": "2026-12-25T11:33:36+00:00",
+  "generated_at": "2026-12-26T10:59:09+00:00",
   "by_composite": [
     {
       "repo": "oraios/serena",
@@ -13,7 +13,7 @@
         "ai",
         "search"
       ],
-      "stars": 32517,
+      "stars": 32538,
       "language": "Python"
     },
     {
@@ -26,7 +26,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 10063,
+      "stars": 10066,
       "language": "Python"
     },
     {
@@ -40,13 +40,13 @@
         "web",
         "ai"
       ],
-      "stars": 41451,
+      "stars": 41481,
       "language": "TypeScript"
     },
     {
       "repo": "sooperset/mcp-atlassian",
       "slug": "sooperset__mcp-atlassian",
-      "composite": 82,
+      "composite": 77,
       "description": "MCP server for Atlassian tools (Confluence, Jira)",
       "kind": "server",
       "subkind": "integration",
@@ -54,7 +54,7 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6246,
+      "stars": 6247,
       "language": "Python"
     },
     {
@@ -82,7 +82,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35535,
+      "stars": 35557,
       "language": "Go"
     },
     {
@@ -97,7 +97,7 @@
         "ai",
         "search"
       ],
-      "stars": 17361,
+      "stars": 17363,
       "language": "Go"
     },
     {
@@ -108,7 +108,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16486,
+      "stars": 16489,
       "language": "TypeScript"
     },
     {
@@ -136,7 +136,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3562,
+      "stars": 3563,
       "language": "Python"
     },
     {
@@ -147,7 +147,7 @@
       "kind": "server",
       "subkind": "agent-product",
       "capabilities": [],
-      "stars": 93168,
+      "stars": 93188,
       "language": "TypeScript"
     },
     {
@@ -158,7 +158,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 93168,
+      "stars": 93188,
       "language": "TypeScript"
     },
     {
@@ -169,7 +169,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 93168,
+      "stars": 93188,
       "language": "TypeScript"
     },
     {
@@ -183,7 +183,7 @@
         "ai",
         "database"
       ],
-      "stars": 3072,
+      "stars": 3075,
       "language": "TypeScript"
     },
     {
@@ -220,7 +220,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66943,
+      "stars": 66974,
       "language": "TypeScript"
     },
     {
@@ -233,7 +233,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 4553,
+      "stars": 4554,
       "language": "TypeScript"
     },
     {
@@ -257,7 +257,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28666,
+      "stars": 28668,
       "language": "JavaScript"
     },
     {
@@ -335,7 +335,7 @@
       "kind": "server",
       "subkind": "agent-product",
       "capabilities": [],
-      "stars": 93168,
+      "stars": 93188,
       "language": "TypeScript"
     },
     {
@@ -346,7 +346,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 93168,
+      "stars": 93188,
       "language": "TypeScript"
     },
     {
@@ -357,7 +357,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 93168,
+      "stars": 93188,
       "language": "TypeScript"
     },
     {
@@ -370,7 +370,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66943,
+      "stars": 66974,
       "language": "TypeScript"
     },
     {
@@ -384,7 +384,7 @@
         "web",
         "ai"
       ],
-      "stars": 41451,
+      "stars": 41481,
       "language": "TypeScript"
     },
     {
@@ -397,7 +397,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35535,
+      "stars": 35557,
       "language": "Go"
     },
     {
@@ -411,7 +411,7 @@
         "ai",
         "search"
       ],
-      "stars": 32517,
+      "stars": 32538,
       "language": "Python"
     },
     {
@@ -422,7 +422,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28666,
+      "stars": 28668,
       "language": "JavaScript"
     },
     {
@@ -437,7 +437,7 @@
         "ai",
         "search"
       ],
-      "stars": 17361,
+      "stars": 17363,
       "language": "Go"
     },
     {
@@ -448,7 +448,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16486,
+      "stars": 16489,
       "language": "TypeScript"
     },
     {
@@ -461,13 +461,13 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 10063,
+      "stars": 10066,
       "language": "Python"
     },
     {
       "repo": "sooperset/mcp-atlassian",
       "slug": "sooperset__mcp-atlassian",
-      "composite": 82,
+      "composite": 77,
       "description": "MCP server for Atlassian tools (Confluence, Jira)",
       "kind": "server",
       "subkind": "integration",
@@ -475,7 +475,7 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6246,
+      "stars": 6247,
       "language": "Python"
     },
     {
@@ -512,7 +512,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 4553,
+      "stars": 4554,
       "language": "TypeScript"
     },
     {
@@ -526,7 +526,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3562,
+      "stars": 3563,
       "language": "Python"
     },
     {
@@ -540,7 +540,7 @@
         "ai",
         "database"
       ],
-      "stars": 3072,
+      "stars": 3075,
       "language": "TypeScript"
     },
     {
@@ -555,7 +555,7 @@
         "comms",
         "web"
       ],
-      "stars": 1936,
+      "stars": 1938,
       "language": "Go"
     },
     {
@@ -639,7 +639,7 @@
         "devtools",
         "cloud"
       ],
-      "stars": 305,
+      "stars": 306,
       "language": "JavaScript"
     },
     {
@@ -656,6 +656,45 @@
   ],
   "by_recency": [
     {
+      "repo": "sooperset/mcp-atlassian",
+      "slug": "sooperset__mcp-atlassian",
+      "composite": 77,
+      "description": "MCP server for Atlassian tools (Confluence, Jira)",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "productivity",
+        "devtools"
+      ],
+      "stars": 6247,
+      "language": "Python"
+    },
+    {
+      "repo": "modelcontextprotocol/servers",
+      "slug": "modelcontextprotocol__servers",
+      "composite": 72,
+      "description": "Model Context Protocol Reference Servers",
+      "kind": "server",
+      "subkind": "agent-product",
+      "capabilities": [],
+      "stars": 93188,
+      "language": "TypeScript"
+    },
+    {
+      "repo": "microsoft/playwright-mcp",
+      "slug": "microsoft__playwright-mcp",
+      "composite": 84,
+      "description": "Playwright MCP server",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "web",
+        "ai"
+      ],
+      "stars": 41481,
+      "language": "TypeScript"
+    },
+    {
       "repo": "upstash/context7",
       "slug": "upstash__context7",
       "composite": 69,
@@ -665,22 +704,8 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66943,
+      "stars": 66974,
       "language": "TypeScript"
-    },
-    {
-      "repo": "crystaldba/postgres-mcp",
-      "slug": "crystaldba__postgres-mcp",
-      "composite": 72,
-      "description": "Postgres MCP Pro provides configurable read/write access and performance analysis for you and your AI agents.",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "database",
-        "devtools"
-      ],
-      "stars": 3562,
-      "language": "Python"
     },
     {
       "repo": "googleapis/mcp-toolbox",
@@ -694,20 +719,7 @@
         "ai",
         "search"
       ],
-      "stars": 17361,
-      "language": "Go"
-    },
-    {
-      "repo": "github/github-mcp-server",
-      "slug": "github__github-mcp-server",
-      "composite": 74,
-      "description": "GitHub's official MCP Server",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "devtools"
-      ],
-      "stars": 35535,
+      "stars": 17363,
       "language": "Go"
     },
     {
@@ -724,6 +736,33 @@
       "language": "Python"
     },
     {
+      "repo": "crystaldba/postgres-mcp",
+      "slug": "crystaldba__postgres-mcp",
+      "composite": 72,
+      "description": "Postgres MCP Pro provides configurable read/write access and performance analysis for you and your AI agents.",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "database",
+        "devtools"
+      ],
+      "stars": 3563,
+      "language": "Python"
+    },
+    {
+      "repo": "github/github-mcp-server",
+      "slug": "github__github-mcp-server",
+      "composite": 74,
+      "description": "GitHub's official MCP Server",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "devtools"
+      ],
+      "stars": 35557,
+      "language": "Go"
+    },
+    {
       "repo": "supabase/mcp",
       "slug": "supabase__mcp",
       "composite": 72,
@@ -734,7 +773,7 @@
         "ai",
         "database"
       ],
-      "stars": 3072,
+      "stars": 3075,
       "language": "TypeScript"
     },
     {
@@ -747,35 +786,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 10063,
-      "language": "Python"
-    },
-    {
-      "repo": "microsoft/playwright-mcp",
-      "slug": "microsoft__playwright-mcp",
-      "composite": 84,
-      "description": "Playwright MCP server",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "web",
-        "ai"
-      ],
-      "stars": 41451,
-      "language": "TypeScript"
-    },
-    {
-      "repo": "sooperset/mcp-atlassian",
-      "slug": "sooperset__mcp-atlassian",
-      "composite": 82,
-      "description": "MCP server for Atlassian tools (Confluence, Jira)",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "productivity",
-        "devtools"
-      ],
-      "stars": 6246,
+      "stars": 10066,
       "language": "Python"
     },
     {
@@ -789,7 +800,7 @@
         "ai",
         "search"
       ],
-      "stars": 32517,
+      "stars": 32538,
       "language": "Python"
     },
     {
@@ -817,18 +828,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 4553,
-      "language": "TypeScript"
-    },
-    {
-      "repo": "modelcontextprotocol/servers",
-      "slug": "modelcontextprotocol__servers",
-      "composite": 72,
-      "description": "Model Context Protocol Reference Servers",
-      "kind": "server",
-      "subkind": "agent-product",
-      "capabilities": [],
-      "stars": 93168,
+      "stars": 4554,
       "language": "TypeScript"
     },
     {
@@ -839,7 +839,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16486,
+      "stars": 16489,
       "language": "TypeScript"
     },
     {
@@ -875,7 +875,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28666,
+      "stars": 28668,
       "language": "JavaScript"
     },
     {
@@ -943,7 +943,7 @@
         "comms",
         "web"
       ],
-      "stars": 1936,
+      "stars": 1938,
       "language": "Go"
     },
     {
@@ -971,7 +971,7 @@
         "devtools",
         "cloud"
       ],
-      "stars": 305,
+      "stars": 306,
       "language": "JavaScript"
     },
     {

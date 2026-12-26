@@ -18,7 +18,7 @@
         "web",
         "ai"
       ],
-      "stars": 41451,
+      "stars": 41481,
       "language": "TypeScript",
       "similarity": 0.667,
       "score": 0.611,
@@ -73,7 +73,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66943,
+      "stars": 66974,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.111,
@@ -92,7 +92,7 @@
         "ai",
         "search"
       ],
-      "stars": 32517,
+      "stars": 32538,
       "language": "Python",
       "similarity": 0.25,
       "score": 0.094,
@@ -130,7 +130,7 @@
         "ai",
         "database"
       ],
-      "stars": 3072,
+      "stars": 3075,
       "language": "TypeScript",
       "similarity": 0.25,
       "score": 0.085,

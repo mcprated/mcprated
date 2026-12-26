@@ -18,7 +18,7 @@
         "devtools",
         "cloud"
       ],
-      "stars": 305,
+      "stars": 306,
       "language": "JavaScript",
       "similarity": 0.667,
       "score": 0.365,
@@ -38,7 +38,7 @@
         "ai",
         "database"
       ],
-      "stars": 3072,
+      "stars": 3075,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.283,
@@ -97,7 +97,7 @@
         "ai",
         "search"
       ],
-      "stars": 17361,
+      "stars": 17363,
       "language": "Go",
       "similarity": 0.25,
       "score": 0.215,
@@ -134,7 +134,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35535,
+      "stars": 35557,
       "language": "Go",
       "similarity": 0.5,
       "score": 0.172,
@@ -181,7 +181,7 @@
     {
       "repo": "sooperset/mcp-atlassian",
       "slug": "sooperset__mcp-atlassian",
-      "composite": 82,
+      "composite": 77,
       "description": "MCP server for Atlassian tools (Confluence, Jira)",
       "kind": "server",
       "subkind": "integration",
@@ -189,10 +189,10 @@
         "productivity",
         "devtools"
       ],
-      "stars": 6246,
+      "stars": 6247,
       "language": "Python",
       "similarity": 0.333,
-      "score": 0.121,
+      "score": 0.117,
       "shared_capabilities": [
         "devtools"
       ]

@@ -2,7 +2,7 @@
   "repo": "exa-labs/exa-mcp-server",
   "slug": "exa-labs__exa-mcp-server",
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-25T11:33:36+00:00",
+  "scored_at": "2026-12-26T10:59:09+00:00",
   "composite": 69,
   "axes": {
     "reliability": 60,
@@ -61,7 +61,7 @@
     },
     "weekly_downloads_meaningful": {
       "passed": true,
-      "note": "28809 weekly downloads"
+      "note": "29705 weekly downloads"
     }
   },
   "quality_tier": "acceptable",
