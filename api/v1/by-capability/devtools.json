@@ -2,23 +2,9 @@
   "capability": "devtools",
   "rule_set_version": "1.3.2",
   "taxonomy_version": "1.0",
-  "generated_at": "2026-12-26T10:59:09+00:00",
-  "count": 7,
+  "generated_at": "2026-12-27T11:09:25+00:00",
+  "count": 6,
   "servers": [
-    {
-      "repo": "sooperset/mcp-atlassian",
-      "slug": "sooperset__mcp-atlassian",
-      "composite": 77,
-      "description": "MCP server for Atlassian tools (Confluence, Jira)",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "productivity",
-        "devtools"
-      ],
-      "stars": 6247,
-      "language": "Python"
-    },
     {
       "repo": "github/github-mcp-server",
       "slug": "github__github-mcp-server",
@@ -29,7 +15,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35557,
+      "stars": 35585,
       "language": "Go"
     },
     {

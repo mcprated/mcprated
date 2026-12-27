@@ -1,6 +1,6 @@
 {
   "rule_set_version": "1.3.2",
-  "generated_at": "2026-12-26T10:59:09+00:00",
+  "generated_at": "2026-12-27T11:09:25+00:00",
   "by_composite": [
     {
       "repo": "oraios/serena",
@@ -13,7 +13,7 @@
         "ai",
         "search"
       ],
-      "stars": 32538,
+      "stars": 32558,
       "language": "Python"
     },
     {
@@ -26,7 +26,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 10066,
+      "stars": 10071,
       "language": "Python"
     },
     {
@@ -40,21 +40,20 @@
         "web",
         "ai"
       ],
-      "stars": 41481,
+      "stars": 41508,
       "language": "TypeScript"
     },
     {
       "repo": "sooperset/mcp-atlassian",
       "slug": "sooperset__mcp-atlassian",
-      "composite": 77,
+      "composite": 82,
       "description": "MCP server for Atlassian tools (Confluence, Jira)",
       "kind": "server",
       "subkind": "integration",
       "capabilities": [
-        "productivity",
-        "devtools"
+        "productivity"
       ],
-      "stars": 6247,
+      "stars": 6248,
       "language": "Python"
     },
     {
@@ -69,7 +68,7 @@
         "ai",
         "database"
       ],
-      "stars": 1590,
+      "stars": 1591,
       "language": "Python"
     },
     {
@@ -82,7 +81,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35557,
+      "stars": 35585,
       "language": "Go"
     },
     {
@@ -97,7 +96,7 @@
         "ai",
         "search"
       ],
-      "stars": 17363,
+      "stars": 17369,
       "language": "Go"
     },
     {
@@ -108,7 +107,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16489,
+      "stars": 16496,
       "language": "TypeScript"
     },
     {
@@ -122,7 +121,7 @@
         "ai",
         "search"
       ],
-      "stars": 1662,
+      "stars": 1667,
       "language": "TypeScript"
     },
     {
@@ -147,7 +146,7 @@
       "kind": "server",
       "subkind": "agent-product",
       "capabilities": [],
-      "stars": 93188,
+      "stars": 93224,
       "language": "TypeScript"
     },
     {
@@ -158,7 +157,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 93188,
+      "stars": 93224,
       "language": "TypeScript"
     },
     {
@@ -169,7 +168,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 93188,
+      "stars": 93224,
       "language": "TypeScript"
     },
     {
@@ -196,7 +195,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 838,
+      "stars": 839,
       "language": "TypeScript"
     },
     {
@@ -207,7 +206,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 5372,
+      "stars": 5375,
       "language": "TypeScript"
     },
     {
@@ -220,7 +219,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66974,
+      "stars": 67009,
       "language": "TypeScript"
     },
     {
@@ -233,7 +232,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 4554,
+      "stars": 4558,
       "language": "TypeScript"
     },
     {
@@ -257,7 +256,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28668,
+      "stars": 28666,
       "language": "JavaScript"
     },
     {
@@ -284,7 +283,7 @@
       "capabilities": [
         "web"
       ],
-      "stars": 5684,
+      "stars": 5686,
       "language": "TypeScript"
     },
     {
@@ -335,7 +334,7 @@
       "kind": "server",
       "subkind": "agent-product",
       "capabilities": [],
-      "stars": 93188,
+      "stars": 93224,
       "language": "TypeScript"
     },
     {
@@ -346,7 +345,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 93188,
+      "stars": 93224,
       "language": "TypeScript"
     },
     {
@@ -357,7 +356,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 93188,
+      "stars": 93224,
       "language": "TypeScript"
     },
     {
@@ -370,7 +369,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66974,
+      "stars": 67009,
       "language": "TypeScript"
     },
     {
@@ -384,7 +383,7 @@
         "web",
         "ai"
       ],
-      "stars": 41481,
+      "stars": 41508,
       "language": "TypeScript"
     },
     {
@@ -397,7 +396,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35557,
+      "stars": 35585,
       "language": "Go"
     },
     {
@@ -411,7 +410,7 @@
         "ai",
         "search"
       ],
-      "stars": 32538,
+      "stars": 32558,
       "language": "Python"
     },
     {
@@ -422,7 +421,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28668,
+      "stars": 28666,
       "language": "JavaScript"
     },
     {
@@ -437,7 +436,7 @@
         "ai",
         "search"
       ],
-      "stars": 17363,
+      "stars": 17369,
       "language": "Go"
     },
     {
@@ -448,7 +447,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16489,
+      "stars": 16496,
       "language": "TypeScript"
     },
     {
@@ -461,21 +460,20 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 10066,
+      "stars": 10071,
       "language": "Python"
     },
     {
       "repo": "sooperset/mcp-atlassian",
       "slug": "sooperset__mcp-atlassian",
-      "composite": 77,
+      "composite": 82,
       "description": "MCP server for Atlassian tools (Confluence, Jira)",
       "kind": "server",
       "subkind": "integration",
       "capabilities": [
-        "productivity",
-        "devtools"
+        "productivity"
       ],
-      "stars": 6247,
+      "stars": 6248,
       "language": "Python"
     },
     {
@@ -488,7 +486,7 @@
       "capabilities": [
         "web"
       ],
-      "stars": 5684,
+      "stars": 5686,
       "language": "TypeScript"
     },
     {
@@ -499,7 +497,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 5372,
+      "stars": 5375,
       "language": "TypeScript"
     },
     {
@@ -512,7 +510,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 4554,
+      "stars": 4558,
       "language": "TypeScript"
     },
     {
@@ -569,7 +567,7 @@
         "ai",
         "search"
       ],
-      "stars": 1662,
+      "stars": 1667,
       "language": "TypeScript"
     },
     {
@@ -584,7 +582,7 @@
         "ai",
         "database"
       ],
-      "stars": 1590,
+      "stars": 1591,
       "language": "Python"
     },
     {
@@ -597,7 +595,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 838,
+      "stars": 839,
       "language": "TypeScript"
     },
     {
@@ -658,15 +656,27 @@
     {
       "repo": "sooperset/mcp-atlassian",
       "slug": "sooperset__mcp-atlassian",
-      "composite": 77,
+      "composite": 82,
       "description": "MCP server for Atlassian tools (Confluence, Jira)",
       "kind": "server",
       "subkind": "integration",
       "capabilities": [
-        "productivity",
+        "productivity"
+      ],
+      "stars": 6248,
+      "language": "Python"
+    },
+    {
+      "repo": "mcprated/mcprated",
+      "slug": "mcprated__mcprated",
+      "composite": 62,
+      "description": "Open quality ratings for Model Context Protocol servers — daily lint, 4 axes (Reliability/Documentation/Trust/Community), composite 0-100, MIT ruleset.",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
         "devtools"
       ],
-      "stars": 6247,
+      "stars": 0,
       "language": "Python"
     },
     {
@@ -677,7 +687,7 @@
       "kind": "server",
       "subkind": "agent-product",
       "capabilities": [],
-      "stars": 93188,
+      "stars": 93224,
       "language": "TypeScript"
     },
     {
@@ -691,7 +701,7 @@
         "web",
         "ai"
       ],
-      "stars": 41481,
+      "stars": 41508,
       "language": "TypeScript"
     },
     {
@@ -704,7 +714,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 66974,
+      "stars": 67009,
       "language": "TypeScript"
     },
     {
@@ -719,21 +729,8 @@
         "ai",
         "search"
       ],
-      "stars": 17363,
+      "stars": 17369,
       "language": "Go"
-    },
-    {
-      "repo": "mcprated/mcprated",
-      "slug": "mcprated__mcprated",
-      "composite": 62,
-      "description": "Open quality ratings for Model Context Protocol servers — daily lint, 4 axes (Reliability/Documentation/Trust/Community), composite 0-100, MIT ruleset.",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "devtools"
-      ],
-      "stars": 0,
-      "language": "Python"
     },
     {
       "repo": "crystaldba/postgres-mcp",
@@ -759,7 +756,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35557,
+      "stars": 35585,
       "language": "Go"
     },
     {
@@ -786,7 +783,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 10066,
+      "stars": 10071,
       "language": "Python"
     },
     {
@@ -800,7 +797,7 @@
         "ai",
         "search"
       ],
-      "stars": 32538,
+      "stars": 32558,
       "language": "Python"
     },
     {
@@ -815,7 +812,7 @@
         "ai",
         "database"
       ],
-      "stars": 1590,
+      "stars": 1591,
       "language": "Python"
     },
     {
@@ -828,7 +825,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 4554,
+      "stars": 4558,
       "language": "TypeScript"
     },
     {
@@ -839,7 +836,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16489,
+      "stars": 16496,
       "language": "TypeScript"
     },
     {
@@ -853,7 +850,7 @@
         "ai",
         "search"
       ],
-      "stars": 1662,
+      "stars": 1667,
       "language": "TypeScript"
     },
     {
@@ -864,7 +861,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 5372,
+      "stars": 5375,
       "language": "TypeScript"
     },
     {
@@ -875,7 +872,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28668,
+      "stars": 28666,
       "language": "JavaScript"
     },
     {
@@ -888,7 +885,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 838,
+      "stars": 839,
       "language": "TypeScript"
     },
     {
@@ -956,7 +953,7 @@
       "capabilities": [
         "web"
       ],
-      "stars": 5684,
+      "stars": 5686,
       "language": "TypeScript"
     },
     {

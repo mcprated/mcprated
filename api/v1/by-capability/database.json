@@ -2,7 +2,7 @@
   "capability": "database",
   "rule_set_version": "1.3.2",
   "taxonomy_version": "1.0",
-  "generated_at": "2026-12-26T10:59:09+00:00",
+  "generated_at": "2026-12-27T11:09:25+00:00",
   "count": 7,
   "servers": [
     {
@@ -17,7 +17,7 @@
         "ai",
         "database"
       ],
-      "stars": 1590,
+      "stars": 1591,
       "language": "Python"
     },
     {
@@ -32,7 +32,7 @@
         "ai",
         "search"
       ],
-      "stars": 17363,
+      "stars": 17369,
       "language": "Go"
     },
     {

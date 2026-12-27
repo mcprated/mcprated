@@ -15,7 +15,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35557,
+      "stars": 35585,
       "language": "Go",
       "similarity": 1.0,
       "score": 0.344,
@@ -55,25 +55,6 @@
       "language": null,
       "similarity": 1.0,
       "score": 0.2,
-      "shared_capabilities": [
-        "devtools"
-      ]
-    },
-    {
-      "repo": "sooperset/mcp-atlassian",
-      "slug": "sooperset__mcp-atlassian",
-      "composite": 77,
-      "description": "MCP server for Atlassian tools (Confluence, Jira)",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "productivity",
-        "devtools"
-      ],
-      "stars": 6247,
-      "language": "Python",
-      "similarity": 0.5,
-      "score": 0.175,
       "shared_capabilities": [
         "devtools"
       ]
