@@ -18,7 +18,7 @@
         "web",
         "ai"
       ],
-      "stars": 41585,
+      "stars": 41639,
       "language": "TypeScript",
       "similarity": 0.667,
       "score": 0.611,
@@ -37,7 +37,7 @@
       "capabilities": [
         "web"
       ],
-      "stars": 5687,
+      "stars": 5685,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.229,
@@ -73,7 +73,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 67062,
+      "stars": 67112,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.111,
@@ -84,7 +84,7 @@
     {
       "repo": "oraios/serena",
       "slug": "oraios__serena",
-      "composite": 89,
+      "composite": 86,
       "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
       "kind": "server",
       "subkind": "integration",
@@ -92,10 +92,10 @@
         "ai",
         "search"
       ],
-      "stars": 32581,
+      "stars": 32604,
       "language": "Python",
       "similarity": 0.25,
-      "score": 0.094,
+      "score": 0.093,
       "shared_capabilities": [
         "ai"
       ]
@@ -111,7 +111,7 @@
         "ai",
         "search"
       ],
-      "stars": 1670,
+      "stars": 1673,
       "language": "TypeScript",
       "similarity": 0.25,
       "score": 0.085,
@@ -158,24 +158,6 @@
       ]
     },
     {
-      "repo": "nikolaypavlov/mcp-myip",
-      "slug": "nikolaypavlov__mcp-myip",
-      "composite": 30,
-      "description": "A Model Context Protocol (MCP) server for providing your public IP to LLMs",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai"
-      ],
-      "stars": 0,
-      "language": "Python",
-      "similarity": 0.333,
-      "score": 0.073,
-      "shared_capabilities": [
-        "ai"
-      ]
-    },
-    {
       "repo": "rusiaaman/wcgw",
       "slug": "rusiaaman__wcgw",
       "composite": 30,
@@ -189,6 +171,24 @@
       "language": "Python",
       "similarity": 0.333,
       "score": 0.073,
+      "shared_capabilities": [
+        "ai"
+      ]
+    },
+    {
+      "repo": "nikolaypavlov/mcp-myip",
+      "slug": "nikolaypavlov__mcp-myip",
+      "composite": 28,
+      "description": "A Model Context Protocol (MCP) server for providing your public IP to LLMs",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai"
+      ],
+      "stars": 0,
+      "language": "Python",
+      "similarity": 0.333,
+      "score": 0.071,
       "shared_capabilities": [
         "ai"
       ]
