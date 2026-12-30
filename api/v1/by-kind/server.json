@@ -1,9 +1,23 @@
 {
   "kind": "server",
   "rule_set_version": "1.3.2",
-  "generated_at": "2026-12-29T12:20:45+00:00",
+  "generated_at": "2026-12-30T11:49:57+00:00",
   "count": 31,
   "servers": [
+    {
+      "repo": "oraios/serena",
+      "slug": "oraios__serena",
+      "composite": 89,
+      "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai",
+        "search"
+      ],
+      "stars": 32631,
+      "language": "Python"
+    },
     {
       "repo": "awslabs/mcp",
       "slug": "awslabs__mcp",
@@ -14,21 +28,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 10084,
-      "language": "Python"
-    },
-    {
-      "repo": "oraios/serena",
-      "slug": "oraios__serena",
-      "composite": 86,
-      "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai",
-        "search"
-      ],
-      "stars": 32604,
+      "stars": 10085,
       "language": "Python"
     },
     {
@@ -42,7 +42,7 @@
         "web",
         "ai"
       ],
-      "stars": 41639,
+      "stars": 41671,
       "language": "TypeScript"
     },
     {
@@ -55,13 +55,13 @@
       "capabilities": [
         "productivity"
       ],
-      "stars": 6255,
+      "stars": 6258,
       "language": "Python"
     },
     {
       "repo": "qdrant/mcp-server-qdrant",
       "slug": "qdrant__mcp-server-qdrant",
-      "composite": 76,
+      "composite": 79,
       "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
       "kind": "server",
       "subkind": "integration",
@@ -83,7 +83,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35630,
+      "stars": 35645,
       "language": "Go"
     },
     {
@@ -98,7 +98,7 @@
         "ai",
         "search"
       ],
-      "stars": 17380,
+      "stars": 17386,
       "language": "Go"
     },
     {
@@ -109,7 +109,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16511,
+      "stars": 16516,
       "language": "TypeScript"
     },
     {
@@ -123,7 +123,7 @@
         "ai",
         "search"
       ],
-      "stars": 1673,
+      "stars": 1674,
       "language": "TypeScript"
     },
     {
@@ -148,7 +148,7 @@
       "kind": "server",
       "subkind": "agent-product",
       "capabilities": [],
-      "stars": 93283,
+      "stars": 93303,
       "language": "TypeScript"
     },
     {
@@ -159,7 +159,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 93283,
+      "stars": 93303,
       "language": "TypeScript"
     },
     {
@@ -170,7 +170,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 93283,
+      "stars": 93303,
       "language": "TypeScript"
     },
     {
@@ -184,7 +184,7 @@
         "ai",
         "database"
       ],
-      "stars": 3076,
+      "stars": 3077,
       "language": "TypeScript"
     },
     {
@@ -208,7 +208,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 5380,
+      "stars": 5387,
       "language": "TypeScript"
     },
     {
@@ -221,7 +221,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 67112,
+      "stars": 67154,
       "language": "TypeScript"
     },
     {
@@ -234,7 +234,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 4560,
+      "stars": 4564,
       "language": "TypeScript"
     },
     {
@@ -258,7 +258,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28680,
+      "stars": 28682,
       "language": "JavaScript"
     },
     {
@@ -289,6 +289,20 @@
       "language": "TypeScript"
     },
     {
+      "repo": "bsmi021/sticky-notes-server",
+      "slug": "bsmi021__sticky-notes-server",
+      "composite": 42,
+      "description": null,
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "database",
+        "search"
+      ],
+      "stars": 1,
+      "language": "JavaScript"
+    },
+    {
       "repo": "dandeliongold/mcp-time",
       "slug": "dandeliongold__mcp-time",
       "composite": 42,
@@ -313,20 +327,6 @@
       "language": "JavaScript"
     },
     {
-      "repo": "bsmi021/sticky-notes-server",
-      "slug": "bsmi021__sticky-notes-server",
-      "composite": 40,
-      "description": null,
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "database",
-        "search"
-      ],
-      "stars": 1,
-      "language": "JavaScript"
-    },
-    {
       "repo": "korotovsky/slack-mcp-server",
       "slug": "korotovsky__slack-mcp-server",
       "composite": 37,
@@ -338,7 +338,7 @@
         "comms",
         "web"
       ],
-      "stars": 1939,
+      "stars": 1940,
       "language": "Go"
     },
     {
@@ -357,6 +357,19 @@
       "language": "JavaScript"
     },
     {
+      "repo": "nikolaypavlov/mcp-myip",
+      "slug": "nikolaypavlov__mcp-myip",
+      "composite": 30,
+      "description": "A Model Context Protocol (MCP) server for providing your public IP to LLMs",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai"
+      ],
+      "stars": 0,
+      "language": "Python"
+    },
+    {
       "repo": "rusiaaman/wcgw",
       "slug": "rusiaaman__wcgw",
       "composite": 30,
@@ -367,19 +380,6 @@
         "ai"
       ],
       "stars": 678,
-      "language": "Python"
-    },
-    {
-      "repo": "nikolaypavlov/mcp-myip",
-      "slug": "nikolaypavlov__mcp-myip",
-      "composite": 28,
-      "description": "A Model Context Protocol (MCP) server for providing your public IP to LLMs",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai"
-      ],
-      "stars": 0,
       "language": "Python"
     },
     {

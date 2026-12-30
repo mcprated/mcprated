@@ -1,9 +1,33 @@
 {
-  "generated_at": "2026-12-29T12:20:45+00:00",
+  "generated_at": "2026-12-30T11:49:57+00:00",
   "rule_set_version": "1.3.2",
   "taxonomy_version": "1.0",
   "count": 32,
   "servers": [
+    {
+      "repo": "oraios/serena",
+      "slug": "oraios__serena",
+      "composite": 89,
+      "axes": {
+        "reliability": 100,
+        "documentation": 100,
+        "trust": 55,
+        "community": 100
+      },
+      "stars": 32631,
+      "language": "Python",
+      "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai",
+        "search"
+      ],
+      "distribution": "repo",
+      "tool_count": 0,
+      "tool_names_preview": [],
+      "hard_flags": []
+    },
     {
       "repo": "awslabs/mcp",
       "slug": "awslabs__mcp",
@@ -14,37 +38,13 @@
         "trust": 73,
         "community": 100
       },
-      "stars": 10084,
+      "stars": 10085,
       "language": "Python",
       "description": "Open source MCP Servers for AWS",
       "kind": "server",
       "subkind": "agent-product",
       "capabilities": [
         "cloud"
-      ],
-      "distribution": "repo",
-      "tool_count": 0,
-      "tool_names_preview": [],
-      "hard_flags": []
-    },
-    {
-      "repo": "oraios/serena",
-      "slug": "oraios__serena",
-      "composite": 86,
-      "axes": {
-        "reliability": 100,
-        "documentation": 100,
-        "trust": 45,
-        "community": 100
-      },
-      "stars": 32604,
-      "language": "Python",
-      "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai",
-        "search"
       ],
       "distribution": "repo",
       "tool_count": 0,
@@ -61,7 +61,7 @@
         "trust": 36,
         "community": 100
       },
-      "stars": 41639,
+      "stars": 41671,
       "language": "TypeScript",
       "description": "Playwright MCP server",
       "kind": "server",
@@ -85,7 +85,7 @@
         "trust": 36,
         "community": 100
       },
-      "stars": 14023,
+      "stars": 14029,
       "language": "TypeScript",
       "description": "The official TypeScript SDK for Model Context Protocol servers and clients",
       "kind": "framework",
@@ -106,7 +106,7 @@
         "trust": 27,
         "community": 100
       },
-      "stars": 6255,
+      "stars": 6258,
       "language": "Python",
       "description": "MCP server for Atlassian tools (Confluence, Jira)",
       "kind": "server",
@@ -129,7 +129,7 @@
         "trust": 36,
         "community": 80
       },
-      "stars": 25319,
+      "stars": 25331,
       "language": "Python",
       "description": "The official Python SDK for Model Context Protocol servers and clients",
       "kind": "framework",
@@ -145,9 +145,9 @@
     {
       "repo": "qdrant/mcp-server-qdrant",
       "slug": "qdrant__mcp-server-qdrant",
-      "composite": 76,
+      "composite": 79,
       "axes": {
-        "reliability": 90,
+        "reliability": 100,
         "documentation": 100,
         "trust": 36,
         "community": 80
@@ -177,7 +177,7 @@
         "trust": 27,
         "community": 100
       },
-      "stars": 35630,
+      "stars": 35645,
       "language": "Go",
       "description": "GitHub's official MCP Server",
       "kind": "server",
@@ -200,7 +200,7 @@
         "trust": 27,
         "community": 100
       },
-      "stars": 17380,
+      "stars": 17386,
       "language": "Go",
       "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
       "kind": "server",
@@ -225,7 +225,7 @@
         "trust": 27,
         "community": 60
       },
-      "stars": 16511,
+      "stars": 16516,
       "language": "TypeScript",
       "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
       "kind": "server",
@@ -248,7 +248,7 @@
         "trust": 27,
         "community": 80
       },
-      "stars": 1673,
+      "stars": 1674,
       "language": "TypeScript",
       "description": null,
       "kind": "server",
@@ -310,7 +310,7 @@
         "trust": 27,
         "community": 100
       },
-      "stars": 93283,
+      "stars": 93303,
       "language": "TypeScript",
       "description": "Model Context Protocol Reference Servers",
       "kind": "server",
@@ -342,7 +342,7 @@
         "trust": 27,
         "community": 100
       },
-      "stars": 3076,
+      "stars": 3077,
       "language": "TypeScript",
       "description": "Connect Supabase to your AI assistants",
       "kind": "server",
@@ -399,7 +399,7 @@
         "trust": 36,
         "community": 80
       },
-      "stars": 5380,
+      "stars": 5387,
       "language": "TypeScript",
       "description": "Exa MCP for web search and web crawling!",
       "kind": "server",
@@ -429,7 +429,7 @@
         "trust": 27,
         "community": 80
       },
-      "stars": 67112,
+      "stars": 67154,
       "language": "TypeScript",
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
       "kind": "server",
@@ -452,7 +452,7 @@
         "trust": 27,
         "community": 100
       },
-      "stars": 4560,
+      "stars": 4564,
       "language": "TypeScript",
       "description": "Product specific Cloudflare MCP servers",
       "kind": "server",
@@ -508,7 +508,7 @@
         "trust": 18,
         "community": 40
       },
-      "stars": 28680,
+      "stars": 28682,
       "language": "JavaScript",
       "description": "An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.",
       "kind": "server",
@@ -583,6 +583,34 @@
       "hard_flags": []
     },
     {
+      "repo": "bsmi021/sticky-notes-server",
+      "slug": "bsmi021__sticky-notes-server",
+      "composite": 42,
+      "axes": {
+        "reliability": 40,
+        "documentation": 80,
+        "trust": 9,
+        "community": 40
+      },
+      "stars": 1,
+      "language": "JavaScript",
+      "description": null,
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "database",
+        "search"
+      ],
+      "distribution": "repo",
+      "tool_count": 1,
+      "tool_names_preview": [
+        "sticky-notes-server"
+      ],
+      "hard_flags": [
+        "empty_description"
+      ]
+    },
+    {
       "repo": "dandeliongold/mcp-time",
       "slug": "dandeliongold__mcp-time",
       "composite": 42,
@@ -634,34 +662,6 @@
       "hard_flags": []
     },
     {
-      "repo": "bsmi021/sticky-notes-server",
-      "slug": "bsmi021__sticky-notes-server",
-      "composite": 40,
-      "axes": {
-        "reliability": 40,
-        "documentation": 80,
-        "trust": 0,
-        "community": 40
-      },
-      "stars": 1,
-      "language": "JavaScript",
-      "description": null,
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "database",
-        "search"
-      ],
-      "distribution": "repo",
-      "tool_count": 1,
-      "tool_names_preview": [
-        "sticky-notes-server"
-      ],
-      "hard_flags": [
-        "empty_description"
-      ]
-    },
-    {
       "repo": "korotovsky/slack-mcp-server",
       "slug": "korotovsky__slack-mcp-server",
       "composite": 37,
@@ -671,7 +671,7 @@
         "trust": 18,
         "community": 20
       },
-      "stars": 1939,
+      "stars": 1940,
       "language": "Go",
       "description": "The most powerful MCP Slack Server with no permission requirements, Apps support, GovSlack, DMs, Group DMs and smart history fetch logic.",
       "kind": "server",
@@ -725,6 +725,31 @@
       ]
     },
     {
+      "repo": "nikolaypavlov/mcp-myip",
+      "slug": "nikolaypavlov__mcp-myip",
+      "composite": 30,
+      "axes": {
+        "reliability": 30,
+        "documentation": 40,
+        "trust": 9,
+        "community": 40
+      },
+      "stars": 0,
+      "language": "Python",
+      "description": "A Model Context Protocol (MCP) server for providing your public IP to LLMs",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai"
+      ],
+      "distribution": "repo",
+      "tool_count": 1,
+      "tool_names_preview": [
+        "GetIP"
+      ],
+      "hard_flags": []
+    },
+    {
       "repo": "rusiaaman/wcgw",
       "slug": "rusiaaman__wcgw",
       "composite": 30,
@@ -748,31 +773,6 @@
       "hard_flags": [
         "archived"
       ]
-    },
-    {
-      "repo": "nikolaypavlov/mcp-myip",
-      "slug": "nikolaypavlov__mcp-myip",
-      "composite": 28,
-      "axes": {
-        "reliability": 30,
-        "documentation": 40,
-        "trust": 0,
-        "community": 40
-      },
-      "stars": 0,
-      "language": "Python",
-      "description": "A Model Context Protocol (MCP) server for providing your public IP to LLMs",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai"
-      ],
-      "distribution": "repo",
-      "tool_count": 1,
-      "tool_names_preview": [
-        "GetIP"
-      ],
-      "hard_flags": []
     },
     {
       "repo": "boysoai/Claude-Code-MCP",

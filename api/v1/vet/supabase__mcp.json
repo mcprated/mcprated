@@ -2,7 +2,7 @@
   "repo": "supabase/mcp",
   "slug": "supabase__mcp",
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-29T12:20:45+00:00",
+  "scored_at": "2026-12-30T11:49:57+00:00",
   "composite": 72,
   "axes": {
     "reliability": 60,
@@ -17,8 +17,8 @@
     "database"
   ],
   "license": "Apache-2.0",
-  "stars": 3076,
-  "pushed_at": "2026-12-24T06:03:36Z",
+  "stars": 3077,
+  "pushed_at": "2026-12-29T22:29:40Z",
   "language": "TypeScript",
   "hard_flags": [],
   "trust_signals": {

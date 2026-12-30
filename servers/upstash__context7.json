@@ -1,10 +1,10 @@
 {
   "repo": "upstash/context7",
-  "stars": 67112,
+  "stars": 67154,
   "language": "TypeScript",
   "license": "MIT",
   "description": "Context7 Platform -- Up-to-date docs for AI agents",
-  "pushed_at": "2026-12-29T09:46:25Z",
+  "pushed_at": "2026-12-30T11:46:32Z",
   "kind": "server",
   "subkind": "integration",
   "kind_confidence": 0.7,
@@ -50,7 +50,7 @@
         },
         "tagged_release_recent": {
           "pass": true,
-          "note": "latest release 0d ago"
+          "note": "latest release 1d ago"
         },
         "version_follows_semver": {
           "pass": false,
@@ -182,5 +182,5 @@
   },
   "hard_flags": [],
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-29T12:20:45+00:00"
+  "scored_at": "2026-12-30T11:49:57+00:00"
 }

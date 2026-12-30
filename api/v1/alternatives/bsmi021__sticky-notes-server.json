@@ -9,7 +9,7 @@
     {
       "repo": "qdrant/mcp-server-qdrant",
       "slug": "qdrant__mcp-server-qdrant",
-      "composite": 76,
+      "composite": 79,
       "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
       "kind": "server",
       "subkind": "integration",
@@ -21,7 +21,7 @@
       "stars": 1593,
       "language": "Python",
       "similarity": 0.667,
-      "score": 0.581,
+      "score": 0.593,
       "shared_capabilities": [
         "database",
         "search"
@@ -39,7 +39,7 @@
         "ai",
         "search"
       ],
-      "stars": 17380,
+      "stars": 17386,
       "language": "Go",
       "similarity": 0.667,
       "score": 0.573,
@@ -51,7 +51,7 @@
     {
       "repo": "oraios/serena",
       "slug": "oraios__serena",
-      "composite": 86,
+      "composite": 89,
       "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
       "kind": "server",
       "subkind": "integration",
@@ -59,10 +59,10 @@
         "ai",
         "search"
       ],
-      "stars": 32604,
+      "stars": 32631,
       "language": "Python",
       "similarity": 0.333,
-      "score": 0.309,
+      "score": 0.314,
       "shared_capabilities": [
         "search"
       ]
@@ -78,7 +78,7 @@
         "ai",
         "search"
       ],
-      "stars": 1673,
+      "stars": 1674,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.283,
@@ -116,7 +116,7 @@
         "ai",
         "database"
       ],
-      "stars": 3076,
+      "stars": 3077,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.283,

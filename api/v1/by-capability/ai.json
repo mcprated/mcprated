@@ -2,13 +2,13 @@
   "capability": "ai",
   "rule_set_version": "1.3.2",
   "taxonomy_version": "1.0",
-  "generated_at": "2026-12-29T12:20:45+00:00",
+  "generated_at": "2026-12-30T11:49:57+00:00",
   "count": 12,
   "servers": [
     {
       "repo": "oraios/serena",
       "slug": "oraios__serena",
-      "composite": 86,
+      "composite": 89,
       "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
       "kind": "server",
       "subkind": "integration",
@@ -16,7 +16,7 @@
         "ai",
         "search"
       ],
-      "stars": 32604,
+      "stars": 32631,
       "language": "Python"
     },
     {
@@ -30,13 +30,13 @@
         "web",
         "ai"
       ],
-      "stars": 41639,
+      "stars": 41671,
       "language": "TypeScript"
     },
     {
       "repo": "qdrant/mcp-server-qdrant",
       "slug": "qdrant__mcp-server-qdrant",
-      "composite": 76,
+      "composite": 79,
       "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
       "kind": "server",
       "subkind": "integration",
@@ -60,7 +60,7 @@
         "ai",
         "search"
       ],
-      "stars": 17380,
+      "stars": 17386,
       "language": "Go"
     },
     {
@@ -74,7 +74,7 @@
         "ai",
         "search"
       ],
-      "stars": 1673,
+      "stars": 1674,
       "language": "TypeScript"
     },
     {
@@ -88,7 +88,7 @@
         "ai",
         "database"
       ],
-      "stars": 3076,
+      "stars": 3077,
       "language": "TypeScript"
     },
     {
@@ -114,7 +114,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 67112,
+      "stars": 67154,
       "language": "TypeScript"
     },
     {
@@ -143,8 +143,21 @@
         "comms",
         "web"
       ],
-      "stars": 1939,
+      "stars": 1940,
       "language": "Go"
+    },
+    {
+      "repo": "nikolaypavlov/mcp-myip",
+      "slug": "nikolaypavlov__mcp-myip",
+      "composite": 30,
+      "description": "A Model Context Protocol (MCP) server for providing your public IP to LLMs",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai"
+      ],
+      "stars": 0,
+      "language": "Python"
     },
     {
       "repo": "rusiaaman/wcgw",
@@ -157,19 +170,6 @@
         "ai"
       ],
       "stars": 678,
-      "language": "Python"
-    },
-    {
-      "repo": "nikolaypavlov/mcp-myip",
-      "slug": "nikolaypavlov__mcp-myip",
-      "composite": 28,
-      "description": "A Model Context Protocol (MCP) server for providing your public IP to LLMs",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai"
-      ],
-      "stars": 0,
       "language": "Python"
     }
   ]

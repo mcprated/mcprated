@@ -9,7 +9,7 @@
     {
       "repo": "oraios/serena",
       "slug": "oraios__serena",
-      "composite": 86,
+      "composite": 89,
       "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
       "kind": "server",
       "subkind": "integration",
@@ -17,10 +17,10 @@
         "ai",
         "search"
       ],
-      "stars": 32604,
+      "stars": 32631,
       "language": "Python",
       "similarity": 1.0,
-      "score": 0.927,
+      "score": 0.943,
       "shared_capabilities": [
         "ai",
         "search"
@@ -29,7 +29,7 @@
     {
       "repo": "qdrant/mcp-server-qdrant",
       "slug": "qdrant__mcp-server-qdrant",
-      "composite": 76,
+      "composite": 79,
       "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
       "kind": "server",
       "subkind": "integration",
@@ -41,7 +41,7 @@
       "stars": 1593,
       "language": "Python",
       "similarity": 0.667,
-      "score": 0.581,
+      "score": 0.593,
       "shared_capabilities": [
         "ai",
         "search"
@@ -59,7 +59,7 @@
         "ai",
         "search"
       ],
-      "stars": 17380,
+      "stars": 17386,
       "language": "Go",
       "similarity": 0.667,
       "score": 0.573,
@@ -71,7 +71,7 @@
     {
       "repo": "bsmi021/sticky-notes-server",
       "slug": "bsmi021__sticky-notes-server",
-      "composite": 40,
+      "composite": 42,
       "description": null,
       "kind": "server",
       "subkind": "integration",
@@ -82,7 +82,7 @@
       "stars": 1,
       "language": "JavaScript",
       "similarity": 0.333,
-      "score": 0.211,
+      "score": 0.216,
       "shared_capabilities": [
         "search"
       ]
@@ -115,7 +115,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 67112,
+      "stars": 67154,
       "language": "TypeScript",
       "similarity": 0.5,
       "score": 0.166,
@@ -134,7 +134,7 @@
         "web",
         "ai"
       ],
-      "stars": 41639,
+      "stars": 41671,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.122,
@@ -153,10 +153,28 @@
         "ai",
         "database"
       ],
-      "stars": 3076,
+      "stars": 3077,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.113,
+      "shared_capabilities": [
+        "ai"
+      ]
+    },
+    {
+      "repo": "nikolaypavlov/mcp-myip",
+      "slug": "nikolaypavlov__mcp-myip",
+      "composite": 30,
+      "description": "A Model Context Protocol (MCP) server for providing your public IP to LLMs",
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "ai"
+      ],
+      "stars": 0,
+      "language": "Python",
+      "similarity": 0.5,
+      "score": 0.11,
       "shared_capabilities": [
         "ai"
       ]
@@ -175,24 +193,6 @@
       "language": "Python",
       "similarity": 0.5,
       "score": 0.11,
-      "shared_capabilities": [
-        "ai"
-      ]
-    },
-    {
-      "repo": "nikolaypavlov/mcp-myip",
-      "slug": "nikolaypavlov__mcp-myip",
-      "composite": 28,
-      "description": "A Model Context Protocol (MCP) server for providing your public IP to LLMs",
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "ai"
-      ],
-      "stars": 0,
-      "language": "Python",
-      "similarity": 0.5,
-      "score": 0.106,
       "shared_capabilities": [
         "ai"
       ]

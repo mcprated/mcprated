@@ -2,7 +2,7 @@
   "capability": "comms",
   "rule_set_version": "1.3.2",
   "taxonomy_version": "1.0",
-  "generated_at": "2026-12-29T12:20:45+00:00",
+  "generated_at": "2026-12-30T11:49:57+00:00",
   "count": 1,
   "servers": [
     {
@@ -17,7 +17,7 @@
         "comms",
         "web"
       ],
-      "stars": 1939,
+      "stars": 1940,
       "language": "Go"
     }
   ]

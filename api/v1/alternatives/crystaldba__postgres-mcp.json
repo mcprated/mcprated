@@ -38,7 +38,7 @@
         "ai",
         "database"
       ],
-      "stars": 3076,
+      "stars": 3077,
       "language": "TypeScript",
       "similarity": 0.333,
       "score": 0.283,
@@ -68,7 +68,7 @@
     {
       "repo": "qdrant/mcp-server-qdrant",
       "slug": "qdrant__mcp-server-qdrant",
-      "composite": 76,
+      "composite": 79,
       "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
       "kind": "server",
       "subkind": "integration",
@@ -80,7 +80,26 @@
       "stars": 1593,
       "language": "Python",
       "similarity": 0.25,
-      "score": 0.218,
+      "score": 0.222,
+      "shared_capabilities": [
+        "database"
+      ]
+    },
+    {
+      "repo": "bsmi021/sticky-notes-server",
+      "slug": "bsmi021__sticky-notes-server",
+      "composite": 42,
+      "description": null,
+      "kind": "server",
+      "subkind": "integration",
+      "capabilities": [
+        "database",
+        "search"
+      ],
+      "stars": 1,
+      "language": "JavaScript",
+      "similarity": 0.333,
+      "score": 0.216,
       "shared_capabilities": [
         "database"
       ]
@@ -97,29 +116,10 @@
         "ai",
         "search"
       ],
-      "stars": 17380,
+      "stars": 17386,
       "language": "Go",
       "similarity": 0.25,
       "score": 0.215,
-      "shared_capabilities": [
-        "database"
-      ]
-    },
-    {
-      "repo": "bsmi021/sticky-notes-server",
-      "slug": "bsmi021__sticky-notes-server",
-      "composite": 40,
-      "description": null,
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [
-        "database",
-        "search"
-      ],
-      "stars": 1,
-      "language": "JavaScript",
-      "similarity": 0.333,
-      "score": 0.211,
       "shared_capabilities": [
         "database"
       ]
@@ -134,7 +134,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35630,
+      "stars": 35645,
       "language": "Go",
       "similarity": 0.5,
       "score": 0.172,
