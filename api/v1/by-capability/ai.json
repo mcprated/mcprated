@@ -2,7 +2,7 @@
   "capability": "ai",
   "rule_set_version": "1.3.2",
   "taxonomy_version": "1.0",
-  "generated_at": "2026-12-30T11:49:57+00:00",
+  "generated_at": "2026-12-31T12:12:37+00:00",
   "count": 12,
   "servers": [
     {
@@ -16,7 +16,7 @@
         "ai",
         "search"
       ],
-      "stars": 32631,
+      "stars": 32653,
       "language": "Python"
     },
     {
@@ -30,7 +30,7 @@
         "web",
         "ai"
       ],
-      "stars": 41671,
+      "stars": 41709,
       "language": "TypeScript"
     },
     {
@@ -60,7 +60,7 @@
         "ai",
         "search"
       ],
-      "stars": 17386,
+      "stars": 17399,
       "language": "Go"
     },
     {
@@ -74,7 +74,7 @@
         "ai",
         "search"
       ],
-      "stars": 1674,
+      "stars": 1676,
       "language": "TypeScript"
     },
     {
@@ -114,13 +114,13 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 67154,
+      "stars": 67199,
       "language": "TypeScript"
     },
     {
       "repo": "runekaagaard/mcp-alchemy",
       "slug": "runekaagaard__mcp-alchemy",
-      "composite": 57,
+      "composite": 55,
       "description": "A MCP (model context protocol) server that gives the LLM access to and knowledge about relational databases like SQLite, Postgresql, MySQL & MariaDB, Oracle, and MS-SQL.",
       "kind": "server",
       "subkind": "integration",
@@ -143,7 +143,7 @@
         "comms",
         "web"
       ],
-      "stars": 1940,
+      "stars": 1943,
       "language": "Go"
     },
     {

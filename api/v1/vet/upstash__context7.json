@@ -2,7 +2,7 @@
   "repo": "upstash/context7",
   "slug": "upstash__context7",
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-30T11:49:57+00:00",
+  "scored_at": "2026-12-31T12:12:37+00:00",
   "composite": 69,
   "axes": {
     "reliability": 70,
@@ -16,8 +16,8 @@
     "ai"
   ],
   "license": "MIT",
-  "stars": 67154,
-  "pushed_at": "2026-12-30T11:46:32Z",
+  "stars": 67199,
+  "pushed_at": "2026-12-31T11:58:22Z",
   "language": "TypeScript",
   "hard_flags": [],
   "trust_signals": {

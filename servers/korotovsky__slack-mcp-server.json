@@ -1,6 +1,6 @@
 {
   "repo": "korotovsky/slack-mcp-server",
-  "stars": 1940,
+  "stars": 1943,
   "language": "Go",
   "license": "MIT",
   "description": "The most powerful MCP Slack Server with no permission requirements, Apps support, GovSlack, DMs, Group DMs and smart history fetch logic.",
@@ -44,7 +44,7 @@
         },
         "recently_maintained": {
           "pass": false,
-          "note": "pushed 166d ago"
+          "note": "pushed 167d ago"
         },
         "has_releases": {
           "pass": true,
@@ -52,7 +52,7 @@
         },
         "tagged_release_recent": {
           "pass": false,
-          "note": "latest release 229d ago"
+          "note": "latest release 230d ago"
         },
         "version_follows_semver": {
           "pass": true,
@@ -169,7 +169,7 @@
         },
         "responsive_issues": {
           "pass": false,
-          "note": "no recent commits, 108 open issues"
+          "note": "no recent commits, 109 open issues"
         },
         "merged_prs_recent": {
           "pass": false,
@@ -184,5 +184,5 @@
   },
   "hard_flags": [],
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-30T11:49:57+00:00"
+  "scored_at": "2026-12-31T12:12:37+00:00"
 }
