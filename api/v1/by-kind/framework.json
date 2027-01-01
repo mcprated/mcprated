@@ -1,7 +1,7 @@
 {
   "kind": "framework",
   "rule_set_version": "1.3.2",
-  "generated_at": "2026-12-31T12:12:37+00:00",
+  "generated_at": "2027-01-01T12:35:15+00:00",
   "count": 2,
   "servers": [
     {
@@ -12,7 +12,7 @@
       "kind": "framework",
       "subkind": "",
       "capabilities": [],
-      "stars": 14033,
+      "stars": 14038,
       "language": "TypeScript"
     },
     {
@@ -25,7 +25,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 25346,
+      "stars": 25356,
       "language": "Python"
     }
   ]

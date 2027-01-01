@@ -1,7 +1,7 @@
 {
   "kind": "server",
   "rule_set_version": "1.3.2",
-  "generated_at": "2026-12-31T12:12:37+00:00",
+  "generated_at": "2027-01-01T12:35:15+00:00",
   "count": 31,
   "servers": [
     {
@@ -15,7 +15,7 @@
         "ai",
         "search"
       ],
-      "stars": 32653,
+      "stars": 32661,
       "language": "Python"
     },
     {
@@ -28,7 +28,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 10087,
+      "stars": 10086,
       "language": "Python"
     },
     {
@@ -42,7 +42,7 @@
         "web",
         "ai"
       ],
-      "stars": 41709,
+      "stars": 41733,
       "language": "TypeScript"
     },
     {
@@ -55,7 +55,7 @@
       "capabilities": [
         "productivity"
       ],
-      "stars": 6261,
+      "stars": 6260,
       "language": "Python"
     },
     {
@@ -70,7 +70,7 @@
         "ai",
         "database"
       ],
-      "stars": 1593,
+      "stars": 1594,
       "language": "Python"
     },
     {
@@ -83,7 +83,7 @@
       "capabilities": [
         "devtools"
       ],
-      "stars": 35664,
+      "stars": 35678,
       "language": "Go"
     },
     {
@@ -98,7 +98,7 @@
         "ai",
         "search"
       ],
-      "stars": 17399,
+      "stars": 17408,
       "language": "Go"
     },
     {
@@ -109,7 +109,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 16519,
+      "stars": 16522,
       "language": "TypeScript"
     },
     {
@@ -123,7 +123,7 @@
         "ai",
         "search"
       ],
-      "stars": 1676,
+      "stars": 1678,
       "language": "TypeScript"
     },
     {
@@ -137,7 +137,7 @@
         "database",
         "devtools"
       ],
-      "stars": 3568,
+      "stars": 3569,
       "language": "Python"
     },
     {
@@ -148,7 +148,7 @@
       "kind": "server",
       "subkind": "agent-product",
       "capabilities": [],
-      "stars": 93336,
+      "stars": 93350,
       "language": "TypeScript"
     },
     {
@@ -159,7 +159,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 93336,
+      "stars": 93350,
       "language": "TypeScript"
     },
     {
@@ -170,7 +170,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 93336,
+      "stars": 93350,
       "language": "TypeScript"
     },
     {
@@ -184,7 +184,7 @@
         "ai",
         "database"
       ],
-      "stars": 3077,
+      "stars": 3076,
       "language": "TypeScript"
     },
     {
@@ -208,7 +208,7 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 5392,
+      "stars": 5396,
       "language": "TypeScript"
     },
     {
@@ -221,7 +221,7 @@
       "capabilities": [
         "ai"
       ],
-      "stars": 67199,
+      "stars": 67232,
       "language": "TypeScript"
     },
     {
@@ -234,7 +234,7 @@
       "capabilities": [
         "cloud"
       ],
-      "stars": 4563,
+      "stars": 4565,
       "language": "TypeScript"
     },
     {
@@ -258,13 +258,13 @@
       "kind": "server",
       "subkind": "integration",
       "capabilities": [],
-      "stars": 28683,
+      "stars": 28689,
       "language": "JavaScript"
     },
     {
       "repo": "runekaagaard/mcp-alchemy",
       "slug": "runekaagaard__mcp-alchemy",
-      "composite": 55,
+      "composite": 57,
       "description": "A MCP (model context protocol) server that gives the LLM access to and knowledge about relational databases like SQLite, Postgresql, MySQL & MariaDB, Oracle, and MS-SQL.",
       "kind": "server",
       "subkind": "integration",
@@ -338,7 +338,7 @@
         "comms",
         "web"
       ],
-      "stars": 1943,
+      "stars": 1945,
       "language": "Go"
     },
     {

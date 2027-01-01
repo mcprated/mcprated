@@ -2,7 +2,7 @@
   "repo": "modelcontextprotocol/typescript-sdk",
   "slug": "modelcontextprotocol__typescript-sdk",
   "rule_set_version": "1.3.2",
-  "scored_at": "2026-12-31T12:12:37+00:00",
+  "scored_at": "2027-01-01T12:35:15+00:00",
   "composite": 84,
   "axes": {
     "reliability": 100,
@@ -14,7 +14,7 @@
   "subkind": "",
   "capabilities": [],
   "license": "NOASSERTION",
-  "stars": 14033,
+  "stars": 14038,
   "pushed_at": "2026-12-29T10:06:14Z",
   "language": "TypeScript",
   "hard_flags": [],
@@ -61,7 +61,7 @@
     },
     "weekly_downloads_meaningful": {
       "passed": true,
-      "note": "95209133 weekly downloads"
+      "note": "93081963 weekly downloads"
     }
   },
   "quality_tier": "solid",
