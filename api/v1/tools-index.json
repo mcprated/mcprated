@@ -1,7 +1,7 @@
 {
   "rule_set_version": "1.3.2",
-  "generated_at": "2027-01-01T12:35:15+00:00",
-  "total_tools": 163,
+  "generated_at": "2027-01-02T11:22:13+00:00",
+  "total_tools": 161,
   "tools": [
     {
       "name": "analyze_db_health",
@@ -96,31 +96,6 @@
         "search"
       ],
       "extraction_method": "regex_typescript"
-    },
-    {
-      "name": "create_directory",
-      "description": null,
-      "input_keys": [],
-      "repo": "modelcontextprotocol/servers",
-      "slug": "modelcontextprotocol__servers",
-      "composite": 72,
-      "kind": "server",
-      "subkind": "agent-product",
-      "capabilities": [],
-      "extraction_method": "regex_typescript"
-    },
-    {
-      "name": "create_directory",
-      "description": null,
-      "input_keys": [],
-      "repo": "modelcontextprotocol/servers",
-      "slug": "modelcontextprotocol__servers__filesystem",
-      "composite": 72,
-      "kind": "server",
-      "subkind": "integration",
-      "capabilities": [],
-      "extraction_method": "regex_typescript",
-      "parent_slug": "modelcontextprotocol__servers"
     },
     {
       "name": "docker-e2e",
